@@ -1,10 +1,10 @@
 {
-  "lastRun": "2026-11-30T11:14:55.067Z",
+  "lastRun": "2026-11-30T19:37:22.727Z",
   "mode": "live",
-  "total": 554,
-  "unique": 190,
+  "total": 581,
+  "unique": 200,
   "sourceMix": {
-    "gosplan": 84,
+    "gosplan": 111,
     "gentender": 341,
     "etpgpb-direct": 22,
     "tektorg-direct": 48,
@@ -19,14 +19,14 @@
     "tektorg": 1,
     "roseltorg": 3
   },
-  "directFirstPct": 19.1,
-  "directCoveragePct": 19.1,
-  "recordsPer100Requests": 211.1,
-  "matchedOrg": 554,
-  "active": 42,
-  "archive": 512,
+  "directFirstPct": 18.2,
+  "directCoveragePct": 18.2,
+  "recordsPer100Requests": 222.2,
+  "matchedOrg": 581,
+  "active": 309,
+  "archive": 272,
   "bySource": {
-    "EIS": 108,
+    "EIS": 135,
     "RAD": 55,
     "ROS": 65,
     "SBER_B2B": 25,
@@ -228,18 +228,13 @@
       "name": "gosplan",
       "available": true,
       "requests": 40,
-      "okRequests": 38,
-      "records": 78,
-      "errors": 2,
+      "okRequests": 39,
+      "records": 88,
+      "errors": 1,
       "errorItems": [
         {
           "source": "gosplan",
-          "query": "модернизация (44, действующие)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "турбина (44, завершённые 30д)",
+          "query": "уплотнение (223, действующие)",
           "error": "HTTP 429"
         }
       ]
@@ -315,16 +310,16 @@
       ]
     }
   ],
-  "errors": 37,
+  "errors": 36,
   "probeErrors": 12,
   "probeOk": 4,
   "droppedNoKeyword": 0,
   "titlesSuspicious": 0,
-  "localArchived": 258,
-  "newCount": 17,
+  "localArchived": 18,
+  "newCount": 285,
   "corroborated": 121,
-  "corroboratedPct": 22,
-  "relevantPerRequest": 2.11,
+  "corroboratedPct": 21,
+  "relevantPerRequest": 2.22,
   "deepArchive": true,
   "incrementalFrom": "",
   "budget": {
