@@ -1,17 +1,17 @@
 {
-  "lastRun": "2026-11-27T10:38:12.287Z",
+  "lastRun": "2026-11-30T11:14:55.067Z",
   "mode": "live",
-  "total": 576,
-  "unique": 736,
+  "total": 554,
+  "unique": 190,
   "sourceMix": {
-    "gosplan": 78,
-    "gentender": 363,
+    "gosplan": 84,
+    "gentender": 341,
     "etpgpb-direct": 22,
-    "tektorg-direct": 51,
+    "tektorg-direct": 48,
     "fabrikant-direct": 10,
     "roseltorg-direct": 21,
     "rad-direct": 3,
-    "ЕИС / ГосПлан API": 18,
+    "ЕИС / ГосПлан API": 15,
     "ЕИС / HTML": 2,
     "ЕИС zakupki.gov.ru": 1,
     "zakazrf-direct": 2,
@@ -19,23 +19,22 @@
     "tektorg": 1,
     "roseltorg": 3
   },
-  "directFirstPct": 18.9,
-  "directCoveragePct": 18.9,
-  "recordsPer100Requests": 172.4,
-  "matchedOrg": 576,
-  "active": 322,
-  "archive": 254,
+  "directFirstPct": 19.1,
+  "directCoveragePct": 19.1,
+  "recordsPer100Requests": 211.1,
+  "matchedOrg": 554,
+  "active": 42,
+  "archive": 512,
   "bySource": {
-    "EIS": 102,
-    "RAD": 61,
-    "ROS": 66,
-    "SBER_B2B": 27,
-    "SBER": 66,
-    "TEK": 125,
-    "GPB": 60,
-    "RTS": 3,
-    "B2B": 27,
-    "ZAKAZ": 26,
+    "EIS": 108,
+    "RAD": 55,
+    "ROS": 65,
+    "SBER_B2B": 25,
+    "SBER": 64,
+    "TEK": 119,
+    "GPB": 57,
+    "B2B": 23,
+    "ZAKAZ": 25,
     "FAB": 11,
     "PORTAL_POST": 1,
     "BIDZAAR": 1
@@ -151,7 +150,7 @@
       "available": true,
       "requests": 15,
       "okRequests": 15,
-      "records": 111,
+      "records": 112,
       "errors": 0,
       "errorItems": []
     },
@@ -229,25 +228,61 @@
       "name": "gosplan",
       "available": true,
       "requests": 40,
-      "okRequests": 39,
+      "okRequests": 38,
       "records": 78,
-      "errors": 1,
+      "errors": 2,
       "errorItems": [
         {
           "source": "gosplan",
-          "query": "уплотнение (44, действующие)",
+          "query": "модернизация (44, действующие)",
+          "error": "HTTP 429"
+        },
+        {
+          "source": "gosplan",
+          "query": "турбина (44, завершённые 30д)",
           "error": "HTTP 429"
         }
       ]
     },
     {
       "name": "gentender",
-      "available": true,
-      "requests": 343,
-      "okRequests": 343,
-      "records": 547,
-      "errors": 0,
-      "errorItems": []
+      "available": false,
+      "requests": 6,
+      "okRequests": 0,
+      "records": 0,
+      "errors": 6,
+      "errorItems": [
+        {
+          "source": "gentender",
+          "query": "ИНН 7721632827 (действующие)",
+          "error": "HTTP 403"
+        },
+        {
+          "source": "gentender",
+          "query": "ИНН 7721632827 (архив)",
+          "error": "HTTP 403"
+        },
+        {
+          "source": "gentender",
+          "query": "ИНН 6829012680 (действующие)",
+          "error": "HTTP 403"
+        },
+        {
+          "source": "gentender",
+          "query": "ИНН 6829012680 (архив)",
+          "error": "HTTP 403"
+        },
+        {
+          "source": "gentender",
+          "query": "ИНН 9701087623 (действующие)",
+          "error": "HTTP 403"
+        },
+        {
+          "source": "gentender",
+          "query": "ИНН 9701087623 (архив)",
+          "error": "HTTP 403"
+        }
+      ]
     },
     {
       "name": "eis-html",
@@ -280,17 +315,17 @@
       ]
     }
   ],
-  "errors": 30,
+  "errors": 37,
   "probeErrors": 12,
   "probeOk": 4,
   "droppedNoKeyword": 0,
   "titlesSuspicious": 0,
-  "localArchived": 27,
-  "newCount": 30,
-  "corroborated": 131,
-  "corroboratedPct": 23,
-  "relevantPerRequest": 1.72,
-  "deepArchive": false,
+  "localArchived": 258,
+  "newCount": 17,
+  "corroborated": 121,
+  "corroboratedPct": 22,
+  "relevantPerRequest": 2.11,
+  "deepArchive": true,
   "incrementalFrom": "",
   "budget": {
     "gosplan": {
@@ -300,7 +335,7 @@
     },
     "gentender": {
       "limit": 720,
-      "used": 343,
+      "used": 6,
       "exhausted": false
     },
     "tektorg": {
