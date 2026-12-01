@@ -1,5 +1,1852 @@
 [
   {
+    "started": "2026-11-30T23:34:04.846Z",
+    "mode": "scheduled",
+    "entries": [
+      {
+        "ts": "2026-11-30T23:34:15.386Z",
+        "source": "etp-probe",
+        "query": "https://zakupki.gov.ru/epz/main/public/home.html",
+        "ok": false,
+        "http": 0,
+        "ms": 10539,
+        "error": "fetch failed",
+        "budget": ""
+      },
+      {
+        "ts": "2026-11-30T23:34:25.878Z",
+        "source": "etp-probe",
+        "query": "https://etpgpb.ru",
+        "ok": false,
+        "http": 0,
+        "ms": 10492,
+        "error": "fetch failed",
+        "budget": ""
+      },
+      {
+        "ts": "2026-11-30T23:34:28.564Z",
+        "source": "etp-probe",
+        "query": "https://www.tektorg.ru",
+        "ok": true,
+        "http": 200,
+        "ms": 2686,
+        "error": "",
+        "budget": ""
+      },
+      {
+        "ts": "2026-11-30T23:34:39.056Z",
+        "source": "etp-probe",
+        "query": "https://www.roseltorg.ru",
+        "ok": false,
+        "http": 0,
+        "ms": 10492,
+        "error": "fetch failed",
+        "budget": ""
+      },
+      {
+        "ts": "2026-11-30T23:34:51.057Z",
+        "source": "etp-probe",
+        "query": "https://www.fabrikant.ru",
+        "ok": false,
+        "http": 0,
+        "ms": 12001,
+        "error": "The operation was aborted due to timeout",
+        "budget": ""
+      },
+      {
+        "ts": "2026-11-30T23:35:01.541Z",
+        "source": "etp-probe",
+        "query": "https://etp.zakazrf.ru",
+        "ok": false,
+        "http": 0,
+        "ms": 10483,
+        "error": "fetch failed",
+        "budget": ""
+      },
+      {
+        "ts": "2026-11-30T23:35:12.033Z",
+        "source": "etp-probe",
+        "query": "https://www.lot-online.ru",
+        "ok": false,
+        "http": 0,
+        "ms": 10492,
+        "error": "fetch failed",
+        "budget": ""
+      },
+      {
+        "ts": "2026-11-30T23:35:13.210Z",
+        "source": "etp-probe",
+        "query": "https://www.b2b-center.ru",
+        "ok": true,
+        "http": 200,
+        "ms": 1177,
+        "error": "",
+        "budget": ""
+      },
+      {
+        "ts": "2026-11-30T23:35:23.526Z",
+        "source": "etp-probe",
+        "query": "https://www.astgoz.ru",
+        "ok": false,
+        "http": 0,
+        "ms": 10316,
+        "error": "fetch failed",
+        "budget": ""
+      },
+      {
+        "ts": "2026-11-30T23:35:34.019Z",
+        "source": "etp-probe",
+        "query": "https://www.sberbank-ast.ru",
+        "ok": false,
+        "http": 0,
+        "ms": 10493,
+        "error": "fetch failed",
+        "budget": ""
+      },
+      {
+        "ts": "2026-11-30T23:35:38.683Z",
+        "source": "etp-probe",
+        "query": "https://www.rts-tender.ru",
+        "ok": false,
+        "http": 0,
+        "ms": 4664,
+        "error": "fetch failed",
+        "budget": ""
+      },
+      {
+        "ts": "2026-11-30T23:35:49.009Z",
+        "source": "etp-probe",
+        "query": "https://www.roseltorg.ru/kim/atom",
+        "ok": false,
+        "http": 0,
+        "ms": 10326,
+        "error": "fetch failed",
+        "budget": ""
+      },
+      {
+        "ts": "2026-11-30T23:35:49.977Z",
+        "source": "etp-probe",
+        "query": "https://zakupki.rosatom.ru",
+        "ok": true,
+        "http": 200,
+        "ms": 968,
+        "error": "",
+        "budget": ""
+      },
+      {
+        "ts": "2026-11-30T23:36:00.001Z",
+        "source": "etp-probe",
+        "query": "https://interrao-zakupki.ru/purchases/",
+        "ok": false,
+        "http": 0,
+        "ms": 10024,
+        "error": "fetch failed",
+        "budget": ""
+      },
+      {
+        "ts": "2026-11-30T23:36:10.495Z",
+        "source": "etp-probe",
+        "query": "https://zakupki.rushydro.ru",
+        "ok": false,
+        "http": 0,
+        "ms": 10494,
+        "error": "fetch failed",
+        "budget": ""
+      },
+      {
+        "ts": "2026-11-30T23:36:11.592Z",
+        "source": "etp-probe",
+        "query": "https://bidzaar.com",
+        "ok": true,
+        "http": 200,
+        "ms": 1097,
+        "error": "",
+        "budget": ""
+      },
+      {
+        "ts": "2026-11-30T23:36:16.082Z",
+        "source": "tektorg-direct",
+        "query": "вставка стр.1",
+        "ok": false,
+        "http": 0,
+        "ms": 4469,
+        "bytes": 0,
+        "url": "https://www.tektorg.ru/api/getProcedures",
+        "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+        "records": 0,
+        "budget": "1/40"
+      },
+      {
+        "ts": "2026-11-30T23:36:21.060Z",
+        "source": "tektorg-direct",
+        "query": "лопатка стр.1",
+        "ok": false,
+        "http": 0,
+        "ms": 4978,
+        "bytes": 0,
+        "url": "https://www.tektorg.ru/api/getProcedures",
+        "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+        "records": 0,
+        "budget": "2/40"
+      },
+      {
+        "ts": "2026-11-30T23:36:25.726Z",
+        "source": "tektorg-direct",
+        "query": "модернизация стр.1",
+        "ok": false,
+        "http": 0,
+        "ms": 4666,
+        "bytes": 0,
+        "url": "https://www.tektorg.ru/api/getProcedures",
+        "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+        "records": 0,
+        "budget": "3/40"
+      },
+      {
+        "ts": "2026-11-30T23:36:30.400Z",
+        "source": "tektorg-direct",
+        "query": "напыление стр.1",
+        "ok": false,
+        "http": 0,
+        "ms": 4674,
+        "bytes": 0,
+        "url": "https://www.tektorg.ru/api/getProcedures",
+        "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+        "records": 0,
+        "budget": "4/40"
+      },
+      {
+        "ts": "2026-11-30T23:36:31.023Z",
+        "source": "tektorg-direct",
+        "query": "порошковой стр.1",
+        "ok": false,
+        "http": 403,
+        "ms": 623,
+        "bytes": 0,
+        "url": "https://www.tektorg.ru/api/getProcedures",
+        "error": "HTTP 403",
+        "records": 0,
+        "budget": "5/40"
+      },
+      {
+        "ts": "2026-11-30T23:36:54.012Z",
+        "source": "etpgpb-direct",
+        "query": "вставка стр.1",
+        "ok": false,
+        "http": 0,
+        "ms": 22972,
+        "bytes": 0,
+        "url": "https://etpgpb.ru/api/v2/procedures/?search=%D0%B2%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0&page=1",
+        "error": "fetch failed",
+        "records": 0,
+        "budget": "1/40"
+      },
+      {
+        "ts": "2026-11-30T23:37:17.000Z",
+        "source": "etpgpb-direct",
+        "query": "лопатка стр.1",
+        "ok": false,
+        "http": 0,
+        "ms": 22988,
+        "bytes": 0,
+        "url": "https://etpgpb.ru/api/v2/procedures/?search=%D0%BB%D0%BE%D0%BF%D0%B0%D1%82%D0%BA%D0%B0&page=1",
+        "error": "fetch failed",
+        "records": 0,
+        "budget": "2/40"
+      },
+      {
+        "ts": "2026-11-30T23:37:39.989Z",
+        "source": "etpgpb-direct",
+        "query": "модернизация стр.1",
+        "ok": false,
+        "http": 0,
+        "ms": 22989,
+        "bytes": 0,
+        "url": "https://etpgpb.ru/api/v2/procedures/?search=%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F&page=1",
+        "error": "fetch failed",
+        "records": 0,
+        "budget": "3/40"
+      },
+      {
+        "ts": "2026-11-30T23:38:02.975Z",
+        "source": "etpgpb-direct",
+        "query": "напыление стр.1",
+        "ok": false,
+        "http": 0,
+        "ms": 22986,
+        "bytes": 0,
+        "url": "https://etpgpb.ru/api/v2/procedures/?search=%D0%BD%D0%B0%D0%BF%D1%8B%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5&page=1",
+        "error": "fetch failed",
+        "records": 0,
+        "budget": "4/40"
+      },
+      {
+        "ts": "2026-11-30T23:38:25.964Z",
+        "source": "etpgpb-direct",
+        "query": "порошковой стр.1",
+        "ok": false,
+        "http": 0,
+        "ms": 22989,
+        "bytes": 0,
+        "url": "https://etpgpb.ru/api/v2/procedures/?search=%D0%BF%D0%BE%D1%80%D0%BE%D1%88%D0%BA%D0%BE%D0%B2%D0%BE%D0%B9&page=1",
+        "error": "fetch failed",
+        "records": 0,
+        "budget": "5/40"
+      },
+      {
+        "ts": "2026-11-30T23:38:48.974Z",
+        "source": "roseltorg-direct",
+        "query": "вставка [active]",
+        "ok": false,
+        "http": 0,
+        "ms": 22988,
+        "bytes": 0,
+        "url": "https://www.roseltorg.ru/procedures/search_ajax?query_field=%D0%B2%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0&sale=1&status%5B%5D=5&status%5B%5D=0&status%5B%5D=1",
+        "error": "fetch failed",
+        "records": 0,
+        "phase": "active",
+        "budget": "1/40"
+      },
+      {
+        "ts": "2026-11-30T23:39:11.960Z",
+        "source": "roseltorg-direct",
+        "query": "лопатка [active]",
+        "ok": false,
+        "http": 0,
+        "ms": 22986,
+        "bytes": 0,
+        "url": "https://www.roseltorg.ru/procedures/search_ajax?query_field=%D0%BB%D0%BE%D0%BF%D0%B0%D1%82%D0%BA%D0%B0&sale=1&status%5B%5D=5&status%5B%5D=0&status%5B%5D=1",
+        "error": "fetch failed",
+        "records": 0,
+        "phase": "active",
+        "budget": "2/40"
+      },
+      {
+        "ts": "2026-11-30T23:39:34.949Z",
+        "source": "roseltorg-direct",
+        "query": "модернизация [active]",
+        "ok": false,
+        "http": 0,
+        "ms": 22989,
+        "bytes": 0,
+        "url": "https://www.roseltorg.ru/procedures/search_ajax?query_field=%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F&sale=1&status%5B%5D=5&status%5B%5D=0&status%5B%5D=1",
+        "error": "fetch failed",
+        "records": 0,
+        "phase": "active",
+        "budget": "3/40"
+      },
+      {
+        "ts": "2026-11-30T23:39:57.934Z",
+        "source": "roseltorg-direct",
+        "query": "напыление [active]",
+        "ok": false,
+        "http": 0,
+        "ms": 22985,
+        "bytes": 0,
+        "url": "https://www.roseltorg.ru/procedures/search_ajax?query_field=%D0%BD%D0%B0%D0%BF%D1%8B%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5&sale=1&status%5B%5D=5&status%5B%5D=0&status%5B%5D=1",
+        "error": "fetch failed",
+        "records": 0,
+        "phase": "active",
+        "budget": "4/40"
+      },
+      {
+        "ts": "2026-11-30T23:40:20.923Z",
+        "source": "roseltorg-direct",
+        "query": "порошковой [active]",
+        "ok": false,
+        "http": 0,
+        "ms": 22988,
+        "bytes": 0,
+        "url": "https://www.roseltorg.ru/procedures/search_ajax?query_field=%D0%BF%D0%BE%D1%80%D0%BE%D1%88%D0%BA%D0%BE%D0%B2%D0%BE%D0%B9&sale=1&status%5B%5D=5&status%5B%5D=0&status%5B%5D=1",
+        "error": "fetch failed",
+        "records": 0,
+        "phase": "active",
+        "budget": "5/40"
+      },
+      {
+        "ts": "2026-11-30T23:40:22.110Z",
+        "source": "rad-direct",
+        "query": "вставка стр.1",
+        "ok": true,
+        "http": 200,
+        "ms": 1172,
+        "bytes": 36853,
+        "url": "https://tender.lot-online.ru/api-gateway/indexer/api/lots/query?limit=20&page=0&search=%D0%B2%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0",
+        "error": "",
+        "records": 20,
+        "kept": 1,
+        "total": 229,
+        "budget": "1/40"
+      },
+      {
+        "ts": "2026-11-30T23:40:22.429Z",
+        "source": "rad-direct",
+        "query": "вставка стр.2",
+        "ok": true,
+        "http": 200,
+        "ms": 319,
+        "bytes": 39001,
+        "url": "https://tender.lot-online.ru/api-gateway/indexer/api/lots/query?limit=20&page=1&search=%D0%B2%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0",
+        "error": "",
+        "records": 20,
+        "kept": 1,
+        "total": 229,
+        "budget": "2/40"
+      },
+      {
+        "ts": "2026-11-30T23:40:23.304Z",
+        "source": "rad-direct",
+        "query": "лопатка стр.1",
+        "ok": true,
+        "http": 200,
+        "ms": 875,
+        "bytes": 35094,
+        "url": "https://tender.lot-online.ru/api-gateway/indexer/api/lots/query?limit=20&page=0&search=%D0%BB%D0%BE%D0%BF%D0%B0%D1%82%D0%BA%D0%B0",
+        "error": "",
+        "records": 20,
+        "kept": 17,
+        "total": 41,
+        "budget": "3/40"
+      },
+      {
+        "ts": "2026-11-30T23:40:24.195Z",
+        "source": "rad-direct",
+        "query": "лопатка стр.2",
+        "ok": true,
+        "http": 200,
+        "ms": 891,
+        "bytes": 35238,
+        "url": "https://tender.lot-online.ru/api-gateway/indexer/api/lots/query?limit=20&page=1&search=%D0%BB%D0%BE%D0%BF%D0%B0%D1%82%D0%BA%D0%B0",
+        "error": "",
+        "records": 20,
+        "kept": 19,
+        "total": 41,
+        "budget": "4/40"
+      },
+      {
+        "ts": "2026-11-30T23:40:25.105Z",
+        "source": "rad-direct",
+        "query": "модернизация стр.1",
+        "ok": true,
+        "http": 200,
+        "ms": 910,
+        "bytes": 55928,
+        "url": "https://tender.lot-online.ru/api-gateway/indexer/api/lots/query?limit=20&page=0&search=%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F",
+        "error": "",
+        "records": 20,
+        "kept": 0,
+        "total": 9428,
+        "budget": "5/40"
+      },
+      {
+        "ts": "2026-11-30T23:40:25.996Z",
+        "source": "rad-direct",
+        "query": "модернизация стр.2",
+        "ok": true,
+        "http": 200,
+        "ms": 891,
+        "bytes": 67508,
+        "url": "https://tender.lot-online.ru/api-gateway/indexer/api/lots/query?limit=20&page=1&search=%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F",
+        "error": "",
+        "records": 20,
+        "kept": 2,
+        "total": 9428,
+        "budget": "6/40"
+      },
+      {
+        "ts": "2026-11-30T23:40:26.881Z",
+        "source": "rad-direct",
+        "query": "напыление стр.1",
+        "ok": true,
+        "http": 200,
+        "ms": 885,
+        "bytes": 30454,
+        "url": "https://tender.lot-online.ru/api-gateway/indexer/api/lots/query?limit=20&page=0&search=%D0%BD%D0%B0%D0%BF%D1%8B%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+        "error": "",
+        "records": 17,
+        "kept": 2,
+        "total": 17,
+        "budget": "7/40"
+      },
+      {
+        "ts": "2026-11-30T23:40:27.866Z",
+        "source": "rad-direct",
+        "query": "порошковой стр.1",
+        "ok": true,
+        "http": 200,
+        "ms": 985,
+        "bytes": 38296,
+        "url": "https://tender.lot-online.ru/api-gateway/indexer/api/lots/query?limit=20&page=0&search=%D0%BF%D0%BE%D1%80%D0%BE%D1%88%D0%BA%D0%BE%D0%B2%D0%BE%D0%B9",
+        "error": "",
+        "records": 20,
+        "kept": 2,
+        "total": 105,
+        "budget": "8/40"
+      },
+      {
+        "ts": "2026-11-30T23:40:28.774Z",
+        "source": "rad-direct",
+        "query": "порошковой стр.2",
+        "ok": true,
+        "http": 200,
+        "ms": 908,
+        "bytes": 43082,
+        "url": "https://tender.lot-online.ru/api-gateway/indexer/api/lots/query?limit=20&page=1&search=%D0%BF%D0%BE%D1%80%D0%BE%D1%88%D0%BA%D0%BE%D0%B2%D0%BE%D0%B9",
+        "error": "",
+        "records": 20,
+        "kept": 2,
+        "total": 105,
+        "budget": "9/40"
+      },
+      {
+        "ts": "2026-11-30T23:40:29.605Z",
+        "source": "rad-direct",
+        "query": "ремонт стр.1",
+        "ok": true,
+        "http": 200,
+        "ms": 831,
+        "bytes": 41972,
+        "url": "https://tender.lot-online.ru/api-gateway/indexer/api/lots/query?limit=20&page=0&search=%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82",
+        "error": "",
+        "records": 20,
+        "kept": 1,
+        "total": 10000,
+        "budget": "10/40"
+      },
+      {
+        "ts": "2026-11-30T23:40:30.496Z",
+        "source": "rad-direct",
+        "query": "ремонт стр.2",
+        "ok": true,
+        "http": 200,
+        "ms": 890,
+        "bytes": 38254,
+        "url": "https://tender.lot-online.ru/api-gateway/indexer/api/lots/query?limit=20&page=1&search=%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82",
+        "error": "",
+        "records": 20,
+        "kept": 2,
+        "total": 10000,
+        "budget": "11/40"
+      },
+      {
+        "ts": "2026-11-30T23:40:31.398Z",
+        "source": "rad-direct",
+        "query": "турбина стр.1",
+        "ok": true,
+        "http": 200,
+        "ms": 902,
+        "bytes": 33230,
+        "url": "https://tender.lot-online.ru/api-gateway/indexer/api/lots/query?limit=20&page=0&search=%D1%82%D1%83%D1%80%D0%B1%D0%B8%D0%BD%D0%B0",
+        "error": "",
+        "records": 20,
+        "kept": 20,
+        "total": 240,
+        "budget": "12/40"
+      },
+      {
+        "ts": "2026-11-30T23:40:32.321Z",
+        "source": "rad-direct",
+        "query": "турбина стр.2",
+        "ok": true,
+        "http": 200,
+        "ms": 923,
+        "bytes": 34834,
+        "url": "https://tender.lot-online.ru/api-gateway/indexer/api/lots/query?limit=20&page=1&search=%D1%82%D1%83%D1%80%D0%B1%D0%B8%D0%BD%D0%B0",
+        "error": "",
+        "records": 20,
+        "kept": 20,
+        "total": 240,
+        "budget": "13/40"
+      },
+      {
+        "ts": "2026-11-30T23:40:33.191Z",
+        "source": "rad-direct",
+        "query": "уплотнение стр.1",
+        "ok": true,
+        "http": 200,
+        "ms": 870,
+        "bytes": 33274,
+        "url": "https://tender.lot-online.ru/api-gateway/indexer/api/lots/query?limit=20&page=0&search=%D1%83%D0%BF%D0%BB%D0%BE%D1%82%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5",
+        "error": "",
+        "records": 20,
+        "kept": 10,
+        "total": 271,
+        "budget": "14/40"
+      },
+      {
+        "ts": "2026-11-30T23:40:34.083Z",
+        "source": "rad-direct",
+        "query": "уплотнение стр.2",
+        "ok": true,
+        "http": 200,
+        "ms": 892,
+        "bytes": 33655,
+        "url": "https://tender.lot-online.ru/api-gateway/indexer/api/lots/query?limit=20&page=1&search=%D1%83%D0%BF%D0%BB%D0%BE%D1%82%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5",
+        "error": "",
+        "records": 20,
+        "kept": 13,
+        "total": 271,
+        "budget": "15/40"
+      },
+      {
+        "ts": "2026-11-30T23:40:57.035Z",
+        "source": "fabrikant-direct",
+        "query": "вставка стр.1",
+        "ok": false,
+        "http": 0,
+        "ms": 22938,
+        "bytes": 0,
+        "url": "https://www.fabrikant.ru/procedure/search?query=%D0%B2%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0",
+        "error": "fetch failed",
+        "records": 0,
+        "budget": "1/40"
+      },
+      {
+        "ts": "2026-11-30T23:41:20.022Z",
+        "source": "fabrikant-direct",
+        "query": "лопатка стр.1",
+        "ok": false,
+        "http": 0,
+        "ms": 22987,
+        "bytes": 0,
+        "url": "https://www.fabrikant.ru/procedure/search?query=%D0%BB%D0%BE%D0%BF%D0%B0%D1%82%D0%BA%D0%B0",
+        "error": "fetch failed",
+        "records": 0,
+        "budget": "2/40"
+      },
+      {
+        "ts": "2026-11-30T23:41:43.009Z",
+        "source": "fabrikant-direct",
+        "query": "модернизация стр.1",
+        "ok": false,
+        "http": 0,
+        "ms": 22987,
+        "bytes": 0,
+        "url": "https://www.fabrikant.ru/procedure/search?query=%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F",
+        "error": "fetch failed",
+        "records": 0,
+        "budget": "3/40"
+      },
+      {
+        "ts": "2026-11-30T23:42:05.996Z",
+        "source": "fabrikant-direct",
+        "query": "напыление стр.1",
+        "ok": false,
+        "http": 0,
+        "ms": 22987,
+        "bytes": 0,
+        "url": "https://www.fabrikant.ru/procedure/search?query=%D0%BD%D0%B0%D0%BF%D1%8B%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+        "error": "fetch failed",
+        "records": 0,
+        "budget": "4/40"
+      },
+      {
+        "ts": "2026-11-30T23:42:28.981Z",
+        "source": "fabrikant-direct",
+        "query": "порошковой стр.1",
+        "ok": false,
+        "http": 0,
+        "ms": 22985,
+        "bytes": 0,
+        "url": "https://www.fabrikant.ru/procedure/search?query=%D0%BF%D0%BE%D1%80%D0%BE%D1%88%D0%BA%D0%BE%D0%B2%D0%BE%D0%B9",
+        "error": "fetch failed",
+        "records": 0,
+        "budget": "5/40"
+      },
+      {
+        "ts": "2026-11-30T23:42:51.986Z",
+        "source": "zakazrf-direct",
+        "query": "вставка",
+        "ok": false,
+        "http": 0,
+        "ms": 22987,
+        "bytes": 0,
+        "url": "https://etp.zakazrf.ru/NotificationEx?FastFilter=%D0%B2%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0",
+        "error": "fetch failed",
+        "records": 0,
+        "budget": "1/40"
+      },
+      {
+        "ts": "2026-11-30T23:43:14.973Z",
+        "source": "zakazrf-direct",
+        "query": "лопатка",
+        "ok": false,
+        "http": 0,
+        "ms": 22987,
+        "bytes": 0,
+        "url": "https://etp.zakazrf.ru/NotificationEx?FastFilter=%D0%BB%D0%BE%D0%BF%D0%B0%D1%82%D0%BA%D0%B0",
+        "error": "fetch failed",
+        "records": 0,
+        "budget": "2/40"
+      },
+      {
+        "ts": "2026-11-30T23:43:37.964Z",
+        "source": "zakazrf-direct",
+        "query": "модернизация",
+        "ok": false,
+        "http": 0,
+        "ms": 22991,
+        "bytes": 0,
+        "url": "https://etp.zakazrf.ru/NotificationEx?FastFilter=%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F",
+        "error": "fetch failed",
+        "records": 0,
+        "budget": "3/40"
+      },
+      {
+        "ts": "2026-11-30T23:44:00.953Z",
+        "source": "zakazrf-direct",
+        "query": "напыление",
+        "ok": false,
+        "http": 0,
+        "ms": 22989,
+        "bytes": 0,
+        "url": "https://etp.zakazrf.ru/NotificationEx?FastFilter=%D0%BD%D0%B0%D0%BF%D1%8B%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+        "error": "fetch failed",
+        "records": 0,
+        "budget": "4/40"
+      },
+      {
+        "ts": "2026-11-30T23:44:23.942Z",
+        "source": "zakazrf-direct",
+        "query": "порошковой",
+        "ok": false,
+        "http": 0,
+        "ms": 22989,
+        "bytes": 0,
+        "url": "https://etp.zakazrf.ru/NotificationEx?FastFilter=%D0%BF%D0%BE%D1%80%D0%BE%D1%88%D0%BA%D0%BE%D0%B2%D0%BE%D0%B9",
+        "error": "fetch failed",
+        "records": 0,
+        "budget": "5/40"
+      },
+      {
+        "ts": "2026-11-30T23:45:00.481Z",
+        "source": "gosplan",
+        "query": "вставка (223, действующие)",
+        "ok": true,
+        "http": 200,
+        "ms": 36524,
+        "bytes": 1993,
+        "url": "https://v2test.gosplan.info/fz223/purchases?object_info=%D0%B2%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0&stage=1&limit=100",
+        "error": "",
+        "records": 2,
+        "kept": 0,
+        "phase": "active",
+        "budget": "1/60"
+      },
+      {
+        "ts": "2026-11-30T23:45:46.495Z",
+        "source": "gosplan",
+        "query": "вставка (44, действующие)",
+        "ok": true,
+        "http": 200,
+        "ms": 46014,
+        "bytes": 2344,
+        "url": "https://v2test.gosplan.info/fz44/purchases?object_info=%D0%B2%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0&stage=1&limit=100",
+        "error": "",
+        "records": 2,
+        "kept": 0,
+        "phase": "active",
+        "budget": "2/60"
+      },
+      {
+        "ts": "2026-11-30T23:46:32.086Z",
+        "source": "gosplan",
+        "query": "вставка (223, завершённые 30д)",
+        "ok": true,
+        "http": 200,
+        "ms": 45591,
+        "bytes": 5277,
+        "url": "https://v2test.gosplan.info/fz223/purchases?object_info=%D0%B2%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0&stage=3&published_forpast=30d&limit=100",
+        "error": "",
+        "records": 5,
+        "kept": 0,
+        "phase": "archive",
+        "budget": "3/60"
+      },
+      {
+        "ts": "2026-11-30T23:47:17.776Z",
+        "source": "gosplan",
+        "query": "вставка (44, завершённые 30д)",
+        "ok": true,
+        "http": 200,
+        "ms": 45690,
+        "bytes": 2312,
+        "url": "https://v2test.gosplan.info/fz44/purchases?object_info=%D0%B2%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0&stage=3&published_forpast=30d&limit=100",
+        "error": "",
+        "records": 2,
+        "kept": 0,
+        "phase": "archive",
+        "budget": "4/60"
+      },
+      {
+        "ts": "2026-11-30T23:47:27.934Z",
+        "source": "gosplan",
+        "query": "вставка (223, архив стр.2)",
+        "ok": true,
+        "http": 200,
+        "ms": 10158,
+        "bytes": 2,
+        "url": "https://v2test.gosplan.info/fz223/purchases?object_info=%D0%B2%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0&stage=3&published_forpast=30d&limit=100&skip=100",
+        "error": "",
+        "records": 0,
+        "kept": 0,
+        "phase": "archive",
+        "budget": "5/60"
+      },
+      {
+        "ts": "2026-11-30T23:47:37.839Z",
+        "source": "gosplan",
+        "query": "лопатка (223, действующие)",
+        "ok": true,
+        "http": 200,
+        "ms": 9905,
+        "bytes": 2046,
+        "url": "https://v2test.gosplan.info/fz223/purchases?object_info=%D0%BB%D0%BE%D0%BF%D0%B0%D1%82%D0%BA%D0%B0&stage=1&limit=100",
+        "error": "",
+        "records": 3,
+        "kept": 0,
+        "phase": "active",
+        "budget": "6/60"
+      },
+      {
+        "ts": "2026-11-30T23:48:23.631Z",
+        "source": "gosplan",
+        "query": "лопатка (44, действующие)",
+        "ok": true,
+        "http": 200,
+        "ms": 45792,
+        "bytes": 2167,
+        "url": "https://v2test.gosplan.info/fz44/purchases?object_info=%D0%BB%D0%BE%D0%BF%D0%B0%D1%82%D0%BA%D0%B0&stage=1&limit=100",
+        "error": "",
+        "records": 2,
+        "kept": 0,
+        "phase": "active",
+        "budget": "7/60"
+      },
+      {
+        "ts": "2026-11-30T23:48:33.432Z",
+        "source": "gosplan",
+        "query": "лопатка (223, завершённые 30д)",
+        "ok": true,
+        "http": 200,
+        "ms": 9801,
+        "bytes": 1869,
+        "url": "https://v2test.gosplan.info/fz223/purchases?object_info=%D0%BB%D0%BE%D0%BF%D0%B0%D1%82%D0%BA%D0%B0&stage=3&published_forpast=30d&limit=100",
+        "error": "",
+        "records": 2,
+        "kept": 0,
+        "phase": "archive",
+        "budget": "8/60"
+      },
+      {
+        "ts": "2026-11-30T23:48:43.647Z",
+        "source": "gosplan",
+        "query": "лопатка (44, завершённые 30д)",
+        "ok": true,
+        "http": 200,
+        "ms": 10215,
+        "bytes": 2396,
+        "url": "https://v2test.gosplan.info/fz44/purchases?object_info=%D0%BB%D0%BE%D0%BF%D0%B0%D1%82%D0%BA%D0%B0&stage=3&published_forpast=30d&limit=100",
+        "error": "",
+        "records": 2,
+        "kept": 0,
+        "phase": "archive",
+        "budget": "9/60"
+      },
+      {
+        "ts": "2026-11-30T23:49:29.156Z",
+        "source": "gosplan",
+        "query": "лопатка (223, архив стр.2)",
+        "ok": true,
+        "http": 200,
+        "ms": 45509,
+        "bytes": 2,
+        "url": "https://v2test.gosplan.info/fz223/purchases?object_info=%D0%BB%D0%BE%D0%BF%D0%B0%D1%82%D0%BA%D0%B0&stage=3&published_forpast=30d&limit=100&skip=100",
+        "error": "",
+        "records": 0,
+        "kept": 0,
+        "phase": "archive",
+        "budget": "10/60"
+      },
+      {
+        "ts": "2026-11-30T23:49:39.712Z",
+        "source": "gosplan",
+        "query": "модернизация (223, действующие)",
+        "ok": true,
+        "http": 200,
+        "ms": 10556,
+        "bytes": 104592,
+        "url": "https://v2test.gosplan.info/fz223/purchases?object_info=%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F&stage=1&limit=100",
+        "error": "",
+        "records": 100,
+        "kept": 16,
+        "phase": "active",
+        "budget": "11/60"
+      },
+      {
+        "ts": "2026-11-30T23:49:49.803Z",
+        "source": "gosplan",
+        "query": "модернизация (44, действующие)",
+        "ok": true,
+        "http": 200,
+        "ms": 10091,
+        "bytes": 133176,
+        "url": "https://v2test.gosplan.info/fz44/purchases?object_info=%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F&stage=1&limit=100",
+        "error": "",
+        "records": 100,
+        "kept": 0,
+        "phase": "active",
+        "budget": "12/60"
+      },
+      {
+        "ts": "2026-11-30T23:52:55.709Z",
+        "source": "gosplan",
+        "query": "модернизация (223, завершённые 30д)",
+        "ok": false,
+        "http": 429,
+        "ms": 185906,
+        "bytes": 0,
+        "url": "https://v2test.gosplan.info/fz223/purchases?object_info=%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F&stage=3&published_forpast=30d&limit=100",
+        "error": "HTTP 429",
+        "records": 0,
+        "phase": "archive",
+        "budget": "13/60"
+      },
+      {
+        "ts": "2026-11-30T23:52:56.876Z",
+        "source": "gosplan",
+        "query": "модернизация (44, завершённые 30д)",
+        "ok": true,
+        "http": 200,
+        "ms": 1167,
+        "bytes": 135656,
+        "url": "https://v2test.gosplan.info/fz44/purchases?object_info=%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F&stage=3&published_forpast=30d&limit=100",
+        "error": "",
+        "records": 100,
+        "kept": 0,
+        "phase": "archive",
+        "budget": "14/60"
+      },
+      {
+        "ts": "2026-11-30T23:53:06.683Z",
+        "source": "gosplan",
+        "query": "модернизация (223, архив стр.2)",
+        "ok": true,
+        "http": 200,
+        "ms": 9806,
+        "bytes": 38421,
+        "url": "https://v2test.gosplan.info/fz223/purchases?object_info=%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F&stage=3&published_forpast=30d&limit=100&skip=100",
+        "error": "",
+        "records": 33,
+        "kept": 4,
+        "phase": "archive",
+        "budget": "15/60"
+      },
+      {
+        "ts": "2026-11-30T23:53:52.175Z",
+        "source": "gosplan",
+        "query": "напыление (223, действующие)",
+        "ok": true,
+        "http": 200,
+        "ms": 45492,
+        "bytes": 2531,
+        "url": "https://v2test.gosplan.info/fz223/purchases?object_info=%D0%BD%D0%B0%D0%BF%D1%8B%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5&stage=1&limit=100",
+        "error": "",
+        "records": 3,
+        "kept": 0,
+        "phase": "active",
+        "budget": "16/60"
+      },
+      {
+        "ts": "2026-11-30T23:54:02.191Z",
+        "source": "gosplan",
+        "query": "напыление (44, действующие)",
+        "ok": true,
+        "http": 200,
+        "ms": 10016,
+        "bytes": 2,
+        "url": "https://v2test.gosplan.info/fz44/purchases?object_info=%D0%BD%D0%B0%D0%BF%D1%8B%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5&stage=1&limit=100",
+        "error": "",
+        "records": 0,
+        "kept": 0,
+        "phase": "active",
+        "budget": "17/60"
+      },
+      {
+        "ts": "2026-11-30T23:54:12.308Z",
+        "source": "gosplan",
+        "query": "напыление (223, завершённые 30д)",
+        "ok": true,
+        "http": 200,
+        "ms": 10117,
+        "bytes": 7165,
+        "url": "https://v2test.gosplan.info/fz223/purchases?object_info=%D0%BD%D0%B0%D0%BF%D1%8B%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5&stage=3&published_forpast=30d&limit=100",
+        "error": "",
+        "records": 7,
+        "kept": 0,
+        "phase": "archive",
+        "budget": "18/60"
+      },
+      {
+        "ts": "2026-11-30T23:57:19.159Z",
+        "source": "gosplan",
+        "query": "напыление (44, завершённые 30д)",
+        "ok": false,
+        "http": 429,
+        "ms": 186851,
+        "bytes": 0,
+        "url": "https://v2test.gosplan.info/fz44/purchases?object_info=%D0%BD%D0%B0%D0%BF%D1%8B%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5&stage=3&published_forpast=30d&limit=100",
+        "error": "HTTP 429",
+        "records": 0,
+        "phase": "archive",
+        "budget": "19/60"
+      },
+      {
+        "ts": "2026-11-30T23:59:06.491Z",
+        "source": "gosplan",
+        "query": "напыление (223, архив стр.2)",
+        "ok": true,
+        "http": 200,
+        "ms": 107332,
+        "bytes": 2,
+        "url": "https://v2test.gosplan.info/fz223/purchases?object_info=%D0%BD%D0%B0%D0%BF%D1%8B%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5&stage=3&published_forpast=30d&limit=100&skip=100",
+        "error": "",
+        "records": 0,
+        "kept": 0,
+        "phase": "archive",
+        "budget": "20/60"
+      },
+      {
+        "ts": "2026-11-30T23:59:16.674Z",
+        "source": "gosplan",
+        "query": "порошковой (223, действующие)",
+        "ok": true,
+        "http": 200,
+        "ms": 10183,
+        "bytes": 13193,
+        "url": "https://v2test.gosplan.info/fz223/purchases?object_info=%D0%BF%D0%BE%D1%80%D0%BE%D1%88%D0%BA%D0%BE%D0%B2%D0%BE%D0%B9&stage=1&limit=100",
+        "error": "",
+        "records": 13,
+        "kept": 0,
+        "phase": "active",
+        "budget": "21/60"
+      },
+      {
+        "ts": "2026-11-30T23:59:26.857Z",
+        "source": "gosplan",
+        "query": "порошковой (44, действующие)",
+        "ok": true,
+        "http": 200,
+        "ms": 10182,
+        "bytes": 41816,
+        "url": "https://v2test.gosplan.info/fz44/purchases?object_info=%D0%BF%D0%BE%D1%80%D0%BE%D1%88%D0%BA%D0%BE%D0%B2%D0%BE%D0%B9&stage=1&limit=100",
+        "error": "",
+        "records": 31,
+        "kept": 0,
+        "phase": "active",
+        "budget": "22/60"
+      },
+      {
+        "ts": "2026-11-30T23:59:36.508Z",
+        "source": "gosplan",
+        "query": "порошковой (223, завершённые 30д)",
+        "ok": true,
+        "http": 200,
+        "ms": 9651,
+        "bytes": 10230,
+        "url": "https://v2test.gosplan.info/fz223/purchases?object_info=%D0%BF%D0%BE%D1%80%D0%BE%D1%88%D0%BA%D0%BE%D0%B2%D0%BE%D0%B9&stage=3&published_forpast=30d&limit=100",
+        "error": "",
+        "records": 10,
+        "kept": 0,
+        "phase": "archive",
+        "budget": "23/60"
+      },
+      {
+        "ts": "2026-11-30T23:59:46.740Z",
+        "source": "gosplan",
+        "query": "порошковой (44, завершённые 30д)",
+        "ok": true,
+        "http": 200,
+        "ms": 10232,
+        "bytes": 33925,
+        "url": "https://v2test.gosplan.info/fz44/purchases?object_info=%D0%BF%D0%BE%D1%80%D0%BE%D1%88%D0%BA%D0%BE%D0%B2%D0%BE%D0%B9&stage=3&published_forpast=30d&limit=100",
+        "error": "",
+        "records": 25,
+        "kept": 0,
+        "phase": "archive",
+        "budget": "24/60"
+      },
+      {
+        "ts": "2026-11-30T23:59:56.358Z",
+        "source": "gosplan",
+        "query": "порошковой (223, архив стр.2)",
+        "ok": true,
+        "http": 200,
+        "ms": 9618,
+        "bytes": 2,
+        "url": "https://v2test.gosplan.info/fz223/purchases?object_info=%D0%BF%D0%BE%D1%80%D0%BE%D1%88%D0%BA%D0%BE%D0%B2%D0%BE%D0%B9&stage=3&published_forpast=30d&limit=100&skip=100",
+        "error": "",
+        "records": 0,
+        "kept": 0,
+        "phase": "archive",
+        "budget": "25/60"
+      },
+      {
+        "ts": "2026-12-01T00:03:03.036Z",
+        "source": "gosplan",
+        "query": "ремонт (223, действующие)",
+        "ok": false,
+        "http": 429,
+        "ms": 186678,
+        "bytes": 0,
+        "url": "https://v2test.gosplan.info/fz223/purchases?object_info=%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82&stage=1&limit=100",
+        "error": "HTTP 429",
+        "records": 0,
+        "phase": "active",
+        "budget": "26/60"
+      },
+      {
+        "ts": "2026-12-01T00:03:05.733Z",
+        "source": "gosplan",
+        "query": "ремонт (44, действующие)",
+        "ok": true,
+        "http": 200,
+        "ms": 2697,
+        "bytes": 113228,
+        "url": "https://v2test.gosplan.info/fz44/purchases?object_info=%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82&stage=1&limit=100",
+        "error": "",
+        "records": 100,
+        "kept": 0,
+        "phase": "active",
+        "budget": "27/60"
+      },
+      {
+        "ts": "2026-12-01T00:03:50.789Z",
+        "source": "gosplan",
+        "query": "ремонт (223, завершённые 30д)",
+        "ok": true,
+        "http": 200,
+        "ms": 45056,
+        "bytes": 88008,
+        "url": "https://v2test.gosplan.info/fz223/purchases?object_info=%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82&stage=3&published_forpast=30d&limit=100",
+        "error": "",
+        "records": 100,
+        "kept": 6,
+        "phase": "archive",
+        "budget": "28/60"
+      },
+      {
+        "ts": "2026-12-01T00:05:49.151Z",
+        "source": "gosplan",
+        "query": "ремонт (44, завершённые 30д)",
+        "ok": true,
+        "http": 200,
+        "ms": 118362,
+        "bytes": 122101,
+        "url": "https://v2test.gosplan.info/fz44/purchases?object_info=%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82&stage=3&published_forpast=30d&limit=100",
+        "error": "",
+        "records": 100,
+        "kept": 0,
+        "phase": "archive",
+        "budget": "29/60"
+      },
+      {
+        "ts": "2026-12-01T00:08:52.989Z",
+        "source": "gosplan",
+        "query": "ремонт (223, архив стр.2)",
+        "ok": false,
+        "http": 429,
+        "ms": 183838,
+        "bytes": 0,
+        "url": "https://v2test.gosplan.info/fz223/purchases?object_info=%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82&stage=3&published_forpast=30d&limit=100&skip=100",
+        "error": "HTTP 429",
+        "records": 0,
+        "phase": "archive",
+        "budget": "30/60"
+      },
+      {
+        "ts": "2026-12-01T00:09:29.999Z",
+        "source": "gosplan",
+        "query": "турбина (223, действующие)",
+        "ok": true,
+        "http": 200,
+        "ms": 37010,
+        "bytes": 28629,
+        "url": "https://v2test.gosplan.info/fz223/purchases?object_info=%D1%82%D1%83%D1%80%D0%B1%D0%B8%D0%BD%D0%B0&stage=1&limit=100",
+        "error": "",
+        "records": 34,
+        "kept": 23,
+        "phase": "active",
+        "budget": "31/60"
+      },
+      {
+        "ts": "2026-12-01T00:09:40.018Z",
+        "source": "gosplan",
+        "query": "турбина (44, действующие)",
+        "ok": true,
+        "http": 200,
+        "ms": 10019,
+        "bytes": 2887,
+        "url": "https://v2test.gosplan.info/fz44/purchases?object_info=%D1%82%D1%83%D1%80%D0%B1%D0%B8%D0%BD%D0%B0&stage=1&limit=100",
+        "error": "",
+        "records": 3,
+        "kept": 0,
+        "phase": "active",
+        "budget": "32/60"
+      },
+      {
+        "ts": "2026-12-01T00:09:49.780Z",
+        "source": "gosplan",
+        "query": "турбина (223, завершённые 30д)",
+        "ok": true,
+        "http": 200,
+        "ms": 9762,
+        "bytes": 15077,
+        "url": "https://v2test.gosplan.info/fz223/purchases?object_info=%D1%82%D1%83%D1%80%D0%B1%D0%B8%D0%BD%D0%B0&stage=3&published_forpast=30d&limit=100",
+        "error": "",
+        "records": 17,
+        "kept": 9,
+        "phase": "archive",
+        "budget": "33/60"
+      },
+      {
+        "ts": "2026-12-01T00:10:35.170Z",
+        "source": "gosplan",
+        "query": "турбина (44, завершённые 30д)",
+        "ok": true,
+        "http": 200,
+        "ms": 45390,
+        "bytes": 8532,
+        "url": "https://v2test.gosplan.info/fz44/purchases?object_info=%D1%82%D1%83%D1%80%D0%B1%D0%B8%D0%BD%D0%B0&stage=3&published_forpast=30d&limit=100",
+        "error": "",
+        "records": 7,
+        "kept": 0,
+        "phase": "archive",
+        "budget": "34/60"
+      },
+      {
+        "ts": "2026-12-01T00:11:20.888Z",
+        "source": "gosplan",
+        "query": "турбина (223, архив стр.2)",
+        "ok": true,
+        "http": 200,
+        "ms": 45718,
+        "bytes": 2,
+        "url": "https://v2test.gosplan.info/fz223/purchases?object_info=%D1%82%D1%83%D1%80%D0%B1%D0%B8%D0%BD%D0%B0&stage=3&published_forpast=30d&limit=100&skip=100",
+        "error": "",
+        "records": 0,
+        "kept": 0,
+        "phase": "archive",
+        "budget": "35/60"
+      },
+      {
+        "ts": "2026-12-01T00:12:06.443Z",
+        "source": "gosplan",
+        "query": "уплотнение (223, действующие)",
+        "ok": true,
+        "http": 200,
+        "ms": 45555,
+        "bytes": 10840,
+        "url": "https://v2test.gosplan.info/fz223/purchases?object_info=%D1%83%D0%BF%D0%BB%D0%BE%D1%82%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5&stage=1&limit=100",
+        "error": "",
+        "records": 14,
+        "kept": 5,
+        "phase": "active",
+        "budget": "36/60"
+      },
+      {
+        "ts": "2026-12-01T00:12:16.873Z",
+        "source": "gosplan",
+        "query": "уплотнение (44, действующие)",
+        "ok": true,
+        "http": 200,
+        "ms": 10430,
+        "bytes": 3506,
+        "url": "https://v2test.gosplan.info/fz44/purchases?object_info=%D1%83%D0%BF%D0%BB%D0%BE%D1%82%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5&stage=1&limit=100",
+        "error": "",
+        "records": 3,
+        "kept": 0,
+        "phase": "active",
+        "budget": "37/60"
+      },
+      {
+        "ts": "2026-12-01T00:12:26.678Z",
+        "source": "gosplan",
+        "query": "уплотнение (223, завершённые 30д)",
+        "ok": true,
+        "http": 200,
+        "ms": 9805,
+        "bytes": 7314,
+        "url": "https://v2test.gosplan.info/fz223/purchases?object_info=%D1%83%D0%BF%D0%BB%D0%BE%D1%82%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5&stage=3&published_forpast=30d&limit=100",
+        "error": "",
+        "records": 9,
+        "kept": 1,
+        "phase": "archive",
+        "budget": "38/60"
+      },
+      {
+        "ts": "2026-12-01T00:12:36.477Z",
+        "source": "gosplan",
+        "query": "уплотнение (44, завершённые 30д)",
+        "ok": true,
+        "http": 200,
+        "ms": 9799,
+        "bytes": 3282,
+        "url": "https://v2test.gosplan.info/fz44/purchases?object_info=%D1%83%D0%BF%D0%BB%D0%BE%D1%82%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5&stage=3&published_forpast=30d&limit=100",
+        "error": "",
+        "records": 3,
+        "kept": 0,
+        "phase": "archive",
+        "budget": "39/60"
+      },
+      {
+        "ts": "2026-12-01T00:12:46.646Z",
+        "source": "gosplan",
+        "query": "уплотнение (223, архив стр.2)",
+        "ok": true,
+        "http": 200,
+        "ms": 10169,
+        "bytes": 2,
+        "url": "https://v2test.gosplan.info/fz223/purchases?object_info=%D1%83%D0%BF%D0%BB%D0%BE%D1%82%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5&stage=3&published_forpast=30d&limit=100&skip=100",
+        "error": "",
+        "records": 0,
+        "kept": 0,
+        "phase": "archive",
+        "budget": "40/60"
+      },
+      {
+        "ts": "2026-12-01T00:12:47.506Z",
+        "source": "gentender",
+        "query": "ИНН 7721632827 (действующие)",
+        "ok": false,
+        "http": 403,
+        "ms": 843,
+        "bytes": 0,
+        "url": "https://gentender.ru/api/tenders/search?customer_key=7721632827&only_active=1&limit=100&offset=0",
+        "error": "HTTP 403",
+        "records": 0,
+        "phase": "active",
+        "budget": "1/720"
+      },
+      {
+        "ts": "2026-12-01T00:12:48.002Z",
+        "source": "gentender",
+        "query": "ИНН 6829012680 (действующие)",
+        "ok": false,
+        "http": 403,
+        "ms": 496,
+        "bytes": 0,
+        "url": "https://gentender.ru/api/tenders/search?customer_key=6829012680&only_active=1&limit=100&offset=0",
+        "error": "HTTP 403",
+        "records": 0,
+        "phase": "active",
+        "budget": "2/720"
+      },
+      {
+        "ts": "2026-12-01T00:12:49.152Z",
+        "source": "gentender",
+        "query": "ИНН 9701087623 (действующие)",
+        "ok": false,
+        "http": 403,
+        "ms": 1150,
+        "bytes": 0,
+        "url": "https://gentender.ru/api/tenders/search?customer_key=9701087623&only_active=1&limit=100&offset=0",
+        "error": "HTTP 403",
+        "records": 0,
+        "phase": "active",
+        "budget": "3/720"
+      },
+      {
+        "ts": "2026-12-01T00:12:50.301Z",
+        "source": "gentender",
+        "query": "ИНН 2460066195 (действующие)",
+        "ok": false,
+        "http": 403,
+        "ms": 1148,
+        "bytes": 0,
+        "url": "https://gentender.ru/api/tenders/search?customer_key=2460066195&only_active=1&limit=100&offset=0",
+        "error": "HTTP 403",
+        "records": 0,
+        "phase": "active",
+        "budget": "4/720"
+      },
+      {
+        "ts": "2026-12-01T00:12:51.451Z",
+        "source": "gentender",
+        "query": "ИНН 1434031363 (действующие)",
+        "ok": false,
+        "http": 403,
+        "ms": 1150,
+        "bytes": 0,
+        "url": "https://gentender.ru/api/tenders/search?customer_key=1434031363&only_active=1&limit=100&offset=0",
+        "error": "HTTP 403",
+        "records": 0,
+        "phase": "active",
+        "budget": "5/720"
+      },
+      {
+        "ts": "2026-12-01T00:12:52.602Z",
+        "source": "gentender",
+        "query": "ИНН 1435028701 (действующие)",
+        "ok": false,
+        "http": 403,
+        "ms": 1151,
+        "bytes": 0,
+        "url": "https://gentender.ru/api/tenders/search?customer_key=1435028701&only_active=1&limit=100&offset=0",
+        "error": "HTTP 403",
+        "records": 0,
+        "phase": "active",
+        "budget": "6/720"
+      },
+      {
+        "ts": "2026-12-01T00:13:15.589Z",
+        "source": "eis-html",
+        "query": "вставка [active]",
+        "ok": false,
+        "http": 0,
+        "records": 0,
+        "error": "fetch failed",
+        "phase": "active",
+        "budget": "1/40"
+      },
+      {
+        "ts": "2026-12-01T00:13:38.580Z",
+        "source": "eis-html",
+        "query": "лопатка [active]",
+        "ok": false,
+        "http": 0,
+        "records": 0,
+        "error": "fetch failed",
+        "phase": "active",
+        "budget": "2/40"
+      },
+      {
+        "ts": "2026-12-01T00:14:01.567Z",
+        "source": "eis-html",
+        "query": "модернизация [active]",
+        "ok": false,
+        "http": 0,
+        "records": 0,
+        "error": "fetch failed",
+        "phase": "active",
+        "budget": "3/40"
+      },
+      {
+        "ts": "2026-12-01T00:14:24.555Z",
+        "source": "eis-html",
+        "query": "напыление [active]",
+        "ok": false,
+        "http": 0,
+        "records": 0,
+        "error": "fetch failed",
+        "phase": "active",
+        "budget": "4/40"
+      }
+    ],
+    "summary": {
+      "total": 580,
+      "unique": 176,
+      "sourceMix": {
+        "gosplan": 112,
+        "gentender": 339,
+        "etpgpb-direct": 22,
+        "tektorg-direct": 48,
+        "fabrikant-direct": 10,
+        "roseltorg-direct": 21,
+        "rad-direct": 3,
+        "ЕИС / ГосПлан API": 15,
+        "ЕИС zakupki.gov.ru": 1,
+        "zakazrf-direct": 2,
+        "ЕИС / HTML": 2,
+        "etpgpb": 1,
+        "tektorg": 1,
+        "roseltorg": 3
+      },
+      "directFirstPct": 18.3,
+      "directCoveragePct": 18.3,
+      "recordsPer100Requests": 195.6,
+      "matchedOrg": 580,
+      "active": 51,
+      "archive": 529,
+      "bySource": {
+        "EIS": 136,
+        "RAD": 54,
+        "ROS": 65,
+        "SBER_B2B": 25,
+        "SBER": 64,
+        "TEK": 118,
+        "GPB": 57,
+        "B2B": 23,
+        "ZAKAZ": 25,
+        "FAB": 11,
+        "PORTAL_POST": 1,
+        "BIDZAAR": 1
+      },
+      "sources": [
+        {
+          "name": "tektorg-direct",
+          "available": false,
+          "requests": 5,
+          "okRequests": 0,
+          "records": 0,
+          "errors": 5,
+          "errorItems": [
+            {
+              "source": "tektorg-direct",
+              "query": "вставка",
+              "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+            },
+            {
+              "source": "tektorg-direct",
+              "query": "лопатка",
+              "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+            },
+            {
+              "source": "tektorg-direct",
+              "query": "модернизация",
+              "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+            },
+            {
+              "source": "tektorg-direct",
+              "query": "напыление",
+              "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+            },
+            {
+              "source": "tektorg-direct",
+              "query": "порошковой",
+              "error": "HTTP 403"
+            }
+          ]
+        },
+        {
+          "name": "etpgpb-direct",
+          "available": false,
+          "requests": 5,
+          "okRequests": 0,
+          "records": 0,
+          "errors": 5,
+          "errorItems": [
+            {
+              "source": "etpgpb-direct",
+              "query": "вставка",
+              "error": "fetch failed"
+            },
+            {
+              "source": "etpgpb-direct",
+              "query": "лопатка",
+              "error": "fetch failed"
+            },
+            {
+              "source": "etpgpb-direct",
+              "query": "модернизация",
+              "error": "fetch failed"
+            },
+            {
+              "source": "etpgpb-direct",
+              "query": "напыление",
+              "error": "fetch failed"
+            },
+            {
+              "source": "etpgpb-direct",
+              "query": "порошковой",
+              "error": "fetch failed"
+            }
+          ]
+        },
+        {
+          "name": "roseltorg-direct",
+          "available": false,
+          "requests": 5,
+          "okRequests": 0,
+          "records": 0,
+          "errors": 5,
+          "errorItems": [
+            {
+              "source": "roseltorg-direct",
+              "query": "вставка",
+              "error": "fetch failed"
+            },
+            {
+              "source": "roseltorg-direct",
+              "query": "лопатка",
+              "error": "fetch failed"
+            },
+            {
+              "source": "roseltorg-direct",
+              "query": "модернизация",
+              "error": "fetch failed"
+            },
+            {
+              "source": "roseltorg-direct",
+              "query": "напыление",
+              "error": "fetch failed"
+            },
+            {
+              "source": "roseltorg-direct",
+              "query": "порошковой",
+              "error": "fetch failed"
+            }
+          ]
+        },
+        {
+          "name": "rad-direct",
+          "available": true,
+          "requests": 15,
+          "okRequests": 15,
+          "records": 112,
+          "errors": 0,
+          "errorItems": []
+        },
+        {
+          "name": "fabrikant-direct",
+          "available": false,
+          "requests": 5,
+          "okRequests": 0,
+          "records": 0,
+          "errors": 5,
+          "errorItems": [
+            {
+              "source": "fabrikant-direct",
+              "query": "вставка",
+              "error": "fetch failed"
+            },
+            {
+              "source": "fabrikant-direct",
+              "query": "лопатка",
+              "error": "fetch failed"
+            },
+            {
+              "source": "fabrikant-direct",
+              "query": "модернизация",
+              "error": "fetch failed"
+            },
+            {
+              "source": "fabrikant-direct",
+              "query": "напыление",
+              "error": "fetch failed"
+            },
+            {
+              "source": "fabrikant-direct",
+              "query": "порошковой",
+              "error": "fetch failed"
+            }
+          ]
+        },
+        {
+          "name": "zakazrf-direct",
+          "available": false,
+          "requests": 5,
+          "okRequests": 0,
+          "records": 0,
+          "errors": 5,
+          "errorItems": [
+            {
+              "source": "zakazrf-direct",
+              "query": "вставка",
+              "error": "fetch failed"
+            },
+            {
+              "source": "zakazrf-direct",
+              "query": "лопатка",
+              "error": "fetch failed"
+            },
+            {
+              "source": "zakazrf-direct",
+              "query": "модернизация",
+              "error": "fetch failed"
+            },
+            {
+              "source": "zakazrf-direct",
+              "query": "напыление",
+              "error": "fetch failed"
+            },
+            {
+              "source": "zakazrf-direct",
+              "query": "порошковой",
+              "error": "fetch failed"
+            }
+          ]
+        },
+        {
+          "name": "gosplan",
+          "available": true,
+          "requests": 40,
+          "okRequests": 36,
+          "records": 64,
+          "errors": 4,
+          "errorItems": [
+            {
+              "source": "gosplan",
+              "query": "модернизация (223, завершённые 30д)",
+              "error": "HTTP 429"
+            },
+            {
+              "source": "gosplan",
+              "query": "напыление (44, завершённые 30д)",
+              "error": "HTTP 429"
+            },
+            {
+              "source": "gosplan",
+              "query": "ремонт (223, действующие)",
+              "error": "HTTP 429"
+            },
+            {
+              "source": "gosplan",
+              "query": "ремонт (223, архив стр.2)",
+              "error": "HTTP 429"
+            }
+          ]
+        },
+        {
+          "name": "gentender",
+          "available": false,
+          "requests": 6,
+          "okRequests": 0,
+          "records": 0,
+          "errors": 6,
+          "errorItems": [
+            {
+              "source": "gentender",
+              "query": "ИНН 7721632827 (действующие)",
+              "error": "HTTP 403"
+            },
+            {
+              "source": "gentender",
+              "query": "ИНН 6829012680 (действующие)",
+              "error": "HTTP 403"
+            },
+            {
+              "source": "gentender",
+              "query": "ИНН 9701087623 (действующие)",
+              "error": "HTTP 403"
+            },
+            {
+              "source": "gentender",
+              "query": "ИНН 2460066195 (действующие)",
+              "error": "HTTP 403"
+            },
+            {
+              "source": "gentender",
+              "query": "ИНН 1434031363 (действующие)",
+              "error": "HTTP 403"
+            },
+            {
+              "source": "gentender",
+              "query": "ИНН 1435028701 (действующие)",
+              "error": "HTTP 403"
+            }
+          ]
+        },
+        {
+          "name": "eis-html",
+          "available": false,
+          "requests": 4,
+          "okRequests": 0,
+          "records": 0,
+          "errors": 4,
+          "errorItems": [
+            {
+              "source": "eis-html",
+              "query": "вставка",
+              "error": "fetch failed"
+            },
+            {
+              "source": "eis-html",
+              "query": "лопатка",
+              "error": "fetch failed"
+            },
+            {
+              "source": "eis-html",
+              "query": "модернизация",
+              "error": "fetch failed"
+            },
+            {
+              "source": "eis-html",
+              "query": "напыление",
+              "error": "fetch failed"
+            }
+          ]
+        }
+      ],
+      "errors": 39,
+      "probeErrors": 12,
+      "probeOk": 4,
+      "droppedNoKeyword": 0,
+      "titlesSuspicious": 0,
+      "localArchived": 203,
+      "newCount": 17,
+      "corroborated": 121,
+      "corroboratedPct": 21,
+      "relevantPerRequest": 1.96,
+      "deepArchive": false,
+      "incrementalFrom": "",
+      "budget": {
+        "gosplan": {
+          "limit": 60,
+          "used": 40,
+          "exhausted": false
+        },
+        "gentender": {
+          "limit": 720,
+          "used": 6,
+          "exhausted": false
+        },
+        "tektorg": {
+          "limit": 40,
+          "used": 0,
+          "exhausted": false
+        },
+        "etpgpb": {
+          "limit": 40,
+          "used": 0,
+          "exhausted": false
+        },
+        "roseltorg": {
+          "limit": 40,
+          "used": 0,
+          "exhausted": false
+        },
+        "tektorg-direct": {
+          "limit": 40,
+          "used": 5,
+          "exhausted": false
+        },
+        "etpgpb-direct": {
+          "limit": 40,
+          "used": 5,
+          "exhausted": false
+        },
+        "roseltorg-direct": {
+          "limit": 40,
+          "used": 5,
+          "exhausted": false
+        },
+        "rad-direct": {
+          "limit": 40,
+          "used": 15,
+          "exhausted": false
+        },
+        "fabrikant-direct": {
+          "limit": 40,
+          "used": 5,
+          "exhausted": false
+        },
+        "zakazrf-direct": {
+          "limit": 40,
+          "used": 5,
+          "exhausted": false
+        },
+        "eis-html": {
+          "limit": 40,
+          "used": 4,
+          "exhausted": false
+        }
+      },
+      "partial": true
+    },
+    "finished": "2026-12-01T00:14:25.275Z"
+  },
+  {
     "started": "2026-11-30T19:37:22.727Z",
     "mode": "scheduled",
     "entries": [
@@ -106507,29 +108354,5 @@
       "partial": true
     },
     "finished": "2026-11-20T21:03:46.923Z"
-  },
-  {
-    "started": "2026-11-20T20:52:44.678Z",
-    "mode": "scheduled",
-    "entries": [
-      {
-        "ts": "2026-11-20T20:52:44.929Z",
-        "source": "refilter",
-        "query": "registry match",
-        "ok": true,
-        "records": 133,
-        "kept": 133,
-        "droppedNoKeyword": 0,
-        "budget": ""
-      }
-    ],
-    "summary": {
-      "total": 133,
-      "unique": 133,
-      "matchedOrg": 133,
-      "droppedNoKeyword": 0,
-      "errors": 0
-    },
-    "finished": "2026-11-20T20:52:44.929Z"
   }
 ]
