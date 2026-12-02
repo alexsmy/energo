@@ -1,15 +1,15 @@
 {
-  "lastRun": "2026-12-01T00:15:00.670Z",
+  "lastRun": "2026-12-02T03:18:46.351Z",
   "mode": "live",
-  "total": 581,
-  "unique": 201,
+  "total": 595,
+  "unique": 200,
   "sourceMix": {
-    "gosplan": 113,
+    "gosplan": 128,
     "gentender": 339,
     "etpgpb-direct": 22,
-    "tektorg-direct": 48,
     "fabrikant-direct": 10,
     "roseltorg-direct": 21,
+    "tektorg-direct": 47,
     "rad-direct": 3,
     "ЕИС / ГосПлан API": 15,
     "ЕИС zakupki.gov.ru": 1,
@@ -19,20 +19,20 @@
     "tektorg": 1,
     "roseltorg": 3
   },
-  "directFirstPct": 18.2,
-  "directCoveragePct": 18.2,
-  "recordsPer100Requests": 223.3,
-  "matchedOrg": 581,
-  "active": 238,
-  "archive": 343,
+  "directFirstPct": 17.6,
+  "directCoveragePct": 17.6,
+  "recordsPer100Requests": 222.2,
+  "matchedOrg": 595,
+  "active": 62,
+  "archive": 533,
   "bySource": {
-    "EIS": 137,
+    "EIS": 152,
     "RAD": 54,
     "ROS": 65,
-    "SBER_B2B": 25,
     "SBER": 64,
-    "TEK": 118,
+    "TEK": 117,
     "GPB": 57,
+    "SBER_B2B": 25,
     "B2B": 23,
     "ZAKAZ": 25,
     "FAB": 11,
@@ -228,23 +228,28 @@
       "name": "gosplan",
       "available": true,
       "requests": 40,
-      "okRequests": 37,
-      "records": 89,
-      "errors": 3,
+      "okRequests": 36,
+      "records": 88,
+      "errors": 4,
       "errorItems": [
         {
           "source": "gosplan",
-          "query": "лопатка (223, завершённые 30д)",
+          "query": "вставка (223, архив стр.2)",
           "error": "HTTP 429"
         },
         {
           "source": "gosplan",
-          "query": "турбина (223, архив стр.2)",
+          "query": "лопатка (223, действующие)",
           "error": "HTTP 429"
         },
         {
           "source": "gosplan",
-          "query": "уплотнение (223, действующие)",
+          "query": "турбина (223, завершённые 30д)",
+          "error": "HTTP 429"
+        },
+        {
+          "source": "gosplan",
+          "query": "уплотнение (223, архив стр.2)",
           "error": "HTTP 429"
         }
       ]
@@ -320,16 +325,16 @@
       ]
     }
   ],
-  "errors": 38,
+  "errors": 39,
   "probeErrors": 12,
   "probeOk": 4,
   "droppedNoKeyword": 0,
   "titlesSuspicious": 0,
-  "localArchived": 17,
-  "newCount": 18,
-  "corroborated": 121,
+  "localArchived": 179,
+  "newCount": 32,
+  "corroborated": 127,
   "corroboratedPct": 21,
-  "relevantPerRequest": 2.23,
+  "relevantPerRequest": 2.22,
   "deepArchive": false,
   "incrementalFrom": "",
   "budget": {
