@@ -1,8 +1,8 @@
 {
-  "lastRun": "2026-12-02T03:18:46.351Z",
+  "lastRun": "2026-12-02T08:10:59.763Z",
   "mode": "live",
   "total": 595,
-  "unique": 200,
+  "unique": 180,
   "sourceMix": {
     "gosplan": 128,
     "gentender": 339,
@@ -21,10 +21,10 @@
   },
   "directFirstPct": 17.6,
   "directCoveragePct": 17.6,
-  "recordsPer100Requests": 222.2,
+  "recordsPer100Requests": 200,
   "matchedOrg": 595,
-  "active": 62,
-  "archive": 533,
+  "active": 206,
+  "archive": 389,
   "bySource": {
     "EIS": 152,
     "RAD": 54,
@@ -228,10 +228,20 @@
       "name": "gosplan",
       "available": true,
       "requests": 40,
-      "okRequests": 36,
-      "records": 88,
-      "errors": 4,
+      "okRequests": 33,
+      "records": 68,
+      "errors": 7,
       "errorItems": [
+        {
+          "source": "gosplan",
+          "query": "вставка (44, действующие)",
+          "error": "HTTP 429"
+        },
+        {
+          "source": "gosplan",
+          "query": "вставка (223, завершённые 30д)",
+          "error": "HTTP 429"
+        },
         {
           "source": "gosplan",
           "query": "вставка (223, архив стр.2)",
@@ -244,12 +254,17 @@
         },
         {
           "source": "gosplan",
-          "query": "турбина (223, завершённые 30д)",
+          "query": "турбина (223, действующие)",
           "error": "HTTP 429"
         },
         {
           "source": "gosplan",
-          "query": "уплотнение (223, архив стр.2)",
+          "query": "турбина (44, действующие)",
+          "error": "HTTP 429"
+        },
+        {
+          "source": "gosplan",
+          "query": "уплотнение (44, действующие)",
           "error": "HTTP 429"
         }
       ]
@@ -325,16 +340,16 @@
       ]
     }
   ],
-  "errors": 39,
-  "probeErrors": 12,
-  "probeOk": 4,
+  "errors": 42,
+  "probeErrors": 11,
+  "probeOk": 5,
   "droppedNoKeyword": 0,
   "titlesSuspicious": 0,
-  "localArchived": 179,
+  "localArchived": 35,
   "newCount": 32,
-  "corroborated": 127,
-  "corroboratedPct": 21,
-  "relevantPerRequest": 2.22,
+  "corroborated": 128,
+  "corroboratedPct": 22,
+  "relevantPerRequest": 2,
   "deepArchive": false,
   "incrementalFrom": "",
   "budget": {
