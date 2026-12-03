@@ -1,10 +1,10 @@
 {
-  "lastRun": "2026-12-03T00:00:28.930Z",
+  "lastRun": "2026-12-03T08:00:08.649Z",
   "mode": "live",
-  "total": 586,
-  "unique": 203,
+  "total": 594,
+  "unique": 211,
   "sourceMix": {
-    "gosplan": 131,
+    "gosplan": 139,
     "gentender": 331,
     "etpgpb-direct": 22,
     "fabrikant-direct": 10,
@@ -18,14 +18,14 @@
     "etpgpb": 1,
     "roseltorg": 3
   },
-  "directFirstPct": 17.4,
-  "directCoveragePct": 17.4,
-  "recordsPer100Requests": 225.6,
-  "matchedOrg": 586,
-  "active": 52,
-  "archive": 534,
+  "directFirstPct": 17.2,
+  "directCoveragePct": 17.2,
+  "recordsPer100Requests": 234.4,
+  "matchedOrg": 594,
+  "active": 203,
+  "archive": 391,
   "bySource": {
-    "EIS": 155,
+    "EIS": 163,
     "RAD": 53,
     "ROS": 63,
     "SBER": 63,
@@ -227,28 +227,13 @@
       "name": "gosplan",
       "available": true,
       "requests": 40,
-      "okRequests": 36,
-      "records": 91,
-      "errors": 4,
+      "okRequests": 39,
+      "records": 99,
+      "errors": 1,
       "errorItems": [
         {
           "source": "gosplan",
-          "query": "вставка (44, действующие)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "порошковой (223, архив стр.2)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "ремонт (223, действующие)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "ремонт (44, действующие)",
+          "query": "вставка (44, завершённые 30д)",
           "error": "HTTP 429"
         }
       ]
@@ -324,16 +309,16 @@
       ]
     }
   ],
-  "errors": 39,
+  "errors": 36,
   "probeErrors": 12,
   "probeOk": 4,
   "droppedNoKeyword": 0,
   "titlesSuspicious": 0,
-  "localArchived": 156,
-  "newCount": 35,
-  "corroborated": 123,
+  "localArchived": 11,
+  "newCount": 41,
+  "corroborated": 124,
   "corroboratedPct": 21,
-  "relevantPerRequest": 2.26,
+  "relevantPerRequest": 2.34,
   "deepArchive": false,
   "incrementalFrom": "",
   "budget": {
