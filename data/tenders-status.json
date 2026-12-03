@@ -1,41 +1,40 @@
 {
-  "lastRun": "2026-12-02T08:10:59.763Z",
+  "lastRun": "2026-12-03T00:00:28.930Z",
   "mode": "live",
-  "total": 595,
-  "unique": 180,
+  "total": 586,
+  "unique": 203,
   "sourceMix": {
-    "gosplan": 128,
-    "gentender": 339,
+    "gosplan": 131,
+    "gentender": 331,
     "etpgpb-direct": 22,
     "fabrikant-direct": 10,
     "roseltorg-direct": 21,
-    "tektorg-direct": 47,
+    "tektorg-direct": 45,
     "rad-direct": 3,
     "ЕИС / ГосПлан API": 15,
     "ЕИС zakupki.gov.ru": 1,
-    "zakazrf-direct": 2,
+    "zakazrf-direct": 1,
     "ЕИС / HTML": 2,
     "etpgpb": 1,
-    "tektorg": 1,
     "roseltorg": 3
   },
-  "directFirstPct": 17.6,
-  "directCoveragePct": 17.6,
-  "recordsPer100Requests": 200,
-  "matchedOrg": 595,
-  "active": 206,
-  "archive": 389,
+  "directFirstPct": 17.4,
+  "directCoveragePct": 17.4,
+  "recordsPer100Requests": 225.6,
+  "matchedOrg": 586,
+  "active": 52,
+  "archive": 534,
   "bySource": {
-    "EIS": 152,
-    "RAD": 54,
-    "ROS": 65,
-    "SBER": 64,
-    "TEK": 117,
+    "EIS": 155,
+    "RAD": 53,
+    "ROS": 63,
+    "SBER": 63,
+    "TEK": 114,
     "GPB": 57,
     "SBER_B2B": 25,
-    "B2B": 23,
-    "ZAKAZ": 25,
+    "B2B": 22,
     "FAB": 11,
+    "ZAKAZ": 21,
     "PORTAL_POST": 1,
     "BIDZAAR": 1
   },
@@ -228,9 +227,9 @@
       "name": "gosplan",
       "available": true,
       "requests": 40,
-      "okRequests": 33,
-      "records": 68,
-      "errors": 7,
+      "okRequests": 36,
+      "records": 91,
+      "errors": 4,
       "errorItems": [
         {
           "source": "gosplan",
@@ -239,32 +238,17 @@
         },
         {
           "source": "gosplan",
-          "query": "вставка (223, завершённые 30д)",
+          "query": "порошковой (223, архив стр.2)",
           "error": "HTTP 429"
         },
         {
           "source": "gosplan",
-          "query": "вставка (223, архив стр.2)",
+          "query": "ремонт (223, действующие)",
           "error": "HTTP 429"
         },
         {
           "source": "gosplan",
-          "query": "лопатка (223, действующие)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "турбина (223, действующие)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "турбина (44, действующие)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "уплотнение (44, действующие)",
+          "query": "ремонт (44, действующие)",
           "error": "HTTP 429"
         }
       ]
@@ -340,16 +324,16 @@
       ]
     }
   ],
-  "errors": 42,
-  "probeErrors": 11,
-  "probeOk": 5,
+  "errors": 39,
+  "probeErrors": 12,
+  "probeOk": 4,
   "droppedNoKeyword": 0,
   "titlesSuspicious": 0,
-  "localArchived": 35,
-  "newCount": 32,
-  "corroborated": 128,
-  "corroboratedPct": 22,
-  "relevantPerRequest": 2,
+  "localArchived": 156,
+  "newCount": 35,
+  "corroborated": 123,
+  "corroboratedPct": 21,
+  "relevantPerRequest": 2.26,
   "deepArchive": false,
   "incrementalFrom": "",
   "budget": {
