@@ -1,10 +1,10 @@
 {
-  "lastRun": "2026-12-04T02:56:25.256Z",
+  "lastRun": "2026-12-04T13:45:53.866Z",
   "mode": "live",
-  "total": 589,
-  "unique": 198,
+  "total": 592,
+  "unique": 152,
   "sourceMix": {
-    "gosplan": 143,
+    "gosplan": 146,
     "gentender": 326,
     "fabrikant-direct": 10,
     "etpgpb-direct": 21,
@@ -18,14 +18,14 @@
     "etpgpb": 1,
     "roseltorg": 3
   },
-  "directFirstPct": 16.8,
-  "directCoveragePct": 16.8,
-  "recordsPer100Requests": 220,
-  "matchedOrg": 589,
-  "active": 54,
-  "archive": 535,
+  "directFirstPct": 16.7,
+  "directCoveragePct": 16.7,
+  "recordsPer100Requests": 205.4,
+  "matchedOrg": 592,
+  "active": 149,
+  "archive": 443,
   "bySource": {
-    "EIS": 166,
+    "EIS": 169,
     "RAD": 53,
     "ROS": 63,
     "SBER": 63,
@@ -149,7 +149,7 @@
       "available": true,
       "requests": 15,
       "okRequests": 15,
-      "records": 111,
+      "records": 112,
       "errors": 0,
       "errorItems": []
     },
@@ -226,39 +226,49 @@
     {
       "name": "gosplan",
       "available": true,
-      "requests": 40,
-      "okRequests": 34,
-      "records": 87,
-      "errors": 6,
+      "requests": 24,
+      "okRequests": 16,
+      "records": 40,
+      "errors": 8,
       "errorItems": [
         {
           "source": "gosplan",
-          "query": "вставка (223, действующие)",
+          "query": "вставка (223, завершённые 30д)",
           "error": "HTTP 429"
         },
         {
           "source": "gosplan",
-          "query": "лопатка (223, действующие)",
+          "query": "модернизация (44, действующие)",
           "error": "HTTP 429"
         },
         {
           "source": "gosplan",
-          "query": "лопатка (44, действующие)",
+          "query": "напыление (223, действующие)",
           "error": "HTTP 429"
         },
         {
           "source": "gosplan",
-          "query": "ремонт (223, архив стр.2)",
+          "query": "напыление (223, архив стр.2)",
           "error": "HTTP 429"
         },
         {
           "source": "gosplan",
-          "query": "турбина (44, действующие)",
+          "query": "порошковой (223, действующие)",
           "error": "HTTP 429"
         },
         {
           "source": "gosplan",
-          "query": "уплотнение (44, завершённые 30д)",
+          "query": "порошковой (44, действующие)",
+          "error": "HTTP 429"
+        },
+        {
+          "source": "gosplan",
+          "query": "порошковой (223, завершённые 30д)",
+          "error": "HTTP 429"
+        },
+        {
+          "source": "gosplan",
+          "query": "порошковой (44, завершённые 30д)",
           "error": "HTTP 429"
         }
       ]
@@ -334,22 +344,22 @@
       ]
     }
   ],
-  "errors": 41,
+  "errors": 43,
   "probeErrors": 12,
   "probeOk": 4,
   "droppedNoKeyword": 0,
   "titlesSuspicious": 0,
-  "localArchived": 131,
-  "newCount": 16,
-  "corroborated": 121,
+  "localArchived": 39,
+  "newCount": 19,
+  "corroborated": 122,
   "corroboratedPct": 21,
-  "relevantPerRequest": 2.2,
+  "relevantPerRequest": 2.05,
   "deepArchive": false,
   "incrementalFrom": "",
   "budget": {
     "gosplan": {
       "limit": 60,
-      "used": 40,
+      "used": 24,
       "exhausted": false
     },
     "gentender": {
