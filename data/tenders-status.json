@@ -1,39 +1,39 @@
 {
-  "lastRun": "2026-12-04T13:45:53.866Z",
+  "lastRun": "2026-12-07T20:01:40.579Z",
   "mode": "live",
-  "total": 592,
-  "unique": 152,
+  "total": 571,
+  "unique": 174,
   "sourceMix": {
-    "gosplan": 146,
-    "gentender": 326,
+    "gosplan": 153,
+    "gentender": 310,
     "fabrikant-direct": 10,
-    "etpgpb-direct": 21,
-    "tektorg-direct": 43,
+    "etpgpb-direct": 20,
+    "tektorg-direct": 34,
     "rad-direct": 3,
     "roseltorg-direct": 21,
-    "ЕИС / ГосПлан API": 14,
+    "ЕИС / ГосПлан API": 12,
     "ЕИС zakupki.gov.ru": 1,
     "zakazrf-direct": 1,
     "ЕИС / HTML": 2,
     "etpgpb": 1,
     "roseltorg": 3
   },
-  "directFirstPct": 16.7,
-  "directCoveragePct": 16.7,
-  "recordsPer100Requests": 205.4,
-  "matchedOrg": 592,
-  "active": 149,
-  "archive": 443,
+  "directFirstPct": 15.6,
+  "directCoveragePct": 15.6,
+  "recordsPer100Requests": 193.3,
+  "matchedOrg": 571,
+  "active": 61,
+  "archive": 510,
   "bySource": {
-    "EIS": 169,
-    "RAD": 53,
-    "ROS": 63,
-    "SBER": 63,
-    "TEK": 111,
-    "GPB": 56,
-    "B2B": 20,
+    "EIS": 174,
+    "RAD": 47,
+    "ROS": 61,
+    "SBER": 61,
+    "TEK": 101,
+    "GPB": 54,
+    "B2B": 17,
     "FAB": 11,
-    "SBER_B2B": 24,
+    "SBER_B2B": 23,
     "ZAKAZ": 20,
     "PORTAL_POST": 1,
     "BIDZAAR": 1
@@ -226,39 +226,24 @@
     {
       "name": "gosplan",
       "available": true,
-      "requests": 24,
-      "okRequests": 16,
-      "records": 40,
-      "errors": 8,
+      "requests": 40,
+      "okRequests": 35,
+      "records": 62,
+      "errors": 5,
       "errorItems": [
         {
           "source": "gosplan",
-          "query": "вставка (223, завершённые 30д)",
+          "query": "лопатка (223, действующие)",
           "error": "HTTP 429"
         },
         {
           "source": "gosplan",
-          "query": "модернизация (44, действующие)",
+          "query": "лопатка (44, действующие)",
           "error": "HTTP 429"
         },
         {
           "source": "gosplan",
-          "query": "напыление (223, действующие)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "напыление (223, архив стр.2)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "порошковой (223, действующие)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "порошковой (44, действующие)",
+          "query": "напыление (223, завершённые 30д)",
           "error": "HTTP 429"
         },
         {
@@ -268,7 +253,7 @@
         },
         {
           "source": "gosplan",
-          "query": "порошковой (44, завершённые 30д)",
+          "query": "турбина (223, действующие)",
           "error": "HTTP 429"
         }
       ]
@@ -288,7 +273,17 @@
         },
         {
           "source": "gentender",
+          "query": "ИНН 7721632827 (архив)",
+          "error": "HTTP 403"
+        },
+        {
+          "source": "gentender",
           "query": "ИНН 6829012680 (действующие)",
+          "error": "HTTP 403"
+        },
+        {
+          "source": "gentender",
+          "query": "ИНН 6829012680 (архив)",
           "error": "HTTP 403"
         },
         {
@@ -298,17 +293,7 @@
         },
         {
           "source": "gentender",
-          "query": "ИНН 2460066195 (действующие)",
-          "error": "HTTP 403"
-        },
-        {
-          "source": "gentender",
-          "query": "ИНН 1434031363 (действующие)",
-          "error": "HTTP 403"
-        },
-        {
-          "source": "gentender",
-          "query": "ИНН 1435028701 (действующие)",
+          "query": "ИНН 9701087623 (архив)",
           "error": "HTTP 403"
         }
       ]
@@ -344,22 +329,22 @@
       ]
     }
   ],
-  "errors": 43,
+  "errors": 40,
   "probeErrors": 12,
   "probeOk": 4,
   "droppedNoKeyword": 0,
   "titlesSuspicious": 0,
-  "localArchived": 39,
-  "newCount": 19,
-  "corroborated": 122,
-  "corroboratedPct": 21,
-  "relevantPerRequest": 2.05,
-  "deepArchive": false,
+  "localArchived": 107,
+  "newCount": 45,
+  "corroborated": 108,
+  "corroboratedPct": 19,
+  "relevantPerRequest": 1.93,
+  "deepArchive": true,
   "incrementalFrom": "",
   "budget": {
     "gosplan": {
       "limit": 60,
-      "used": 24,
+      "used": 40,
       "exhausted": false
     },
     "gentender": {

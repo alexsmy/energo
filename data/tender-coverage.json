@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T13:45:53.866Z",
+  "updated": "2026-12-07T20:01:40.579Z",
   "inns": {
     "1102016594": {
       "name": "Транснефть - Север",
@@ -7,7 +7,7 @@
       "lastArchive": "",
       "total": 25,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "1102024468": {
       "name": "Газпром трансгаз Ухта",
@@ -15,7 +15,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "1434031363": {
       "name": "ДГК",
@@ -23,7 +23,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 36,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "1435028701": {
       "name": "Якутскэнерго",
@@ -31,7 +31,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 26,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "1435117944": {
       "name": "Сахаэнерго",
@@ -39,7 +39,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 20,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "1600000036": {
       "name": "Газпром трансгаз Казань",
@@ -47,7 +47,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "1639021461": {
       "name": "КамЭнергоРемонт",
@@ -55,7 +55,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "1644003838": {
       "name": "Татнефть",
@@ -63,7 +63,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "1645000340": {
       "name": "Транснефть - Прикамье",
@@ -71,7 +71,7 @@
       "lastArchive": "",
       "total": 31,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "1656002652": {
       "name": "Казанский вертолётный завод",
@@ -79,7 +79,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "1657005416": {
       "name": "КМПО",
@@ -87,7 +87,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "1657036630": {
       "name": "Татэнерго",
@@ -95,7 +95,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 29,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "1657048240": {
       "name": "КЭР-Холдинг",
@@ -103,7 +103,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "1660004878": {
       "name": "Казанькомпрессормаш",
@@ -111,7 +111,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "1660301260": {
       "name": "ТРЭМ-Казань",
@@ -119,7 +119,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 13,
-      "covered": true
+      "covered": false
     },
     "1661000749": {
       "name": "Фирма «МВЕН»",
@@ -127,7 +127,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "1841015504": {
       "name": "ЦСТ (ZALA Aero Group)",
@@ -135,7 +135,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "1901067718": {
       "name": "Енисейская ТГК (ТГК-13)",
@@ -143,7 +143,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 17,
-      "covered": true
+      "covered": false
     },
     "2224173758": {
       "name": "Сибэнергомаш – БКЗ",
@@ -151,7 +151,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "2308128945": {
       "name": "Газпром трансгаз Краснодар",
@@ -159,7 +159,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "2310040800": {
       "name": "КТК-Р",
@@ -167,7 +167,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "2315004404": {
       "name": "НМТП",
@@ -175,7 +175,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "2315072242": {
       "name": "Черномортранснефть",
@@ -183,7 +183,7 @@
       "lastArchive": "",
       "total": 5,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "2315143060": {
       "name": "Транснефть-Терминал (ТНТ)",
@@ -191,7 +191,7 @@
       "lastArchive": "",
       "total": 1,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "2320109650": {
       "name": "Интер РАО",
@@ -199,7 +199,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 17,
-      "covered": true
+      "covered": false
     },
     "2420002597": {
       "name": "Богучанская ГЭС",
@@ -207,7 +207,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 17,
-      "covered": true
+      "covered": false
     },
     "2457058356": {
       "name": "НТЭК",
@@ -215,7 +215,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 35,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "2460040655": {
       "name": "Газпром закупки",
@@ -223,7 +223,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "2460066195": {
       "name": "РусГидро",
@@ -231,7 +231,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 17,
-      "covered": true
+      "covered": false
     },
     "2462028886": {
       "name": "СибЭР",
@@ -239,7 +239,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "2464036561": {
       "name": "Славнефть-Красноярскнефтегаз",
@@ -247,7 +247,7 @@
       "lastArchive": "",
       "total": 3,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "2501002394": {
       "name": "ААК «Прогресс» им. Н.И. Сазыкина",
@@ -255,7 +255,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "2508081814": {
       "name": "Транснефть - Порт Козьмино",
@@ -263,7 +263,7 @@
       "lastArchive": "",
       "total": 6,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "2536210349": {
       "name": "ЦСД (Дальзавод)",
@@ -271,7 +271,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "2607018122": {
       "name": "ОГК-2",
@@ -279,7 +279,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 16,
-      "covered": true
+      "covered": false
     },
     "2636032629": {
       "name": "Газпром трансгаз Ставрополь",
@@ -287,7 +287,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "2721111590": {
       "name": "Дальэнергомаш",
@@ -295,7 +295,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "2724132118": {
       "name": "Транснефть - Дальний Восток",
@@ -303,7 +303,7 @@
       "lastArchive": "",
       "total": 12,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "2801133630": {
       "name": "РАО ЭС Востока",
@@ -311,7 +311,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 17,
-      "covered": true
+      "covered": false
     },
     "2902059091": {
       "name": "Севмаш",
@@ -319,7 +319,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "2902060361": {
       "name": "ЦС «Звездочка»",
@@ -327,7 +327,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "2983998001": {
       "name": "Башнефть-Полюс",
@@ -335,7 +335,7 @@
       "lastArchive": "",
       "total": 8,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "3111006980": {
       "name": "Транспорт будущего",
@@ -343,7 +343,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "3123209784": {
       "name": "РТГ (РОСТУРБО)",
@@ -351,7 +351,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 13,
-      "covered": true
+      "covered": false
     },
     "3123315768": {
       "name": "Белэнергомаш – БЗЭМ",
@@ -359,7 +359,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "3235002178": {
       "name": "Транснефть - Дружба",
@@ -367,7 +367,7 @@
       "lastArchive": "",
       "total": 9,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "3435125709": {
       "name": "ОЭП АК Инжиниринг",
@@ -375,7 +375,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "3444070534": {
       "name": "ЛУКОЙЛ-Нижневолжскнефть",
@@ -383,7 +383,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "3661001457": {
       "name": "ГСП Инжиниринг (бывш. Газпроектинжиниринг)",
@@ -391,7 +391,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "3662149488": {
       "name": "Воронежский трансформатор",
@@ -399,7 +399,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "3665087656": {
       "name": "НИИ лопастных машин",
@@ -407,7 +407,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "3800000220": {
       "name": "Иркутскэнерго",
@@ -415,7 +415,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "3801079671": {
       "name": "Транснефть - Восток",
@@ -423,7 +423,7 @@
       "lastArchive": "",
       "total": 15,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "3807002509": {
       "name": "Яковлев",
@@ -431,7 +431,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "3808066311": {
       "name": "Иркутская нефтяная компания (ИНК)",
@@ -439,7 +439,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "3808229774": {
       "name": "Байкальская энергетическая компания",
@@ -447,7 +447,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 90,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "3808271889": {
       "name": "БЭК-Ремонт",
@@ -455,7 +455,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "3900000111": {
       "name": "ПСЗ «Янтарь»",
@@ -463,7 +463,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 5,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "3906385641": {
       "name": "Эн+ Груп",
@@ -471,7 +471,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "3913501370": {
       "name": "150 АРЗ (Светлый)",
@@ -479,7 +479,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "4000000255": {
       "name": "Калужский двигатель (КАДВИ)",
@@ -487,7 +487,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "4026007424": {
       "name": "Калужский турбинный завод",
@@ -495,7 +495,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "4100000668": {
       "name": "Камчатскэнерго",
@@ -503,7 +503,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 19,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "4200000333": {
       "name": "Кузбассэнерго",
@@ -511,7 +511,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 17,
-      "covered": true
+      "covered": false
     },
     "7721632827": {
       "name": "Концерн «Росэнергоатом»",
@@ -519,7 +519,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 17,
-      "covered": true
+      "covered": false
     },
     "6829012680": {
       "name": "РИР Энерго",
@@ -527,7 +527,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 47,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "9701087623": {
       "name": "Росатом Возобновляемая энергия",
@@ -535,7 +535,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 7,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "4909047148": {
       "name": "Магаданэнерго",
@@ -543,7 +543,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 14,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "6500000024": {
       "name": "Сахалинэнерго",
@@ -551,7 +551,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 58,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "8700000339": {
       "name": "Чукотэнерго",
@@ -559,7 +559,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 1,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "4908000718": {
       "name": "Колымаэнерго",
@@ -567,7 +567,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 4,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "7719019846": {
       "name": "Передвижная энергетика",
@@ -575,7 +575,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 1,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "7703323030": {
       "name": "Газпром энергохолдинг",
@@ -583,7 +583,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 17,
-      "covered": true
+      "covered": false
     },
     "7705035012": {
       "name": "Мосэнерго",
@@ -591,7 +591,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 17,
-      "covered": true
+      "covered": false
     },
     "7841312071": {
       "name": "ТГК-1",
@@ -599,7 +599,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 25,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "7720518494": {
       "name": "МОЭК",
@@ -607,7 +607,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 32,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "5003046281": {
       "name": "Газпром теплоэнерго",
@@ -615,7 +615,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 17,
-      "covered": true
+      "covered": false
     },
     "5190141373": {
       "name": "Мурманская ТЭЦ",
@@ -623,7 +623,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 8,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "7704784450": {
       "name": "Интер РАО — Электрогенерация",
@@ -631,7 +631,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 188,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "0277077282": {
       "name": "Башкирская генерирующая компания",
@@ -639,7 +639,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 58,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "5406323202": {
       "name": "ТГК-11",
@@ -647,7 +647,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 45,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "7017373959": {
       "name": "Томская генерация",
@@ -655,7 +655,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 33,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "6315376946": {
       "name": "Т Плюс",
@@ -663,7 +663,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 166,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "7709832989": {
       "name": "Алтайский филиал СГК",
@@ -671,7 +671,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 16,
-      "covered": true
+      "covered": false
     },
     "5405270340": {
       "name": "СГК-Новосибирск",
@@ -679,7 +679,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 17,
-      "covered": true
+      "covered": false
     },
     "8602067092": {
       "name": "Юнипро",
@@ -687,7 +687,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 17,
-      "covered": true
+      "covered": false
     },
     "7203162698": {
       "name": "Форвард Энерго",
@@ -695,7 +695,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 37,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "6671156423": {
       "name": "ЭЛ5-Энерго",
@@ -703,7 +703,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 1,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "7606053324": {
       "name": "ТГК-2",
@@ -711,7 +711,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 41,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "7534018889": {
       "name": "ТГК-14",
@@ -719,7 +719,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 8,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "7706697347": {
       "name": "Красноярская ГЭС",
@@ -727,7 +727,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 14,
-      "covered": true
+      "covered": false
     },
     "7838129301": {
       "name": "ТЭК СПб",
@@ -735,7 +735,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 25,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "9102070194": {
       "name": "КрымТЭЦ",
@@ -743,7 +743,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "7704863782": {
       "name": "Технопромэкспорт",
@@ -751,7 +751,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "5029112443": {
       "name": "Атомэнергоремонт",
@@ -759,7 +759,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "6345012488": {
       "name": "Гидроремонт-ВКК",
@@ -767,7 +767,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 16,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "7728549952": {
       "name": "Кварц Групп",
@@ -775,7 +775,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7733667768": {
       "name": "ГЭХ ТЭР",
@@ -783,7 +783,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7702721214": {
       "name": "ЭнергоремонТ Плюс",
@@ -791,7 +791,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 13,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "7707625521": {
       "name": "Газпром энергоремонт",
@@ -799,7 +799,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 5,
-      "covered": true
+      "covered": false
     },
     "7705915881": {
       "name": "РОТЕК",
@@ -807,7 +807,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "6660001308": {
       "name": "Уралэнергоремонт",
@@ -815,7 +815,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7730014175": {
       "name": "Электроцентромонтаж",
@@ -823,7 +823,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7802588950": {
       "name": "Русь-Турбо",
@@ -831,7 +831,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7801128069": {
       "name": "ЛЭР-Турбо",
@@ -839,7 +839,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7805370007": {
       "name": "Турбоэнергоремонт",
@@ -847,7 +847,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7724245329": {
       "name": "Теплоэнергомонтаж",
@@ -855,7 +855,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "4632014950": {
       "name": "Промэнергоремонт",
@@ -863,7 +863,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "6659003244": {
       "name": "Уралтурбо",
@@ -871,7 +871,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "7701299247": {
       "name": "ЕвроСибЭнерго-инжиниринг",
@@ -879,7 +879,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7606118807": {
       "name": "ТГК-2 Энергоремонт",
@@ -887,7 +887,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 6,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "7702080289": {
       "name": "Завод турбинных лопаток",
@@ -895,7 +895,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "6673100680": {
       "name": "Уральский турбинный завод",
@@ -903,7 +903,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7804677772": {
       "name": "Ленинградский металлический завод",
@@ -911,7 +911,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7725415380": {
       "name": "Фирма ОРГРЭС",
@@ -919,7 +919,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7725054856": {
       "name": "ВТИ",
@@ -927,7 +927,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7825660956": {
       "name": "НПО ЦКТИ",
@@ -935,7 +935,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "6154023009": {
       "name": "ТКЗ «Красный котельщик»",
@@ -943,7 +943,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "5036040729": {
       "name": "ЗиО-Подольск",
@@ -951,7 +951,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "9706047504": {
       "name": "Росатом Машиностроение",
@@ -959,7 +959,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "5403102702": {
       "name": "Элсиб",
@@ -967,7 +967,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7704312545": {
       "name": "Калининградская генерация",
@@ -975,7 +975,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7706720370": {
       "name": "Интер РАО Сервис",
@@ -983,7 +983,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7729769573": {
       "name": "ГЭХ Сервис газовых турбин",
@@ -991,7 +991,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7721678652": {
       "name": "ЦРМЗ",
@@ -999,7 +999,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7705825187": {
       "name": "Россети Электросетьсервис",
@@ -1007,7 +1007,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 7,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "7704781586": {
       "name": "Турбосервис Рус",
@@ -1015,7 +1015,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "6316100813": {
       "name": "ПНПК",
@@ -1023,7 +1023,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "6663062122": {
       "name": "УЭТМ-Монтаж",
@@ -1031,7 +1031,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7804027534": {
       "name": "СТГТ",
@@ -1039,7 +1039,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "4705036363": {
       "name": "ОДК-Сервис",
@@ -1047,7 +1047,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7724646338": {
       "name": "Завод РЭТО",
@@ -1055,7 +1055,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 3,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "7811737334": {
       "name": "ГЭХ ИА",
@@ -1063,7 +1063,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 1,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "7806369727": {
       "name": "Невский завод",
@@ -1071,7 +1071,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7806151791": {
       "name": "РЭП Холдинг",
@@ -1079,7 +1079,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 1,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "7817311895": {
       "name": "АЭМ-технологии",
@@ -1087,7 +1087,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "5259077666": {
       "name": "ОКБМ Африкантов",
@@ -1095,7 +1095,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7806394392": {
       "name": "ЦКБМ",
@@ -1103,7 +1103,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7610052644": {
       "name": "ОДК-Сатурн",
@@ -1111,7 +1111,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "0273008320": {
       "name": "ОДК-УМПО",
@@ -1119,7 +1119,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7610070114": {
       "name": "ОДК-Газовые турбины",
@@ -1127,7 +1127,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "6143097506": {
       "name": "ЭСД-БиКЗ",
@@ -1135,7 +1135,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "6674239607": {
       "name": "СВЭЛ-Силовые трансформаторы",
@@ -1143,7 +1143,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7718183890": {
       "name": "Электрозавод",
@@ -1151,7 +1151,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7804475617": {
       "name": "Невский трансформатор",
@@ -1159,7 +1159,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7731644035": {
       "name": "ОДК",
@@ -1167,7 +1167,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7838395215": {
       "name": "ОСК",
@@ -1175,7 +1175,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 5,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "5948017501": {
       "name": "Редуктор-ПМ",
@@ -1183,7 +1183,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "5045001885": {
       "name": "СМПП",
@@ -1191,7 +1191,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7802375335": {
       "name": "ОДК-Климов",
@@ -1199,7 +1199,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7733018650": {
       "name": "ММП им. В.В. Чернышёва",
@@ -1207,7 +1207,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7303005071": {
       "name": "УКБП",
@@ -1215,7 +1215,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "5040007594": {
       "name": "РПКБ",
@@ -1223,7 +1223,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "0275074279": {
       "name": "УАПО",
@@ -1231,7 +1231,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "5252000470": {
       "name": "Гидроагрегат",
@@ -1239,7 +1239,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "5402112867": {
       "name": "НАРЗ",
@@ -1247,7 +1247,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7810209170": {
       "name": "СПАРК",
@@ -1255,7 +1255,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "0278179819": {
       "name": "УАП «Гидравлика» (уточнение по локации)",
@@ -1263,7 +1263,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7704274402": {
       "name": "Госкорпорация «Ростех»",
@@ -1271,7 +1271,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7731559044": {
       "name": "АО «Вертолёты России»",
@@ -1279,7 +1279,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7718016666": {
       "name": "НЦВ им. М.Л. Миля и Н.И. Камова",
@@ -1287,7 +1287,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "0323018510": {
       "name": "Улан-Удэнский авиационный завод",
@@ -1295,7 +1295,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "6161021690": {
       "name": "АО «Роствертол»",
@@ -1303,7 +1303,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "0262016287": {
       "name": "КумАПП",
@@ -1311,7 +1311,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7843003128": {
       "name": "Кронштадтский морской завод",
@@ -1319,7 +1319,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7811038760": {
       "name": "Звезда (Санкт-Петербург)",
@@ -1327,7 +1327,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "4706020609": {
       "name": "Невский ССЗ",
@@ -1335,7 +1335,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "9810011977": {
       "name": "НИЦ имени академика А.Н. Крылова",
@@ -1343,7 +1343,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 2,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "5022013517": {
       "name": "Коломенский завод",
@@ -1351,7 +1351,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7805034277": {
       "name": "Северная верфь",
@@ -1359,7 +1359,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 34,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "6230116089": {
       "name": "НАСК",
@@ -1367,7 +1367,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7708619320": {
       "name": "ОАК",
@@ -1375,7 +1375,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7703695246": {
       "name": "КРЭТ",
@@ -1383,7 +1383,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7719265496": {
       "name": "Технодинамика",
@@ -1391,7 +1391,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7704252960": {
       "name": "ВСК (Вертолётная сервисная компания)",
@@ -1399,7 +1399,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7704726240": {
       "name": "Авиаремонт",
@@ -1407,7 +1407,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "6154028021": {
       "name": "ТАНТК им. Г.М. Бериева",
@@ -1415,7 +1415,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "5904007312": {
       "name": "ОДК-Пермские моторы (ОДК-ПМ)",
@@ -1423,7 +1423,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "5904000620": {
       "name": "ОДК-Авиадвигатель",
@@ -1431,7 +1431,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "6319033379": {
       "name": "ОДК-Кузнецов",
@@ -1439,7 +1439,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 1,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "7536080716": {
       "name": "810 АРЗ (Чита)",
@@ -1447,7 +1447,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "6449042335": {
       "name": "356 АРЗ (Энгельс)",
@@ -1455,7 +1455,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7807343496": {
       "name": "419 АРЗ (Санкт-Петербург)",
@@ -1463,7 +1463,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "6664013640": {
       "name": "УЗГА",
@@ -1471,7 +1471,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "5405071094": {
       "name": "СибНИА им. С.А. Чаплыгина",
@@ -1479,7 +1479,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7808035536": {
       "name": "Кронштадт",
@@ -1487,7 +1487,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "9715478507": {
       "name": "Зала Аэро",
@@ -1495,7 +1495,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7801450808": {
       "name": "Геоскан",
@@ -1503,7 +1503,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "5013026848": {
       "name": "Аэрокон",
@@ -1511,7 +1511,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7736050003": {
       "name": "Газпром",
@@ -1519,7 +1519,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "5003028028": {
       "name": "Газпром трансгаз Москва",
@@ -1527,7 +1527,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 2,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "7805018099": {
       "name": "Газпром трансгаз Санкт-Петербург",
@@ -1535,7 +1535,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "0276053659": {
       "name": "Газпром трансгаз Уфа",
@@ -1543,7 +1543,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "8622000931": {
       "name": "Газпром трансгаз Югорск",
@@ -1551,7 +1551,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "8617002073": {
       "name": "Газпром трансгаз Сургут",
@@ -1559,7 +1559,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "6453010110": {
       "name": "Газпром трансгаз Саратов",
@@ -1567,7 +1567,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "5260080007": {
       "name": "Газпром трансгаз Нижний Новгород",
@@ -1575,7 +1575,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7017005289": {
       "name": "Газпром трансгаз Томск",
@@ -1583,7 +1583,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7810483334": {
       "name": "Газпром инвест",
@@ -1591,7 +1591,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "0560022871": {
       "name": "Газпром проектирование",
@@ -1599,7 +1599,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 13,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "5003028155": {
       "name": "Газпром ВНИИГАЗ",
@@ -1607,7 +1607,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7740000044": {
       "name": "Газпром комплектация",
@@ -1615,7 +1615,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "5003065767": {
       "name": "Газпром ПХГ",
@@ -1623,7 +1623,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 6,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "7709105630": {
       "name": "Газэнергосервис",
@@ -1631,7 +1631,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 12,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "7813411480": {
       "name": "НИИПГАЗА",
@@ -1639,7 +1639,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "6449108868": {
       "name": "НПО «Газотурбинные технологии» (НПО «ГТТ»)",
@@ -1647,7 +1647,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7725787250": {
       "name": "ИЦ «Газотурбинные технологии» (7725787250)",
@@ -1655,7 +1655,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7842155505": {
       "name": "Газстройпром",
@@ -1663,7 +1663,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7610092982": {
       "name": "Русские газовые турбины (РГТ)",
@@ -1671,7 +1671,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "6671108370": {
       "name": "Пумори-Энергия",
@@ -1679,7 +1679,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "9709113836": {
       "name": "Ротек Компоненты и Материалы (Ротек КМ)",
@@ -1687,7 +1687,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7703049362": {
       "name": "НПП АРМС",
@@ -1695,7 +1695,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7203001556": {
       "name": "Тюменские моторостроители",
@@ -1703,7 +1703,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "7737106202": {
       "name": "ГСП Ремонт",
@@ -1711,7 +1711,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7731429736": {
       "name": "ОДК Инжиниринг",
@@ -1719,7 +1719,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "9719001539": {
       "name": "ОДК-Турбины большой мощности (ОДК-ТБМ)",
@@ -1727,7 +1727,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "5907001774": {
       "name": "НПО Искра",
@@ -1735,7 +1735,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "5904007337": {
       "name": "Искра-Р",
@@ -1743,7 +1743,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7718016810": {
       "name": "Турбохолод",
@@ -1751,7 +1751,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 15,
-      "covered": true
+      "covered": false
     },
     "7709344220": {
       "name": "ТРЭМ Инжиниринг",
@@ -1759,7 +1759,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 13,
-      "covered": true
+      "covered": false
     },
     "7118022097": {
       "name": "ГЭХ Литейные технологии",
@@ -1767,7 +1767,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 13,
-      "covered": true
+      "covered": false
     },
     "5259006834": {
       "name": "НПЦ АНОД",
@@ -1775,7 +1775,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 13,
-      "covered": true
+      "covered": false
     },
     "7713080756": {
       "name": "ВНИИнефть",
@@ -1783,7 +1783,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 13,
-      "covered": true
+      "covered": false
     },
     "7743714777": {
       "name": "Институт Гидропроект",
@@ -1791,7 +1791,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "7814159353": {
       "name": "Ленгидропроект",
@@ -1799,7 +1799,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 1,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "7716012049": {
       "name": "Теплопроект",
@@ -1807,7 +1807,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 13,
-      "covered": true
+      "covered": false
     },
     "9701038827": {
       "name": "Мосэнергопроект (МЭП)",
@@ -1815,7 +1815,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 3,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "7202157173": {
       "name": "РН-ГИР",
@@ -1823,7 +1823,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 13,
-      "covered": true
+      "covered": false
     },
     "7000028520": {
       "name": "РН-Проектирование Добыча",
@@ -1831,7 +1831,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 29,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "7722001535": {
       "name": "ВНИИ НП",
@@ -1839,7 +1839,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 2,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "7804004400": {
       "name": "ВНИИГ им. Б.Е. Веденеева",
@@ -1847,7 +1847,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 3,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "7708697977": {
       "name": "ГСПИ",
@@ -1855,7 +1855,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 13,
-      "covered": true
+      "covered": false
     },
     "7722497881": {
       "name": "ЦИАМ им. П.И. Баранова",
@@ -1863,7 +1863,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 13,
-      "covered": true
+      "covered": false
     },
     "7701024933": {
       "name": "ВИАМ (НИЦ «Курчатовский институт» — ВИАМ)",
@@ -1871,7 +1871,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 13,
-      "covered": true
+      "covered": false
     },
     "5036101347": {
       "name": "Интер РАО — Инжиниринг",
@@ -1879,7 +1879,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 1,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "7728589190": {
       "name": "Россети НТЦ",
@@ -1887,7 +1887,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 5,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "7706760091": {
       "name": "Росатом Наука",
@@ -1895,7 +1895,7 @@
       "lastArchive": "2026-11-24T13:04:21.643Z",
       "total": 0,
       "emptyStreak": 13,
-      "covered": true
+      "covered": false
     },
     "7706107510": {
       "name": "Роснефть",
@@ -1903,7 +1903,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "7708004767": {
       "name": "ЛУКОЙЛ",
@@ -1911,7 +1911,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "5504036333": {
       "name": "Газпром нефть",
@@ -1919,7 +1919,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "8602060555": {
       "name": "Сургутнефтегаз",
@@ -1927,7 +1927,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "0274051582": {
       "name": "Башнефть",
@@ -1935,7 +1935,7 @@
       "lastArchive": "",
       "total": 74,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "7701350084": {
       "name": "Зарубежнефть",
@@ -1943,7 +1943,7 @@
       "lastArchive": "",
       "total": 1,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "7717133960": {
       "name": "РуссНефть",
@@ -1951,7 +1951,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "7707017509": {
       "name": "Славнефть",
@@ -1959,7 +1959,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "8608048498": {
       "name": "ЛУКОЙЛ-Западная Сибирь",
@@ -1967,7 +1967,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "8618006063": {
       "name": "Газпромнефть-Хантос",
@@ -1975,7 +1975,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "8905000428": {
       "name": "Газпромнефть-Ноябрьскнефтегаз",
@@ -1983,7 +1983,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "8604035473": {
       "name": "РН-Юганскнефтегаз",
@@ -1991,7 +1991,7 @@
       "lastArchive": "",
       "total": 6,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "8913006455": {
       "name": "РН-Пурнефтегаз",
@@ -1999,7 +1999,7 @@
       "lastArchive": "",
       "total": 8,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "8610010727": {
       "name": "РН-Няганьнефтегаз",
@@ -2007,7 +2007,7 @@
       "lastArchive": "",
       "total": 13,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "8605003932": {
       "name": "Славнефть-Мегионнефтегаз",
@@ -2015,7 +2015,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "7017126251": {
       "name": "Газпромнефть-Восток",
@@ -2023,7 +2023,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "6501163102": {
       "name": "ННК-Сахалинморнефтегаз",
@@ -2031,7 +2031,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "5610218014": {
       "name": "Газпромнефть-Оренбург",
@@ -2039,7 +2039,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "7225003194": {
       "name": "РН-Уватнефтегаз",
@@ -2047,7 +2047,7 @@
       "lastArchive": "",
       "total": 15,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "8603089934": {
       "name": "Самотлорнефтегаз",
@@ -2055,7 +2055,7 @@
       "lastArchive": "",
       "total": 14,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "7838395487": {
       "name": "Газпромнефть НТЦ",
@@ -2063,7 +2063,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "7707717910": {
       "name": "ЛУКОЙЛ-Инжиниринг",
@@ -2071,7 +2071,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "7706613770": {
       "name": "РН-Бурение",
@@ -2079,7 +2079,7 @@
       "lastArchive": "",
       "total": 24,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "8601066868": {
       "name": "Газпромнефть-Технологические Партнерства",
@@ -2087,7 +2087,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "7704685184": {
       "name": "Нефтиса",
@@ -2095,7 +2095,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "7706061801": {
       "name": "Транснефть",
@@ -2103,7 +2103,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "0278039018": {
       "name": "Транснефть - Урал",
@@ -2111,7 +2111,7 @@
       "lastArchive": "",
       "total": 22,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "7201000726": {
       "name": "Транснефть-Сибирь",
@@ -2119,7 +2119,7 @@
       "lastArchive": "",
       "total": 6,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "5260900725": {
       "name": "Транснефть - Верхняя Волга",
@@ -2127,7 +2127,7 @@
       "lastArchive": "",
       "total": 45,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "6317024749": {
       "name": "Транснефть-Приволга",
@@ -2135,7 +2135,7 @@
       "lastArchive": "",
       "total": 8,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "5502020634": {
       "name": "Транснефть-Западная Сибирь",
@@ -2143,7 +2143,7 @@
       "lastArchive": "",
       "total": 6,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "4704041900": {
       "name": "Транснефть - Балтика",
@@ -2151,7 +2151,7 @@
       "lastArchive": "",
       "total": 7,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "4704045809": {
       "name": "Транснефть-Порт Приморск",
@@ -2159,7 +2159,7 @@
       "lastArchive": "",
       "total": 5,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "4704057515": {
       "name": "Приморский торговый порт",
@@ -2167,7 +2167,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "4707029837": {
       "name": "Невская трубопроводная компания",
@@ -2175,7 +2175,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "7805058077": {
       "name": "Петербургский нефтяной терминал",
@@ -2183,7 +2183,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "4704101901": {
       "name": "РПК-Высоцк ЛУКОЙЛ-II",
@@ -2191,7 +2191,7 @@
       "lastArchive": "",
       "total": 2,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "7736607502": {
       "name": "НИИ Транснефть",
@@ -2199,7 +2199,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 5,
-      "covered": true
+      "covered": false
     },
     "5072703668": {
       "name": "Транснефть - Диаскан",
@@ -2207,7 +2207,7 @@
       "lastArchive": "",
       "total": 15,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "7449026737": {
       "name": "Транснефть - Нефтяные насосы",
@@ -2215,7 +2215,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "5250000820": {
       "name": "Транснефть-Подводсервис",
@@ -2223,7 +2223,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "7710022410": {
       "name": "Гипротрубопровод",
@@ -2231,7 +2231,7 @@
       "lastArchive": "",
       "total": 5,
       "emptyStreak": 0,
-      "covered": true
+      "covered": false
     },
     "5702000265": {
       "name": "ГМС Ливгидромаш",
@@ -2239,7 +2239,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "7733015025": {
       "name": "Гидромашсервис",
@@ -2247,7 +2247,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "7460009005": {
       "name": "Корвет",
@@ -2255,7 +2255,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "6670263239": {
       "name": "ПО Свердмаш",
@@ -2263,7 +2263,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "5834052005": {
       "name": "Виллина",
@@ -2271,7 +2271,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "5920014980": {
       "name": "НПП Адонис",
@@ -2279,7 +2279,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "6652028306": {
       "name": "Уралгидромаш",
@@ -2287,7 +2287,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "7713041098": {
       "name": "НПФ ЭИТЭК",
@@ -2295,7 +2295,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "7449126763": {
       "name": "Русские Электрические Двигатели",
@@ -2303,7 +2303,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "7449139434": {
       "name": "Уральские динамические машины",
@@ -2311,7 +2311,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "5029149228": {
       "name": "Силмекс",
@@ -2319,7 +2319,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "7705152485": {
       "name": "НПК Герметика",
@@ -2327,7 +2327,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "7701985983": {
       "name": "ПГМ Маш",
@@ -2335,7 +2335,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "6678065969": {
       "name": "Завод Нефтехиммаш",
@@ -2343,7 +2343,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     },
     "7728815650": {
       "name": "Транснефть-Технологии",
@@ -2351,7 +2351,7 @@
       "lastArchive": "",
       "total": 0,
       "emptyStreak": 10,
-      "covered": true
+      "covered": false
     }
   }
 }
