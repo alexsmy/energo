@@ -1,10 +1,10 @@
 {
-  "lastRun": "2026-12-08T00:58:18.578Z",
+  "lastRun": "2026-12-08T03:41:28.235Z",
   "mode": "live",
-  "total": 570,
-  "unique": 156,
+  "total": 576,
+  "unique": 172,
   "sourceMix": {
-    "gosplan": 153,
+    "gosplan": 159,
     "gentender": 309,
     "fabrikant-direct": 10,
     "etpgpb-direct": 20,
@@ -18,14 +18,14 @@
     "etpgpb": 1,
     "roseltorg": 3
   },
-  "directFirstPct": 15.6,
-  "directCoveragePct": 15.6,
-  "recordsPer100Requests": 173.3,
-  "matchedOrg": 570,
-  "active": 117,
-  "archive": 453,
+  "directFirstPct": 15.5,
+  "directCoveragePct": 15.5,
+  "recordsPer100Requests": 191.1,
+  "matchedOrg": 576,
+  "active": 61,
+  "archive": 515,
   "bySource": {
-    "EIS": 174,
+    "EIS": 180,
     "RAD": 47,
     "ROS": 61,
     "SBER": 61,
@@ -227,30 +227,10 @@
       "name": "gosplan",
       "available": true,
       "requests": 40,
-      "okRequests": 31,
-      "records": 45,
-      "errors": 9,
+      "okRequests": 33,
+      "records": 61,
+      "errors": 7,
       "errorItems": [
-        {
-          "source": "gosplan",
-          "query": "вставка (223, архив стр.2)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "лопатка (44, действующие)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "лопатка (44, завершённые 30д)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "модернизация (44, завершённые 30д)",
-          "error": "HTTP 429"
-        },
         {
           "source": "gosplan",
           "query": "модернизация (223, архив стр.2)",
@@ -258,22 +238,32 @@
         },
         {
           "source": "gosplan",
-          "query": "ремонт (44, действующие)",
+          "query": "напыление (223, действующие)",
           "error": "HTTP 429"
         },
         {
           "source": "gosplan",
-          "query": "турбина (223, действующие)",
+          "query": "порошковой (223, завершённые 30д)",
           "error": "HTTP 429"
         },
         {
           "source": "gosplan",
-          "query": "турбина (44, действующие)",
+          "query": "ремонт (223, завершённые 30д)",
           "error": "HTTP 429"
         },
         {
           "source": "gosplan",
-          "query": "уплотнение (223, завершённые 30д)",
+          "query": "ремонт (223, архив стр.2)",
+          "error": "HTTP 429"
+        },
+        {
+          "source": "gosplan",
+          "query": "турбина (223, завершённые 30д)",
+          "error": "HTTP 429"
+        },
+        {
+          "source": "gosplan",
+          "query": "уплотнение (223, архив стр.2)",
           "error": "HTTP 429"
         }
       ]
@@ -349,16 +339,16 @@
       ]
     }
   ],
-  "errors": 44,
+  "errors": 42,
   "probeErrors": 12,
   "probeOk": 4,
   "droppedNoKeyword": 0,
   "titlesSuspicious": 0,
-  "localArchived": 29,
-  "newCount": 92,
+  "localArchived": 91,
+  "newCount": 98,
   "corroborated": 108,
   "corroboratedPct": 19,
-  "relevantPerRequest": 1.73,
+  "relevantPerRequest": 1.91,
   "deepArchive": false,
   "incrementalFrom": "",
   "budget": {
