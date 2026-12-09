@@ -1,0 +1,135 @@
+name: Обновление закупок Казахстана
+
+# Утренний сбор по ЭТП Казахстана. GitHub cron может задерживаться, поэтому
+# два окна: 08:30 и 11:00 по Астане (UTC+5). Первое успешное окно за день
+# закрывает день: второе выходит без единого сетевого запроса (проверка по
+# data/kz/tenders-status.json). При ошибке (partial: true) второе окно повторит.
+on:
+  schedule:
+    - cron: '30 3 * * *'   # 08:30 Астана
+    - cron: '0 6 * * *'    # 11:00 Астана (резерв)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      ran: ${{ steps.gate.outputs.run }}
+    steps:
+      # Как в РФ-workflow: свежий main, иначе push из очереди concurrency
+      # окажется non-fast-forward.
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '20'
+
+      - name: Проверяем, нужен ли сбор
+        id: gate
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          node -e '
+            const fs = require("fs");
+            let run = true;
+            try {
+              const st = JSON.parse(fs.readFileSync("data/kz/tenders-status.json", "utf8"));
+              const today = new Date().toISOString().slice(0, 10);
+              run = !(String(st.lastRun || "").slice(0, 10) === today && st.mode === "live" && !st.partial);
+            } catch (e) {}
+            console.log("run=" + run);
+          ' >> "$GITHUB_OUTPUT"
+
+      - name: Сбор закупок KZ
+        if: steps.gate.outputs.run == 'true'
+        run: node scripts/collect-kz-tenders.js
+
+      - name: Обновление манифеста версии
+        if: steps.gate.outputs.run == 'true'
+        run: |
+          node -e "
+            const fs = require('fs');
+            const p = JSON.parse(fs.readFileSync('version-kz.json', 'utf8'));
+            const m = String(p.version || '2.74-kz').match(/^(\d+)\.(\d+)-kz/);
+            const major = m ? Number(m[1]) : 2, minor = m ? Number(m[2]) : 74;
+            p.version = major + '.' + minor + '-kz.' + new Date().toISOString().replace(/[-:T]/g, '').slice(0, 12);
+            p.date = new Date().toISOString().slice(0, 10);
+            p.title = 'Реестр Казахстана — обновление закупок';
+            p.message = 'Данные закупок обновлены. Страница перезагрузится автоматически.';
+            fs.writeFileSync('version-kz.json', JSON.stringify(p, null, 2) + '\n');
+          "
+
+      - name: Пересборка данных KZ
+        if: steps.gate.outputs.run == 'true'
+        run: node build-kz.js
+
+      - name: Сохраняем состояние в репозиторий
+        if: steps.gate.outputs.run == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Изменений нет — пропускаем коммит"
+          else
+            git commit -m "tenders(kz): automate collection $(date -u +%Y-%m-%dT%H:%MZ)"
+          fi
+          git fetch origin main
+          if ! git rebase origin/main; then
+            git rebase --abort || true
+            echo "Конкурирующий запуск уже обновил данные — используем его состояние"
+            git reset --hard origin/main
+            exit 0
+          fi
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then break; fi
+            git fetch origin main
+            if ! git rebase origin/main; then
+              git rebase --abort || true
+              git reset --hard origin/main
+              break
+            fi
+            sleep $((attempt * 5))
+          done
+
+      - name: Готовим сайт к публикации
+        if: steps.gate.outputs.run == 'true'
+        run: |
+          mkdir -p _site/data
+          cp index.html log.html archive.html demo-new.html print.html robots.txt version.json _site/
+          cp index_kz.html print_kz.html version-kz.json kz-registry.csv kz-registry.json _site/
+          cp -r css js _site/
+          cp data/visits-config.json data/collect-log.json _site/data/
+          cp data/kz/collect-log-kz.json _site/data/ 2>/dev/null || true
+
+      - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
+        if: steps.gate.outputs.run == 'true'
+      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
+        if: steps.gate.outputs.run == 'true'
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    if: needs.build.outputs.ran == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4

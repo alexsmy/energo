@@ -228,6 +228,9 @@ PDF: `chrome --headless=new --no-pdf-header-footer --virtual-time-budget=9000
   Неподтверждённые реквизиты помечаются «не подтверждены», координаты станций — по
   Википедии или по городу. Схождения — `research-kz/`, план — `PLAN_kazakhstan.md`,
   инструкция — `docs/KAZAKHSTAN.md`, исследование площадок — `research-kz/platforms.md`.
+- Утренний сбор закупок KZ: `.github/workflows/tenders-kz-update.yml` — 08:30 и
+  11:00 по Астане (UTC+5), первое успешное окно за день закрывает день
+  (идемпотентность по `data/kz/tenders-status.json`), затем версия и деплой Pages.
 - Сбор закупок: `scripts/collect-kz-tenders.js` + адаптеры `scripts/sources/kz/*`
   (MP.kz — рабочий GET-поиск; «Самрук-Казына» — публичный API планов;
   ЕСЗ — публичный поиск по дате), `--dry-run`. «Самрук-Казына» и ЕСЗ из этой сети
