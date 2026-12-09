@@ -1,40 +1,43 @@
 {
-  "lastRun": "2026-12-09T06:39:13.378Z",
-  "mode": "offline",
-  "total": 0,
-  "unique": 0,
-  "count": 0,
-  "active": 0,
-  "archive": 0,
-  "partial": true,
-  "reason": "Казахстанские площадки недоступны из текущей сети; выдача не изменена.",
+  "lastRun": "2026-12-09T13:16:10.692Z",
+  "mode": "live",
+  "total": 4,
+  "unique": 4,
+  "count": 4,
+  "active": 1,
+  "archive": 3,
+  "partial": false,
+  "reason": "",
   "sources": [
     {
-      "id": "goszakup-kz",
-      "name": "Портал госзакупок РК (ЕСЗ)",
-      "status": "unreachable",
-      "requests": 0,
-      "found": 0,
-      "taken": 0,
-      "error": "This operation was aborted"
+      "id": "mp-direct",
+      "name": "mp-direct",
+      "status": "ok",
+      "requests": 22,
+      "found": 360,
+      "taken": 4,
+      "error": "",
+      "log": 22
     },
     {
-      "id": "samruk-kz",
-      "name": "Закупки «Самрук-Казына»",
-      "status": "unreachable",
-      "requests": 0,
+      "id": "samruk-direct",
+      "name": "samruk-direct",
+      "status": "error",
+      "requests": 1,
       "found": 0,
       "taken": 0,
-      "error": "fetch failed"
+      "error": "",
+      "log": 1
     },
     {
-      "id": "mp-kz",
-      "name": "Торговая площадка MP.kz",
-      "status": "unreachable",
-      "requests": 0,
+      "id": "goszakup-direct",
+      "name": "goszakup-direct",
+      "status": "error",
+      "requests": 1,
       "found": 0,
       "taken": 0,
-      "error": "http 404"
+      "error": "",
+      "log": 1
     }
   ],
   "modes": [

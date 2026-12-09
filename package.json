@@ -30,6 +30,7 @@
     "check:kz": "node scripts/check-kz.js",
     "collect:kz": "node scripts/collect-kz-tenders.js",
     "collect:kz:dry": "node scripts/collect-kz-tenders.js --dry-run",
-    "serve:kz": "python -m http.server 8766 --bind 127.0.0.1"
+    "serve:kz": "python -m http.server 8766 --bind 127.0.0.1",
+    "test:kz": "node scripts/test-kz-direct.js"
   }
 }

@@ -1,62 +1,62 @@
 {
   "checked": "2026-12-09",
-  "note": "Аудит публичного доступа к закупочным площадкам Казахстана. Из сети разработки казахстанские хосты недоступны (TLS/geo); статус и шаблоны ссылок нужно проверять из обычного браузера. Поле browser приоритетнее http/ms/ok.",
+  "note": "Аудит казахстанских закупочных площадок. Проверено 09.12.2026: MP.kz — публичный GET-поиск и серверный HTML с БИН заказчиков (доступен); zakup.sk.kz — публичный внешний API eprocsearch/api/external/plan-items/filter (без авторизации), lots/4dv3rts/contract-cards отдают 418; old.goszakup.gov.kz — публичный поиск по дате окончания, хост недоступен из сети разработки. KASE — биржевые товары.",
   "platforms": [
     {
       "code": "GZ",
       "name": "ЕСЗ / Портал госзакупок РК",
       "url": "https://www.goszakup.gov.kz/ru/search",
-      "access": "unreachable",
+      "access": "partial",
       "publicSearch": true,
-      "keywordParam": "search",
-      "urlTemplate": "https://www.goszakup.gov.kz/ru/search?search={q}",
-      "companySearch": true,
-      "reliability": "medium",
+      "keywordParam": "",
+      "urlTemplate": "https://old.goszakup.gov.kz/ru/search/lots",
+      "companySearch": false,
+      "reliability": "high",
       "methods": ["Открытый конкурс", "Аукцион", "Запрос ценовых предложений", "Из одного источника", "Товарные биржи"],
-      "notes": "Официальный портал государственных закупок Казахстана. Обязательная публикация объявлений и итогов по закону «О государственных закупках».",
-      "browser": { "status": "unknown", "http": 0, "date": "2026-12-09", "source": "curl", "note": "Хост недоступен из сети разработки; проверить в браузере." }
+      "notes": "Единая цифровая платформа государственных закупок. Публичный поиск по дате окончания: filter[end_date_from/to]=dd.mm.yyyy, count_record=50&page=N, задержка 5 c (robots.txt). API ows.goszakup.gov.kz/v3/graphql требует токен.",
+      "browser": { "status": "partial", "http": 200, "date": "2026-12-09", "source": "репозиторий gostzakup-cmd/tender-ai-kazakhstan", "note": "Публичный поиск без токена подтверждён сторонним прогоном 20.10.2026; из сети разработки хост недоступен." }
     },
     {
       "code": "SK",
-      "name": "Закупки ФНБ «Самрук-Казына»",
-      "url": "https://zakupki.samruk-kazyna.kz",
-      "access": "unreachable",
+      "name": "Закупки «Самрук-Казына»",
+      "url": "https://zakup.sk.kz",
+      "access": "open",
       "publicSearch": true,
-      "keywordParam": "search",
-      "urlTemplate": "https://zakupki.samruk-kazyna.kz/ru/search?search={q}",
+      "keywordParam": "q",
+      "urlTemplate": "https://zakup.sk.kz/#/ext?tabs=advert&adst=PUBLISHED&lst=AUCTION&q={q}&page=1",
       "companySearch": false,
-      "reliability": "medium",
-      "methods": ["Конкурентные процедуры по единым правилам закупок", "Прямые договоры"],
-      "notes": "Корпоративный портал закупок группы «Самрук-Казына»: Самрук-Энерго, KEGOC, КТЖ и другие. Режимы и пороги отличаются от госзакупок.",
-      "browser": { "status": "unknown", "http": 0, "date": "2026-12-09", "source": "curl", "note": "Хост недоступен из сети разработки; проверить в браузере." }
+      "reliability": "high",
+      "methods": ["Конкурентные процедуры по единым правилам закупок", "Аукцион", "Прямые договоры", "Запрос ценовых предложений"],
+      "notes": "Портал электронных закупок АО «ФНБ «Самрук-Қазына». Закупки КТЖ, Самрук-Энерго, KEGOC и дочерних компаний. Публичный внешний API: POST /eprocsearch/api/external/plan-items/filter?page=N&size=S — без авторизации; lots/4dv3rts/contract-cards/filter сейчас отвечают 418.",
+      "browser": { "status": "open", "http": 200, "date": "2026-12-09", "source": "webfetch", "note": "Заголовок подтверждает портал; API plan-items отвечает 200 без токена." }
     },
     {
       "code": "MP",
-      "name": "Торговая площадка MP.kz",
-      "url": "https://mp.kz",
-      "access": "unreachable",
+      "name": "MP.kz",
+      "url": "https://mp.kz/tenders/",
+      "access": "open",
       "publicSearch": true,
-      "keywordParam": "query",
-      "urlTemplate": "https://mp.kz/search?query={q}",
+      "keywordParam": "keyword",
+      "urlTemplate": "https://mp.kz/tenders/?keyword={q}",
       "companySearch": true,
-      "reliability": "low",
-      "methods": ["Коммерческие тендеры", "Поставки", "Услуги"],
-      "notes": "Казахстанская B2B-площадка; в поиске находятся карточки организаций с БИН (например, КТМЗ и «Энерго Спец Строй»). Точный формат поискового URL требует проверки.",
-      "browser": { "status": "unknown", "http": 0, "date": "2026-12-09", "source": "curl", "note": "Хост недоступен из сети разработки; проверить в браузере." }
+      "reliability": "high",
+      "methods": ["Классический торг", "Аукцион", "Запрос и сравнение коммерческих предложений", "Рамочные договоры"],
+      "notes": "Крупнейшая частная B2B-площадка Казахстана (ТОО «Реал тайм инжиниринг», с 2003 г.). Публичный GET-поиск отдаёт серверный HTML с БИН заказчиков. Заказчики: Қамқор Локомотив, Astana Railway Services, Air Astana/FlyArystan, Народный Банк, ForteBank.",
+      "browser": { "status": "open", "http": 200, "date": "2026-12-09", "source": "curl", "note": "Проверено: ?keyword=турбина — 200, лоты с БИН заказчиков." }
     },
     {
       "code": "KZ",
-      "name": "Прочие казахстанские ЭТП",
+      "name": "Прочие казахстанские площадки",
       "url": "https://www.goszakup.gov.kz/ru/search",
-      "access": "unreachable",
+      "access": "partial",
       "publicSearch": true,
       "keywordParam": "search",
       "urlTemplate": "https://www.goszakup.gov.kz/ru/search?search={q}",
       "companySearch": false,
       "reliability": "low",
       "methods": ["Коммерческие тендеры", "Прямые договоры"],
-      "notes": "Часть закупок частных компаний публикуется на коммерческих площадках без единого публичного API; ссылки ведут на поиск по порталу ЕСЗ.",
-      "browser": { "status": "unknown", "http": 0, "date": "2026-12-09", "source": "curl", "note": "Агрегатная запись; проверить в браузере." }
+      "notes": "Запасной канал для коммерческих и государственных закупок РК, не охваченных основными площадками. Параметр поисковой строки не подтверждён — ссылка ведёт на портал госзакупок.",
+      "browser": { "status": "partial", "http": 0, "date": "2026-12-09", "source": "curl", "note": "Хост недоступен из сети разработки; проверить в браузере." }
     },
     {
       "code": "KASE",
@@ -69,7 +69,7 @@
       "companySearch": false,
       "reliability": "low",
       "methods": ["Биржевые закупки биржевых товаров"],
-      "notes": "Некоторые товары, включённые в перечень биржевых, закупаются только через открытые товарные биржи.",
+      "notes": "Товары, включённые в перечень биржевых, закупаются только через открытые товарные биржи. Для ремонта турбин и запчастей малопригодно.",
       "browser": { "status": "unknown", "http": 0, "date": "2026-12-09", "source": "curl", "note": "Хост недоступен из сети разработки." }
     }
   ]

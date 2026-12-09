@@ -1,5 +1,186 @@
 {
-  "updated": "2026-12-09T06:39:13.378Z",
-  "count": 0,
-  "records": []
+  "updated": "2026-12-09T13:16:10.692Z",
+  "count": 4,
+  "records": [
+    {
+      "id": "MP:272675",
+      "regNumber": "MP-T:194450",
+      "externalId": "MP:272675",
+      "title": "Аккумулятор, Диафрагма, Сталь",
+      "customer": "Усть-Каменогорское вагоноремонтное депо ТОО \"Қамқор Вагон\"",
+      "customerInn": "091041007050",
+      "customerCode": "091041007050",
+      "matchedOrgId": "",
+      "matchedOrgName": "",
+      "platformCode": "MP",
+      "platformName": "MP.kz",
+      "platformUrl": "https://mp.kz",
+      "source": "mp-direct",
+      "sourceName": "Торговая площадка MP.kz",
+      "law": "mp",
+      "price": "181 362,07 ₸",
+      "priceNum": 181362.07,
+      "published": "2026-11-27",
+      "deadline": "2026-12-02",
+      "updated": "2026-11-27",
+      "status": "Несостоявшийся",
+      "stage": 1,
+      "phase": "archive",
+      "url": "https://mp.kz/tender/272675-%D0%90%D0%BA%D0%BA%D1%83%D0%BC%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80%2C%20%D0%94%D0%B8%D0%B0%D1%84%D1%80%D0%B0%D0%B3%D0%BC%D0%B0%2C%20%D0%A1%D1%82%D0%B0%D0%BB%D1%8C",
+      "keywords": [
+        "Диафрагмы"
+      ],
+      "matchedKeywords": [
+        "Диафрагмы"
+      ],
+      "enterpriseIds": [],
+      "foundAt": "2026-12-09T13:15:14.577Z",
+      "lastSeen": "2026-12-09T13:15:14.577Z",
+      "sources": [
+        {
+          "source": "mp-direct",
+          "sourceName": "Торговая площадка MP.kz",
+          "platformCode": "MP",
+          "platformName": "MP.kz",
+          "url": "https://mp.kz/tender/272675-%D0%90%D0%BA%D0%BA%D1%83%D0%BC%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80%2C%20%D0%94%D0%B8%D0%B0%D1%84%D1%80%D0%B0%D0%B3%D0%BC%D0%B0%2C%20%D0%A1%D1%82%D0%B0%D0%BB%D1%8C"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "MP:272076",
+      "regNumber": "MP-T:194051",
+      "externalId": "MP:272076",
+      "title": "Разработка проектно-сметной документации (ПСД) по ремонту (модернизации / реновации) фасада нежилого помещения в составе многоквартирного жилого дома и пристройки, сбор исходно-разрешительной документации и прохождение экспертизы проекта «под ключ».",
+      "customer": "ForteBank",
+      "customerInn": "990740000683",
+      "customerCode": "990740000683",
+      "matchedOrgId": "",
+      "matchedOrgName": "",
+      "platformCode": "MP",
+      "platformName": "MP.kz",
+      "platformUrl": "https://mp.kz",
+      "source": "mp-direct",
+      "sourceName": "Торговая площадка MP.kz",
+      "law": "mp",
+      "price": "",
+      "priceNum": 0,
+      "published": "2026-11-18",
+      "deadline": "2026-12-09",
+      "updated": "2026-11-18",
+      "status": "К утверждению",
+      "stage": 1,
+      "phase": "active",
+      "url": "https://mp.kz/tender/272076-%D0%A0%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BD%D0%BE-%D1%81%D0%BC%D0%B5%D1%82%D0%BD%D0%BE%D0%B9%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D0%B8%20%28%D0%9F%D0%A1%D0%94%29%20%D0%BF%D0%BE%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D1%83%20%28%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%20%20%20%D1%80%D0%B5%D0%BD%D0%BE%D0%B2%D0%B0%D1%86%D0%B8%D0%B8%29%20%D1%84%D0%B0%D1%81%D0%B0%D0%B4%D0%B0%20%D0%BD%D0%B5%D0%B6%D0%B8%D0%BB%D0%BE%D0%B3%D0%BE%20%D0%BF%D0%BE%D0%BC%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%B2%20%D1%81%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%B5%20%D0%BC%D0%BD%D0%BE%D0%B3%D0%BE%D0%BA%D0%B2%D0%B0%D1%80%D1%82%D0%B8%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B6%D0%B8%D0%BB%D0%BE%D0%B3%D0%BE%20%D0%B4%D0%BE%D0%BC%D0%B0%20%D0%B8%20%D0%BF%D1%80%D0%B8%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8%2C%20%D1%81%D0%B1%D0%BE%D1%80%20%D0%B8%D1%81%D1%85%D0%BE%D0%B4%D0%BD%D0%BE-%D1%80%D0%B0%D0%B7%D1%80%D0%B5%D1%88%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D0%B8%20%D0%B8%20%D0%BF%D1%80%D0%BE%D1%85%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0%20%C2%AB%D0%BF%D0%BE%D0%B4%20%D0%BA%D0%BB%D1%8E%D1%87%C2%BB.",
+      "keywords": [
+        "Ремонт турбины"
+      ],
+      "matchedKeywords": [
+        "Ремонт турбины"
+      ],
+      "enterpriseIds": [],
+      "foundAt": "2026-12-09T13:15:23.707Z",
+      "lastSeen": "2026-12-09T13:15:23.707Z",
+      "sources": [
+        {
+          "source": "mp-direct",
+          "sourceName": "Торговая площадка MP.kz",
+          "platformCode": "MP",
+          "platformName": "MP.kz",
+          "url": "https://mp.kz/tender/272076-%D0%A0%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BD%D0%BE-%D1%81%D0%BC%D0%B5%D1%82%D0%BD%D0%BE%D0%B9%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D0%B8%20%28%D0%9F%D0%A1%D0%94%29%20%D0%BF%D0%BE%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D1%83%20%28%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%20%20%20%D1%80%D0%B5%D0%BD%D0%BE%D0%B2%D0%B0%D1%86%D0%B8%D0%B8%29%20%D1%84%D0%B0%D1%81%D0%B0%D0%B4%D0%B0%20%D0%BD%D0%B5%D0%B6%D0%B8%D0%BB%D0%BE%D0%B3%D0%BE%20%D0%BF%D0%BE%D0%BC%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%B2%20%D1%81%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%B5%20%D0%BC%D0%BD%D0%BE%D0%B3%D0%BE%D0%BA%D0%B2%D0%B0%D1%80%D1%82%D0%B8%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B6%D0%B8%D0%BB%D0%BE%D0%B3%D0%BE%20%D0%B4%D0%BE%D0%BC%D0%B0%20%D0%B8%20%D0%BF%D1%80%D0%B8%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8%2C%20%D1%81%D0%B1%D0%BE%D1%80%20%D0%B8%D1%81%D1%85%D0%BE%D0%B4%D0%BD%D0%BE-%D1%80%D0%B0%D0%B7%D1%80%D0%B5%D1%88%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D0%B8%20%D0%B8%20%D0%BF%D1%80%D0%BE%D1%85%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0%20%C2%AB%D0%BF%D0%BE%D0%B4%20%D0%BA%D0%BB%D1%8E%D1%87%C2%BB."
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "MP:271636",
+      "regNumber": "MP-T:193770",
+      "externalId": "MP:271636",
+      "title": "Модернизация системы видеонаблюдения филиалов",
+      "customer": "Микрофинансовая организация Азиатский Кредитный Фонд",
+      "customerInn": "051040001396",
+      "customerCode": "051040001396",
+      "matchedOrgId": "",
+      "matchedOrgName": "",
+      "platformCode": "MP",
+      "platformName": "MP.kz",
+      "platformUrl": "https://mp.kz",
+      "source": "mp-direct",
+      "sourceName": "Торговая площадка MP.kz",
+      "law": "mp",
+      "price": "35 000 000 ₸",
+      "priceNum": 35000000,
+      "published": "2026-11-12",
+      "deadline": "2026-11-19",
+      "updated": "2026-11-12",
+      "status": "К утверждению",
+      "stage": 1,
+      "phase": "archive",
+      "url": "https://mp.kz/tender/271636-%D0%9C%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BD%D0%B0%D0%B1%D0%BB%D1%8E%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F%20%D1%84%D0%B8%D0%BB%D0%B8%D0%B0%D0%BB%D0%BE%D0%B2",
+      "keywords": [
+        "Модернизация"
+      ],
+      "matchedKeywords": [
+        "Модернизация"
+      ],
+      "enterpriseIds": [],
+      "foundAt": "2026-12-09T13:15:23.729Z",
+      "lastSeen": "2026-12-09T13:15:23.729Z",
+      "sources": [
+        {
+          "source": "mp-direct",
+          "sourceName": "Торговая площадка MP.kz",
+          "platformCode": "MP",
+          "platformName": "MP.kz",
+          "url": "https://mp.kz/tender/271636-%D0%9C%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BD%D0%B0%D0%B1%D0%BB%D1%8E%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F%20%D1%84%D0%B8%D0%BB%D0%B8%D0%B0%D0%BB%D0%BE%D0%B2"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "MP:271286",
+      "regNumber": "MP-T:193492",
+      "externalId": "MP:271286",
+      "title": "Работы по ремонту/модернизации дефектоскопного и аналогичного оборудования",
+      "customer": "Қамқор Вагон",
+      "customerInn": "030440002799",
+      "customerCode": "030440002799",
+      "matchedOrgId": "",
+      "matchedOrgName": "",
+      "platformCode": "MP",
+      "platformName": "MP.kz",
+      "platformUrl": "https://mp.kz",
+      "source": "mp-direct",
+      "sourceName": "Торговая площадка MP.kz",
+      "law": "mp",
+      "price": "425 000 ₸",
+      "priceNum": 425000,
+      "published": "2026-11-06",
+      "deadline": "2026-11-09",
+      "updated": "2026-11-06",
+      "status": "Несостоявшийся",
+      "stage": 1,
+      "phase": "archive",
+      "url": "https://mp.kz/tender/271286-%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D1%8B%20%D0%BF%D0%BE%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D1%83%20%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%20%D0%B4%D0%B5%D1%84%D0%B5%D0%BA%D1%82%D0%BE%D1%81%D0%BA%D0%BE%D0%BF%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B8%20%D0%B0%D0%BD%D0%B0%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BE%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F",
+      "keywords": [
+        "Ремонт турбины"
+      ],
+      "matchedKeywords": [
+        "Ремонт турбины"
+      ],
+      "enterpriseIds": [],
+      "foundAt": "2026-12-09T13:15:23.748Z",
+      "lastSeen": "2026-12-09T13:15:23.748Z",
+      "sources": [
+        {
+          "source": "mp-direct",
+          "sourceName": "Торговая площадка MP.kz",
+          "platformCode": "MP",
+          "platformName": "MP.kz",
+          "url": "https://mp.kz/tender/271286-%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D1%8B%20%D0%BF%D0%BE%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D1%83%20%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%20%D0%B4%D0%B5%D1%84%D0%B5%D0%BA%D1%82%D0%BE%D1%81%D0%BA%D0%BE%D0%BF%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B8%20%D0%B0%D0%BD%D0%B0%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BE%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F"
+        }
+      ],
+      "isNew": false
+    }
+  ]
 }

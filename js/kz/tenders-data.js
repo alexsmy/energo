@@ -232,6 +232,46 @@ window.KZ_TENDER_DATA = {
    "inn": "не подтверждены"
   },
   {
+   "id": "C-QAMQOR",
+   "name": "Қамқор Локомотив",
+   "full": "ТОО «Қамқор Локомотив»",
+   "kind": "company",
+   "type": "ремонт",
+   "holding": "Қамқор Локомотив",
+   "region": "Астана",
+   "inn": "030440000940"
+  },
+  {
+   "id": "C-TEMIRZHOL",
+   "name": "Теміржол жөндеу",
+   "full": "ТОО «Теміржол жөндеу»",
+   "kind": "company",
+   "type": "ремонт",
+   "holding": "Теміржол жөндеу",
+   "region": "Акмолинская область",
+   "inn": "030140002252"
+  },
+  {
+   "id": "C-ARS",
+   "name": "Astana Railway Services",
+   "full": "ТОО «Astana Railway Services»",
+   "kind": "company",
+   "type": "ремонт",
+   "holding": "Astana Railway Services",
+   "region": "Астана",
+   "inn": "не подтверждены"
+  },
+  {
+   "id": "C-SHULBA",
+   "name": "Шульбинская ГЭС",
+   "full": "ТОО «Шульбинская гидроэлектростанция»",
+   "kind": "company",
+   "type": "эксплуатация",
+   "holding": "Шульбинская ГЭС",
+   "region": "Восточно-Казахстанская область",
+   "inn": "не подтверждены"
+  },
+  {
    "id": "P-EGRES1",
    "name": "Экибастузская ГРЭС-1",
    "full": "",
@@ -596,7 +636,7 @@ window.KZ_TENDER_DATA = {
     "query": "Промэнергоремонт",
     "aliases": [
      "ВК Промэнергоремонт",
-     "Усть-Каменогорск"
+     "ТОО «ВК Промэнергоремонт»"
     ]
    },
    {
@@ -606,7 +646,7 @@ window.KZ_TENDER_DATA = {
     "query": "ЦентрЭнергоМеханизация",
     "aliases": [
      "ЦЭМ",
-     "Караганда"
+     "ЦентрЭнергоМеханизация"
     ]
    },
    {
@@ -713,23 +753,66 @@ window.KZ_TENDER_DATA = {
     "aliases": [
      "Атырауская ТЭЦ"
     ]
+   },
+   {
+    "id": "C-QAMQOR",
+    "name": "Қамқор Локомотив",
+    "holding": "Казахстан",
+    "query": "Қамқор Локомотив",
+    "bin": "030440000940",
+    "aliases": [
+     "Kamkor Lokomotiv",
+     "Актюбинское локомотиворемонтное депо",
+     "Агадырский колесный цех",
+     "Сексеулское локомотиворемонтное депо",
+     "Атбасарский электровозоремонтный завод"
+    ]
+   },
+   {
+    "id": "C-TEMIRZHOL",
+    "name": "Теміржол жөндеу",
+    "holding": "Казахстан",
+    "query": "Теміржол жөндеу",
+    "bin": "030140002252",
+    "aliases": [
+     "Темиржол жендеу",
+     "Temirzhol zhondeu"
+    ]
+   },
+   {
+    "id": "C-ARS",
+    "name": "Astana Railway Services",
+    "holding": "Казахстан",
+    "query": "Astana Railway Services",
+    "aliases": [
+     "Astana Railway"
+    ]
+   },
+   {
+    "id": "C-SHULBA",
+    "name": "Шульбинская гидроэлектростанция",
+    "holding": "Казахстан",
+    "query": "Шульбинская гидроэлектростанция",
+    "aliases": [
+     "Шульбинская ГЭС"
+    ]
    }
   ]
  },
  "etps": {
   "checked": "2026-12-09",
-  "note": "Аудит публичного доступа к закупочным площадкам Казахстана. Из сети разработки казахстанские хосты недоступны (TLS/geo); статус и шаблоны ссылок нужно проверять из обычного браузера. Поле browser приоритетнее http/ms/ok.",
+  "note": "Аудит казахстанских закупочных площадок. Проверено 09.12.2026: MP.kz — публичный GET-поиск и серверный HTML с БИН заказчиков (доступен); zakup.sk.kz — публичный внешний API eprocsearch/api/external/plan-items/filter (без авторизации), lots/4dv3rts/contract-cards отдают 418; old.goszakup.gov.kz — публичный поиск по дате окончания, хост недоступен из сети разработки. KASE — биржевые товары.",
   "platforms": [
    {
     "code": "GZ",
     "name": "ЕСЗ / Портал госзакупок РК",
     "url": "https://www.goszakup.gov.kz/ru/search",
-    "access": "unreachable",
+    "access": "partial",
     "publicSearch": true,
-    "keywordParam": "search",
-    "urlTemplate": "https://www.goszakup.gov.kz/ru/search?search={q}",
-    "companySearch": true,
-    "reliability": "medium",
+    "keywordParam": "",
+    "urlTemplate": "https://old.goszakup.gov.kz/ru/search/lots",
+    "companySearch": false,
+    "reliability": "high",
     "methods": [
      "Открытый конкурс",
      "Аукцион",
@@ -737,67 +820,70 @@ window.KZ_TENDER_DATA = {
      "Из одного источника",
      "Товарные биржи"
     ],
-    "notes": "Официальный портал государственных закупок Казахстана. Обязательная публикация объявлений и итогов по закону «О государственных закупках».",
+    "notes": "Единая цифровая платформа государственных закупок. Публичный поиск по дате окончания: filter[end_date_from/to]=dd.mm.yyyy, count_record=50&page=N, задержка 5 c (robots.txt). API ows.goszakup.gov.kz/v3/graphql требует токен.",
     "browser": {
-     "status": "unknown",
-     "http": 0,
+     "status": "partial",
+     "http": 200,
      "date": "2026-12-09",
-     "source": "curl",
-     "note": "Хост недоступен из сети разработки; проверить в браузере."
+     "source": "репозиторий gostzakup-cmd/tender-ai-kazakhstan",
+     "note": "Публичный поиск без токена подтверждён сторонним прогоном 20.10.2026; из сети разработки хост недоступен."
     }
    },
    {
     "code": "SK",
-    "name": "Закупки ФНБ «Самрук-Казына»",
-    "url": "https://zakupki.samruk-kazyna.kz",
-    "access": "unreachable",
+    "name": "Закупки «Самрук-Казына»",
+    "url": "https://zakup.sk.kz",
+    "access": "open",
     "publicSearch": true,
-    "keywordParam": "search",
-    "urlTemplate": "https://zakupki.samruk-kazyna.kz/ru/search?search={q}",
+    "keywordParam": "q",
+    "urlTemplate": "https://zakup.sk.kz/#/ext?tabs=advert&adst=PUBLISHED&lst=AUCTION&q={q}&page=1",
     "companySearch": false,
-    "reliability": "medium",
+    "reliability": "high",
     "methods": [
      "Конкурентные процедуры по единым правилам закупок",
-     "Прямые договоры"
+     "Аукцион",
+     "Прямые договоры",
+     "Запрос ценовых предложений"
     ],
-    "notes": "Корпоративный портал закупок группы «Самрук-Казына»: Самрук-Энерго, KEGOC, КТЖ и другие. Режимы и пороги отличаются от госзакупок.",
+    "notes": "Портал электронных закупок АО «ФНБ «Самрук-Қазына». Закупки КТЖ, Самрук-Энерго, KEGOC и дочерних компаний. Публичный внешний API: POST /eprocsearch/api/external/plan-items/filter?page=N&size=S — без авторизации; lots/4dv3rts/contract-cards/filter сейчас отвечают 418.",
     "browser": {
-     "status": "unknown",
-     "http": 0,
+     "status": "open",
+     "http": 200,
      "date": "2026-12-09",
-     "source": "curl",
-     "note": "Хост недоступен из сети разработки; проверить в браузере."
+     "source": "webfetch",
+     "note": "Заголовок подтверждает портал; API plan-items отвечает 200 без токена."
     }
    },
    {
     "code": "MP",
-    "name": "Торговая площадка MP.kz",
-    "url": "https://mp.kz",
-    "access": "unreachable",
+    "name": "MP.kz",
+    "url": "https://mp.kz/tenders/",
+    "access": "open",
     "publicSearch": true,
-    "keywordParam": "query",
-    "urlTemplate": "https://mp.kz/search?query={q}",
+    "keywordParam": "keyword",
+    "urlTemplate": "https://mp.kz/tenders/?keyword={q}",
     "companySearch": true,
-    "reliability": "low",
+    "reliability": "high",
     "methods": [
-     "Коммерческие тендеры",
-     "Поставки",
-     "Услуги"
+     "Классический торг",
+     "Аукцион",
+     "Запрос и сравнение коммерческих предложений",
+     "Рамочные договоры"
     ],
-    "notes": "Казахстанская B2B-площадка; в поиске находятся карточки организаций с БИН (например, КТМЗ и «Энерго Спец Строй»). Точный формат поискового URL требует проверки.",
+    "notes": "Крупнейшая частная B2B-площадка Казахстана (ТОО «Реал тайм инжиниринг», с 2003 г.). Публичный GET-поиск отдаёт серверный HTML с БИН заказчиков. Заказчики: Қамқор Локомотив, Astana Railway Services, Air Astana/FlyArystan, Народный Банк, ForteBank.",
     "browser": {
-     "status": "unknown",
-     "http": 0,
+     "status": "open",
+     "http": 200,
      "date": "2026-12-09",
      "source": "curl",
-     "note": "Хост недоступен из сети разработки; проверить в браузере."
+     "note": "Проверено: ?keyword=турбина — 200, лоты с БИН заказчиков."
     }
    },
    {
     "code": "KZ",
-    "name": "Прочие казахстанские ЭТП",
+    "name": "Прочие казахстанские площадки",
     "url": "https://www.goszakup.gov.kz/ru/search",
-    "access": "unreachable",
+    "access": "partial",
     "publicSearch": true,
     "keywordParam": "search",
     "urlTemplate": "https://www.goszakup.gov.kz/ru/search?search={q}",
@@ -807,13 +893,13 @@ window.KZ_TENDER_DATA = {
      "Коммерческие тендеры",
      "Прямые договоры"
     ],
-    "notes": "Часть закупок частных компаний публикуется на коммерческих площадках без единого публичного API; ссылки ведут на поиск по порталу ЕСЗ.",
+    "notes": "Запасной канал для коммерческих и государственных закупок РК, не охваченных основными площадками. Параметр поисковой строки не подтверждён — ссылка ведёт на портал госзакупок.",
     "browser": {
-     "status": "unknown",
+     "status": "partial",
      "http": 0,
      "date": "2026-12-09",
      "source": "curl",
-     "note": "Агрегатная запись; проверить в браузере."
+     "note": "Хост недоступен из сети разработки; проверить в браузере."
     }
    },
    {
@@ -829,7 +915,7 @@ window.KZ_TENDER_DATA = {
     "methods": [
      "Биржевые закупки биржевых товаров"
     ],
-    "notes": "Некоторые товары, включённые в перечень биржевых, закупаются только через открытые товарные биржи.",
+    "notes": "Товары, включённые в перечень биржевых, закупаются только через открытые товарные биржи. Для ремонта турбин и запчастей малопригодно.",
     "browser": {
      "status": "unknown",
      "http": 0,
@@ -906,47 +992,231 @@ window.KZ_TENDER_DATA = {
   }
  ],
  "tenders": {
-  "updated": "2026-12-09T06:39:13.378Z",
-  "count": 0,
-  "records": []
+  "updated": "2026-12-09T13:16:10.692Z",
+  "count": 4,
+  "records": [
+   {
+    "id": "MP:272675",
+    "regNumber": "MP-T:194450",
+    "externalId": "MP:272675",
+    "title": "Аккумулятор, Диафрагма, Сталь",
+    "customer": "Усть-Каменогорское вагоноремонтное депо ТОО \"Қамқор Вагон\"",
+    "customerInn": "091041007050",
+    "customerCode": "091041007050",
+    "matchedOrgId": "",
+    "matchedOrgName": "",
+    "platformCode": "MP",
+    "platformName": "MP.kz",
+    "platformUrl": "https://mp.kz",
+    "source": "mp-direct",
+    "sourceName": "Торговая площадка MP.kz",
+    "law": "mp",
+    "price": "181 362,07 ₸",
+    "priceNum": 181362.07,
+    "published": "2026-11-27",
+    "deadline": "2026-12-02",
+    "updated": "2026-11-27",
+    "status": "Несостоявшийся",
+    "stage": 1,
+    "phase": "archive",
+    "url": "https://mp.kz/tender/272675-%D0%90%D0%BA%D0%BA%D1%83%D0%BC%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80%2C%20%D0%94%D0%B8%D0%B0%D1%84%D1%80%D0%B0%D0%B3%D0%BC%D0%B0%2C%20%D0%A1%D1%82%D0%B0%D0%BB%D1%8C",
+    "keywords": [
+     "Диафрагмы"
+    ],
+    "matchedKeywords": [
+     "Диафрагмы"
+    ],
+    "enterpriseIds": [],
+    "foundAt": "2026-12-09T13:15:14.577Z",
+    "lastSeen": "2026-12-09T13:15:14.577Z",
+    "sources": [
+     {
+      "source": "mp-direct",
+      "sourceName": "Торговая площадка MP.kz",
+      "platformCode": "MP",
+      "platformName": "MP.kz",
+      "url": "https://mp.kz/tender/272675-%D0%90%D0%BA%D0%BA%D1%83%D0%BC%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80%2C%20%D0%94%D0%B8%D0%B0%D1%84%D1%80%D0%B0%D0%B3%D0%BC%D0%B0%2C%20%D0%A1%D1%82%D0%B0%D0%BB%D1%8C"
+     }
+    ],
+    "isNew": false
+   },
+   {
+    "id": "MP:272076",
+    "regNumber": "MP-T:194051",
+    "externalId": "MP:272076",
+    "title": "Разработка проектно-сметной документации (ПСД) по ремонту (модернизации / реновации) фасада нежилого помещения в составе многоквартирного жилого дома и пристройки, сбор исходно-разрешительной документации и прохождение экспертизы проекта «под ключ».",
+    "customer": "ForteBank",
+    "customerInn": "990740000683",
+    "customerCode": "990740000683",
+    "matchedOrgId": "",
+    "matchedOrgName": "",
+    "platformCode": "MP",
+    "platformName": "MP.kz",
+    "platformUrl": "https://mp.kz",
+    "source": "mp-direct",
+    "sourceName": "Торговая площадка MP.kz",
+    "law": "mp",
+    "price": "",
+    "priceNum": 0,
+    "published": "2026-11-18",
+    "deadline": "2026-12-09",
+    "updated": "2026-11-18",
+    "status": "К утверждению",
+    "stage": 1,
+    "phase": "active",
+    "url": "https://mp.kz/tender/272076-%D0%A0%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BD%D0%BE-%D1%81%D0%BC%D0%B5%D1%82%D0%BD%D0%BE%D0%B9%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D0%B8%20%28%D0%9F%D0%A1%D0%94%29%20%D0%BF%D0%BE%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D1%83%20%28%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%20%20%20%D1%80%D0%B5%D0%BD%D0%BE%D0%B2%D0%B0%D1%86%D0%B8%D0%B8%29%20%D1%84%D0%B0%D1%81%D0%B0%D0%B4%D0%B0%20%D0%BD%D0%B5%D0%B6%D0%B8%D0%BB%D0%BE%D0%B3%D0%BE%20%D0%BF%D0%BE%D0%BC%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%B2%20%D1%81%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%B5%20%D0%BC%D0%BD%D0%BE%D0%B3%D0%BE%D0%BA%D0%B2%D0%B0%D1%80%D1%82%D0%B8%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B6%D0%B8%D0%BB%D0%BE%D0%B3%D0%BE%20%D0%B4%D0%BE%D0%BC%D0%B0%20%D0%B8%20%D0%BF%D1%80%D0%B8%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8%2C%20%D1%81%D0%B1%D0%BE%D1%80%20%D0%B8%D1%81%D1%85%D0%BE%D0%B4%D0%BD%D0%BE-%D1%80%D0%B0%D0%B7%D1%80%D0%B5%D1%88%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D0%B8%20%D0%B8%20%D0%BF%D1%80%D0%BE%D1%85%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0%20%C2%AB%D0%BF%D0%BE%D0%B4%20%D0%BA%D0%BB%D1%8E%D1%87%C2%BB.",
+    "keywords": [
+     "Ремонт турбины"
+    ],
+    "matchedKeywords": [
+     "Ремонт турбины"
+    ],
+    "enterpriseIds": [],
+    "foundAt": "2026-12-09T13:15:23.707Z",
+    "lastSeen": "2026-12-09T13:15:23.707Z",
+    "sources": [
+     {
+      "source": "mp-direct",
+      "sourceName": "Торговая площадка MP.kz",
+      "platformCode": "MP",
+      "platformName": "MP.kz",
+      "url": "https://mp.kz/tender/272076-%D0%A0%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BD%D0%BE-%D1%81%D0%BC%D0%B5%D1%82%D0%BD%D0%BE%D0%B9%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D0%B8%20%28%D0%9F%D0%A1%D0%94%29%20%D0%BF%D0%BE%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D1%83%20%28%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%20%20%20%D1%80%D0%B5%D0%BD%D0%BE%D0%B2%D0%B0%D1%86%D0%B8%D0%B8%29%20%D1%84%D0%B0%D1%81%D0%B0%D0%B4%D0%B0%20%D0%BD%D0%B5%D0%B6%D0%B8%D0%BB%D0%BE%D0%B3%D0%BE%20%D0%BF%D0%BE%D0%BC%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%B2%20%D1%81%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%B5%20%D0%BC%D0%BD%D0%BE%D0%B3%D0%BE%D0%BA%D0%B2%D0%B0%D1%80%D1%82%D0%B8%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B6%D0%B8%D0%BB%D0%BE%D0%B3%D0%BE%20%D0%B4%D0%BE%D0%BC%D0%B0%20%D0%B8%20%D0%BF%D1%80%D0%B8%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8%2C%20%D1%81%D0%B1%D0%BE%D1%80%20%D0%B8%D1%81%D1%85%D0%BE%D0%B4%D0%BD%D0%BE-%D1%80%D0%B0%D0%B7%D1%80%D0%B5%D1%88%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D0%B8%20%D0%B8%20%D0%BF%D1%80%D0%BE%D1%85%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0%20%C2%AB%D0%BF%D0%BE%D0%B4%20%D0%BA%D0%BB%D1%8E%D1%87%C2%BB."
+     }
+    ],
+    "isNew": false
+   },
+   {
+    "id": "MP:271636",
+    "regNumber": "MP-T:193770",
+    "externalId": "MP:271636",
+    "title": "Модернизация системы видеонаблюдения филиалов",
+    "customer": "Микрофинансовая организация Азиатский Кредитный Фонд",
+    "customerInn": "051040001396",
+    "customerCode": "051040001396",
+    "matchedOrgId": "",
+    "matchedOrgName": "",
+    "platformCode": "MP",
+    "platformName": "MP.kz",
+    "platformUrl": "https://mp.kz",
+    "source": "mp-direct",
+    "sourceName": "Торговая площадка MP.kz",
+    "law": "mp",
+    "price": "35 000 000 ₸",
+    "priceNum": 35000000,
+    "published": "2026-11-12",
+    "deadline": "2026-11-19",
+    "updated": "2026-11-12",
+    "status": "К утверждению",
+    "stage": 1,
+    "phase": "archive",
+    "url": "https://mp.kz/tender/271636-%D0%9C%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BD%D0%B0%D0%B1%D0%BB%D1%8E%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F%20%D1%84%D0%B8%D0%BB%D0%B8%D0%B0%D0%BB%D0%BE%D0%B2",
+    "keywords": [
+     "Модернизация"
+    ],
+    "matchedKeywords": [
+     "Модернизация"
+    ],
+    "enterpriseIds": [],
+    "foundAt": "2026-12-09T13:15:23.729Z",
+    "lastSeen": "2026-12-09T13:15:23.729Z",
+    "sources": [
+     {
+      "source": "mp-direct",
+      "sourceName": "Торговая площадка MP.kz",
+      "platformCode": "MP",
+      "platformName": "MP.kz",
+      "url": "https://mp.kz/tender/271636-%D0%9C%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BD%D0%B0%D0%B1%D0%BB%D1%8E%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F%20%D1%84%D0%B8%D0%BB%D0%B8%D0%B0%D0%BB%D0%BE%D0%B2"
+     }
+    ],
+    "isNew": false
+   },
+   {
+    "id": "MP:271286",
+    "regNumber": "MP-T:193492",
+    "externalId": "MP:271286",
+    "title": "Работы по ремонту/модернизации дефектоскопного и аналогичного оборудования",
+    "customer": "Қамқор Вагон",
+    "customerInn": "030440002799",
+    "customerCode": "030440002799",
+    "matchedOrgId": "",
+    "matchedOrgName": "",
+    "platformCode": "MP",
+    "platformName": "MP.kz",
+    "platformUrl": "https://mp.kz",
+    "source": "mp-direct",
+    "sourceName": "Торговая площадка MP.kz",
+    "law": "mp",
+    "price": "425 000 ₸",
+    "priceNum": 425000,
+    "published": "2026-11-06",
+    "deadline": "2026-11-09",
+    "updated": "2026-11-06",
+    "status": "Несостоявшийся",
+    "stage": 1,
+    "phase": "archive",
+    "url": "https://mp.kz/tender/271286-%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D1%8B%20%D0%BF%D0%BE%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D1%83%20%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%20%D0%B4%D0%B5%D1%84%D0%B5%D0%BA%D1%82%D0%BE%D1%81%D0%BA%D0%BE%D0%BF%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B8%20%D0%B0%D0%BD%D0%B0%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BE%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F",
+    "keywords": [
+     "Ремонт турбины"
+    ],
+    "matchedKeywords": [
+     "Ремонт турбины"
+    ],
+    "enterpriseIds": [],
+    "foundAt": "2026-12-09T13:15:23.748Z",
+    "lastSeen": "2026-12-09T13:15:23.748Z",
+    "sources": [
+     {
+      "source": "mp-direct",
+      "sourceName": "Торговая площадка MP.kz",
+      "platformCode": "MP",
+      "platformName": "MP.kz",
+      "url": "https://mp.kz/tender/271286-%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D1%8B%20%D0%BF%D0%BE%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D1%83%20%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%20%D0%B4%D0%B5%D1%84%D0%B5%D0%BA%D1%82%D0%BE%D1%81%D0%BA%D0%BE%D0%BF%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B8%20%D0%B0%D0%BD%D0%B0%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BE%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F"
+     }
+    ],
+    "isNew": false
+   }
+  ]
  },
  "status": {
-  "lastRun": "2026-12-09T06:39:13.378Z",
-  "mode": "offline",
-  "total": 0,
-  "unique": 0,
-  "count": 0,
-  "active": 0,
-  "archive": 0,
-  "partial": true,
-  "reason": "Казахстанские площадки недоступны из текущей сети; выдача не изменена.",
+  "lastRun": "2026-12-09T13:16:10.692Z",
+  "mode": "live",
+  "total": 4,
+  "unique": 4,
+  "count": 4,
+  "active": 1,
+  "archive": 3,
+  "partial": false,
+  "reason": "",
   "sources": [
    {
-    "id": "goszakup-kz",
-    "name": "Портал госзакупок РК (ЕСЗ)",
-    "status": "unreachable",
-    "requests": 0,
-    "found": 0,
-    "taken": 0,
-    "error": "This operation was aborted"
+    "id": "mp-direct",
+    "name": "mp-direct",
+    "status": "ok",
+    "requests": 22,
+    "found": 360,
+    "taken": 4,
+    "error": "",
+    "log": 22
    },
    {
-    "id": "samruk-kz",
-    "name": "Закупки «Самрук-Казына»",
-    "status": "unreachable",
-    "requests": 0,
+    "id": "samruk-direct",
+    "name": "samruk-direct",
+    "status": "error",
+    "requests": 1,
     "found": 0,
     "taken": 0,
-    "error": "fetch failed"
+    "error": "",
+    "log": 1
    },
    {
-    "id": "mp-kz",
-    "name": "Торговая площадка MP.kz",
-    "status": "unreachable",
-    "requests": 0,
+    "id": "goszakup-direct",
+    "name": "goszakup-direct",
+    "status": "error",
+    "requests": 1,
     "found": 0,
     "taken": 0,
-    "error": "http 404"
+    "error": "",
+    "log": 1
    }
   ],
   "modes": [
@@ -963,25 +1233,28 @@ window.KZ_TENDER_DATA = {
   ]
  },
  "settings": {
-  "note": "Настройки закупок Казахстана. Источники: портал госзакупок РК (ЕСЗ), портал закупок ФНБ «Самрук-Казына», коммерческие площадки. Прямой доступ к казахстанским хостам из сети разработки ограничен, поэтому сбор запускается вручную/в Actions; при недоступности старые записи сохраняются.",
+  "note": "Настройки закупок Казахстана. Источники: MP.kz (прямые коммерческие тендеры, публичный GET-поиск), портал «Самрук-Казына» (публичный внешний API plan-items), ЕСЗ/Госзакупки РК (публичный поиск по дате окончания). Прямой доступ к части казахстанских хостов из сети разработки ограничен — сбор запускается также в GitHub Actions; при недоступности старые записи сохраняются.",
   "defaultMode": "active",
   "requireKeyword": true,
   "activeDepthDays": 0,
   "archiveDepthDays": 30,
   "archiveOverlapDays": 2,
   "sourcePriority": [
-   "goszakup-kz",
-   "samruk-kz",
-   "mp-kz"
+   "mp-direct",
+   "samruk-direct",
+   "goszakup-direct"
   ],
   "requestBudget": {
-   "goszakup-kz": 60,
-   "samruk-kz": 40,
-   "mp-kz": 40
+   "mp-direct": 40,
+   "samruk-direct": 6,
+   "goszakup-direct": 4
   },
-  "intervalMs": 900,
-  "maxPages": 3,
-  "timeoutMs": 15000,
+  "intervalMs": 1000,
+  "timeoutMs": 20000,
+  "mpMaxPages": 3,
+  "samrukMaxPages": 4,
+  "samrukPageSize": 50,
+  "goszakupMaxPages": 1,
   "modes": [
    {
     "phase": "active",
@@ -996,19 +1269,19 @@ window.KZ_TENDER_DATA = {
   ],
   "sources": [
    {
-    "id": "goszakup-kz",
-    "name": "Портал госзакупок РК (ЕСЗ)",
-    "url": "https://www.goszakup.gov.kz/ru/search"
-   },
-   {
-    "id": "samruk-kz",
-    "name": "Закупки «Самрук-Казына»",
-    "url": "https://zakupki.samruk-kazyna.kz"
-   },
-   {
-    "id": "mp-kz",
+    "id": "mp-direct",
     "name": "Торговая площадка MP.kz",
-    "url": "https://mp.kz"
+    "url": "https://mp.kz/tenders/"
+   },
+   {
+    "id": "samruk-direct",
+    "name": "Портал закупок «Самрук-Казына»",
+    "url": "https://zakup.sk.kz"
+   },
+   {
+    "id": "goszakup-direct",
+    "name": "Портал госзакупок РК (публичный поиск)",
+    "url": "https://old.goszakup.gov.kz/ru/search/lots"
    }
   ]
  }

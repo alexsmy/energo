@@ -1,22 +1,25 @@
 {
-  "note": "Настройки закупок Казахстана. Источники: портал госзакупок РК (ЕСЗ), портал закупок ФНБ «Самрук-Казына», коммерческие площадки. Прямой доступ к казахстанским хостам из сети разработки ограничен, поэтому сбор запускается вручную/в Actions; при недоступности старые записи сохраняются.",
+  "note": "Настройки закупок Казахстана. Источники: MP.kz (прямые коммерческие тендеры, публичный GET-поиск), портал «Самрук-Казына» (публичный внешний API plan-items), ЕСЗ/Госзакупки РК (публичный поиск по дате окончания). Прямой доступ к части казахстанских хостов из сети разработки ограничен — сбор запускается также в GitHub Actions; при недоступности старые записи сохраняются.",
   "defaultMode": "active",
   "requireKeyword": true,
   "activeDepthDays": 0,
   "archiveDepthDays": 30,
   "archiveOverlapDays": 2,
-  "sourcePriority": ["goszakup-kz", "samruk-kz", "mp-kz"],
-  "requestBudget": { "goszakup-kz": 60, "samruk-kz": 40, "mp-kz": 40 },
-  "intervalMs": 900,
-  "maxPages": 3,
-  "timeoutMs": 15000,
+  "sourcePriority": ["mp-direct", "samruk-direct", "goszakup-direct"],
+  "requestBudget": { "mp-direct": 40, "samruk-direct": 6, "goszakup-direct": 4 },
+  "intervalMs": 1000,
+  "timeoutMs": 20000,
+  "mpMaxPages": 3,
+  "samrukMaxPages": 4,
+  "samrukPageSize": 50,
+  "goszakupMaxPages": 1,
   "modes": [
     { "phase": "active", "label": "Действующие", "depthDays": 0 },
     { "phase": "archive", "label": "Завершённые", "depthDays": 30 }
   ],
   "sources": [
-    { "id": "goszakup-kz", "name": "Портал госзакупок РК (ЕСЗ)", "url": "https://www.goszakup.gov.kz/ru/search" },
-    { "id": "samruk-kz", "name": "Закупки «Самрук-Казына»", "url": "https://zakupki.samruk-kazyna.kz" },
-    { "id": "mp-kz", "name": "Торговая площадка MP.kz", "url": "https://mp.kz" }
+    { "id": "mp-direct", "name": "Торговая площадка MP.kz", "url": "https://mp.kz/tenders/" },
+    { "id": "samruk-direct", "name": "Портал закупок «Самрук-Казына»", "url": "https://zakup.sk.kz" },
+    { "id": "goszakup-direct", "name": "Портал госзакупок РК (публичный поиск)", "url": "https://old.goszakup.gov.kz/ru/search/lots" }
   ]
 }
