@@ -120,6 +120,7 @@ jobs:
         run: |
           mkdir -p _site/data/archive
           cp index.html log.html archive.html demo-new.html print.html robots.txt version.json _site/
+          cp index_kz.html print_kz.html version-kz.json kz-registry.csv kz-registry.json _site/
           cp -r css js _site/
           # Публикуем только нужные браузеру данные. Исследования и исходники
           # реестра (с телефонами сотрудников) на Pages не попадают.
