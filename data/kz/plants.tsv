@@ -1,14 +1,20 @@
 id|parent|name|type|region|capacity|conf|sources|tech
-P-EGRES1|H-SAMRUK-ENERGY|Экибастузская ГРЭС-1|ГРЭС|Павлодарская область|3500|high|S4|steam
-P-EGRES2|H-SAMRUK-ENERGY|Экибастузская ГРЭС-2|ГРЭС|Павлодарская область|1000|high|S4|steam
+P-EGRES1|C-GRES1|Экибастузская ГРЭС-1|ГРЭС|Павлодарская область|4000 (установленная); 3500 (располагаемая)|high|https://gres1.kz/|steam
+P-EGRES2|C-GRES2|Экибастузская ГРЭС-2|ГРЭС|Павлодарская область|1000|high|https://gres2.kz/kontakty/|steam
 P-AKSU|H-ERG|Аксуская ГРЭС|ГРЭС|Павлодарская область|2450|high|S4|steam
 P-ZHAMBYL|C-TARAZENERGO|Жамбылская ГРЭС|ГРЭС|Жамбылская область|1230|high|S4|steam
-P-PAVTPP3|C-CAZ|Павлодарская ТЭЦ-3|ТЭЦ|Павлодарская область|555|high|S4|steam
-P-PETROPTPP2|C-CAZ|Петропавловская ТЭЦ-2|ТЭЦ|Северо-Казахстанская область|434|high|S4|steam
-P-ASTTPP2|C-ASTANAENERGO|Астанинская ТЭЦ-2|ТЭЦ|Астана|360|high|S4|steam
-P-ALMTPP2|H-SAMRUK-ENERGY|Алматинская ТЭЦ-2|ТЭЦ|Алматы|510|high|S4|steam
+P-PAVTPP3|C-PAVLODARENERGO|Павлодарская ТЭЦ-3|ТЭЦ|Павлодарская область|555|medium|https://pavlodarenergo.kz/ru/o-kompanii/contacts.html|steam
+P-PETROPTPP2|C-SEVKAZENERGO|Петропавловская ТЭЦ-2|ТЭЦ|Северо-Казахстанская область|434|medium|https://www.sevkazenergo.kz/ru/home.html|steam
+P-ASTTPP2|C-ASTANAENERGO|Астанинская ТЭЦ-2|ТЭЦ|Астана|360|medium|https://astana-energy.kz/|steam
+P-ALMTPP2|C-ALES|Алматинская ТЭЦ-2 им. А. Жакутова|ТЭЦ|Алматы|510|medium|https://www.ales.kz/contacts/|steam
 P-KARGRES2|H-KAZMYSMYS|Карагандинская ГРЭС-2|ГРЭС|Карагандинская область|743|high|S4|steam
-P-KARTPP3|C-KKS|Карагандинская ТЭЦ-3|ТЭЦ|Карагандинская область|670|high|S4|steam
-P-USTKTPP|C-KKS|Усть-Каменогорская ТЭЦ|ТЭЦ|Восточно-Казахстанская область|373|high|S4|steam
+P-KARTPP3|C-KKS|Карагандинская ТЭЦ-3|ТЭЦ|Карагандинская область|670|medium|https://ru.wikipedia.org/wiki/Список_электростанций_Казахстана|steam
+P-USTKTPP|C-KKS|Усть-Каменогорская ТЭЦ|ТЭЦ|Восточно-Казахстанская область|373|medium|https://ru.wikipedia.org/wiki/Список_электростанций_Казахстана|steam
 P-ATYRTPP|C-ATYRPOWER|Атырауская ТЭЦ|ТЭЦ|Атырауская область|414|high|S4|gas;steam
 P-SHIMTPP3|H-ERG|Шымкентская ТЭЦ-3|ТЭЦ|Шымкент|160|high|S4|steam
+P-ALMTPP1|C-ALES|Алматинская ТЭЦ-1 им. Б. Оразбаева|ТЭЦ|Алматы|145|medium|https://www.ales.kz/contacts/|steam
+P-ALMTPP3|C-ALES|Алматинская ТЭЦ-3|ТЭЦ|Алматинская область|173|medium|https://www.ales.kz/contacts/|steam
+P-KAPCHAGAI|C-ALES|Капчагайская ГЭС им. Ш. Чокина|ГЭС|Алматинская область|364|medium|https://www.ales.kz/contacts/|hydro
+P-ASTTPP1|C-ASTANAENERGO|Астанинская ТЭЦ-1|ТЭЦ|Астана|22|medium|https://astana-energy.kz/|steam
+P-EKIBASTEC|C-ESC|Экибастузская ТЭЦ|ТЭЦ|Павлодарская область|12|high|https://ekibastec.kz/ru/|steam
+P-PAVTPP2|C-PAVLODARENERGO|Павлодарская ТЭЦ-2|ТЭЦ|Павлодарская область|110|medium|https://pavlodarenergo.kz/ru/o-kompanii/contacts.html|steam

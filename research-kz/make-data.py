@@ -20,7 +20,7 @@ def E(**kw):
     row = {f: '' for f in F}
     row.update(kw)
     row.setdefault('kind', 'company')
-    row['conf'] = 'high'
+    row.setdefault('conf', 'high')
     row.setdefault('status', 'действует')
     row.setdefault('sources', 'S1;S4')
     for f in ('kpp', 'ogrn'):
@@ -71,8 +71,9 @@ entities = [
     E(id='H-KAZMYSMYS', kind='holding', name='Казахмыс',
       full='АО «Казахмыс» (Kazakhmys Corporation)', type='холдинг',
       activity='Горно-металлургический холдинг; собственная генерация (Карагандинская ГРЭС-2, Жезказганская и Балхашская ТЭЦ)',
-      region='Карагандинская область', address='г. Караганда', phone=U, email=U,
-      site='https://www.kazakhmys.kz', procUrl=U, inn=U, ceo=U,
+      region='Улытауская область', address='г. Жезказган, площадь Каныша Сатпаева, 1',
+      phone='+7 (721) 295-21-95; 8-800-080-8089 (горячая линия)', email='office@kazakhmys.kz',
+      site='https://www.kazakhmys.kz', procUrl='https://www.kazakhmys.kz/en/purchases', inn=U, ceo=U,
       method='Внутренние закупки холдинга; конкурентные тендеры',
       etp='MP;KZ',
       notes='Горно-металлургическая группа с собственной энергетикой в Карагандинском, '
@@ -363,8 +364,90 @@ def write_tsv(path, fields, rows):
         fh.write('\n'.join(out) + '\n')
 
 
+# ---- Дополнения из исследований: research-kz/extra/*.json ----
+# JSON от субагентов кладётся в research-kz/extra/; «не подтверждены» не
+# перезаписывает уже известные значения, заметки объединяются.
+import glob
+import json
+
+EXTRA = os.path.join(os.path.dirname(__file__), 'extra')
+entity_by_id = {e['id']: e for e in entities}
+plant_index = {p[0]: i for i, p in enumerate(P)}
+plant_coords = {}
+
+
+def merge_text(old, new):
+    old, new = (old or '').strip(), (new or '').strip()
+    if not new or new == U:
+        return old
+    if not old or old == U:
+        return new
+    if new in old:
+        return old
+    return old.rstrip('.') + '. ' + new
+
+
+for extra_path in sorted(glob.glob(os.path.join(EXTRA, '*.json'))):
+    if extra_path.endswith('plant-coords.json'):
+        continue
+    try:
+        with open(extra_path, encoding='utf-8') as fh:
+            data = json.load(fh)
+    except Exception as exc:
+        print('extra: пропущен', extra_path, exc)
+        continue
+    for rec in data.get('entities', []):
+        rid = rec.get('id')
+        if not rid:
+            continue
+        if rec.get('kind') == 'plant':
+            name = rec.get('name', '')
+            typ = rec.get('type', '')
+            if typ not in ('ГРЭС', 'ТЭЦ', 'ГЭС', 'ТЭС'):
+                typ = ('ГЭС' if 'ГЭС' in name else 'ГРЭС' if 'ГРЭС' in name
+                       else 'ТЭЦ' if 'ТЭЦ' in name else 'ТЭС')
+            src = rec.get('sources') or ['S4']
+            row = (rid, rec.get('parent', ''), name, typ, rec.get('region', ''),
+                   str(rec.get('capacity', '')), rec.get('conf', 'medium'),
+                   ';'.join(src) if isinstance(src, list) else str(src),
+                   rec.get('tech', 'steam'))
+            if rid in plant_index:
+                P[plant_index[rid]] = row
+            else:
+                plant_index[rid] = len(P)
+                P.append(row)
+            if rec.get('lat') and rec.get('lon'):
+                plant_coords[rid] = [rec['lat'], rec['lon']]
+            continue
+        fields = {k: v for k, v in rec.items() if k in F and v not in (None, '', [])}
+        if isinstance(fields.get('sources'), list):
+            fields['sources'] = ';'.join(fields['sources'])
+        old = entity_by_id.get(rid)
+        if old is None:
+            row = E(**fields)
+            entities.append(row)
+            entity_by_id[rid] = row
+        else:
+            for key, value in fields.items():
+                if key == 'notes':
+                    old[key] = merge_text(old.get(key), value)
+                elif not old.get(key) or old.get(key) == U:
+                    old[key] = value
+if plant_coords:
+    with open(os.path.join(EXTRA, 'plant-coords.json'), 'w', encoding='utf-8') as fh:
+        json.dump(plant_coords, fh, ensure_ascii=False, indent=2, sort_keys=True)
+        fh.write('\n')
+
 write_tsv(os.path.join(OUT, 'entities.tsv'), F, entities)
-plants = [dict(zip(PF, (pid, par, name, typ, region, cap, 'high', src, tech)))
-          for pid, par, name, typ, region, cap, src, tech in P]
+plants = []
+for row in P:
+    pid, par, name, typ, region, cap = row[:6]
+    rest = row[6:]
+    if len(rest) == 3:
+        conf, src, tech = rest
+    else:
+        src, tech = rest
+        conf = 'high'
+    plants.append(dict(zip(PF, (pid, par, name, typ, region, cap, conf, src, tech))))
 write_tsv(os.path.join(OUT, 'plants.tsv'), PF, plants)
 print('entities:', len(entities), 'plants:', len(plants), 'total:', len(entities) + len(plants))

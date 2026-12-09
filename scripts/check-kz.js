@@ -37,7 +37,10 @@ for (const it of all) {
   for (const f of ['site', 'procUrl', 'email']) {
     const v = it[f];
     if (!v || v === 'не подтверждены') continue;
-    check(/^(https?:\/\/|mailto:|tel:)/i.test(v), it.id + ': unsafe ' + f + '=' + v);
+    const safeMail = v.split(';').map(s => s.trim()).filter(Boolean)
+      .every(e => /^[^@\s<>]+@[^@\s<>]+\.[a-z]{2,}$/i.test(e));
+    check(/^(https?:\/\/|mailto:|tel:)/i.test(v) || (f === 'email' && safeMail),
+      it.id + ': unsafe ' + f + '=' + v);
   }
 }
 for (const it of all) if (it.parent) check(ids.has(it.parent), 'неизвестный parent ' + it.parent + ' у ' + it.id);
