@@ -3,22 +3,22 @@ window.KZ_REGISTRY = {
  "meta": {
   "title": "Реестр предприятий Казахстана",
   "subtitle": "Проверенный реестр казахстанских холдингов, ТЭЦ, ремонтных и машиностроительных предприятий",
-  "version": "2.73-kz.20261209",
+  "version": "2.74-kz.20261209",
   "date": "2026-12-09",
   "disclaimer": ""
  },
  "stats": {
-  "total": 93,
+  "total": 99,
   "holdings": 10,
-  "companies": 57,
-  "plants": 26,
+  "companies": 62,
+  "plants": 27,
   "repair": 11,
   "oem": 3,
   "high": 51,
-  "medium": 42,
+  "medium": 48,
   "low": 0,
   "regions": 19,
-  "geo": 88
+  "geo": 93
  },
  "etps": [
   {
@@ -1364,8 +1364,8 @@ window.KZ_REGISTRY = {
    "holdingName": "Самрук-Энерго",
    "depth": 1,
    "inherited": {},
-   "lat": 51.163,
-   "lon": 71.4931,
+   "lat": 51.1939,
+   "lon": 71.4232,
    "city": "Астана"
   },
   {
@@ -2250,8 +2250,8 @@ window.KZ_REGISTRY = {
    "inherited": {
     "procUrl": "H-QAZAQGAZ"
    },
-   "lat": 51.1939,
-   "lon": 71.4232,
+   "lat": 51.1396,
+   "lon": 71.4433,
    "city": "Астана"
   },
   {
@@ -2628,8 +2628,8 @@ window.KZ_REGISTRY = {
    "inherited": {
     "procUrl": "H-KMG"
    },
-   "lat": 51.1396,
-   "lon": 71.4433,
+   "lat": 51.1887,
+   "lon": 71.4835,
    "city": "Астана"
   },
   {
@@ -3019,13 +3019,13 @@ window.KZ_REGISTRY = {
    "phone": "(727) 258 41 35, 258 41 36",
    "email": "reception@airastana.com",
    "site": "https://airastana.com",
-   "procUrl": "",
-   "inn": "не подтверждены",
+   "procUrl": "https://mp.kz/company/2314-%D0%AD%D0%B9%D1%80%20%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0",
+   "inn": "010940000162",
    "kpp": "не подтверждены",
    "ogrn": "не подтверждены",
    "ceo": "Жанлыел Ибрахим (Главный исполнительный директор)",
    "contact": "",
-   "method": "не подтверждены",
+   "method": "KASE, MP.kz",
    "etp": [
     "KZ"
    ],
@@ -3036,7 +3036,7 @@ window.KZ_REGISTRY = {
    "sources": [
     "https://kase.kz/ru/issuers/AIRA/"
    ],
-   "notes": "Акции обращаются на KASE (AIRA). Сайт airastana.com защищён Imperva и из этой сети не открылся; данные взяты с карточки эмитента KASE.",
+   "notes": "Акции обращаются на KASE (AIRA). Сайт airastana.com защищён Imperva и из этой сети не открылся; данные взяты с карточки эмитента KASE. KASE: адрес, телефоны, email, сайт, руководитель. MP.kz: БИН 010940000162 (проверено оркестратором в карточках закупок: InitiatorCompany id 2314), телефон +7 (727) 2584135. Сайт airastana.com блокируется Imperva из этой сети.",
    "chiefEngineer": "",
    "chiefDesigner": "",
    "procContact": "",
@@ -3188,6 +3188,233 @@ window.KZ_REGISTRY = {
    "inherited": {
     "procUrl": "H-ERG"
    },
+   "lat": null,
+   "lon": null,
+   "city": ""
+  },
+  {
+   "id": "C-FLYARYSTAN",
+   "parent": "C-AIRA",
+   "kind": "company",
+   "name": "FlyArystan",
+   "full": "не подтверждены",
+   "type": "авиакомпания",
+   "activity": "Бюджетные авиаперевозки (лоукостер)",
+   "region": "Алматы",
+   "address": "не подтверждены",
+   "phone": "не подтверждены",
+   "email": "не подтверждены",
+   "site": "не подтверждены",
+   "procUrl": "https://mp.kz/company/2314-%D0%AD%D0%B9%D1%80%20%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0",
+   "inn": "не подтверждены",
+   "kpp": "не подтверждены",
+   "ogrn": "не подтверждены",
+   "ceo": "не подтверждены",
+   "contact": "",
+   "method": "Wikipedia",
+   "etp": [
+    "KZ"
+   ],
+   "tech": "",
+   "capacity": "",
+   "status": "действует",
+   "conf": "medium",
+   "sources": [
+    "https://ru.wikipedia.org/wiki/FlyArystan"
+   ],
+   "notes": "По Википедии: лоукостер, база Алматы, дочерняя компания АО «Эйр Астана». Официальный сайт flyarystan.com блокирует бот-защиту.",
+   "chiefEngineer": "",
+   "chiefDesigner": "",
+   "procContact": "",
+   "procPhone": "",
+   "procEmail": "",
+   "path": "Air Astana → FlyArystan",
+   "holdingId": "C-AIRA",
+   "holdingName": "Air Astana",
+   "depth": 1,
+   "inherited": {
+    "procUrl": "C-AIRA"
+   },
+   "lat": 43.2334,
+   "lon": 76.8096,
+   "city": "Алматы"
+  },
+  {
+   "id": "C-SCAT",
+   "parent": "",
+   "kind": "company",
+   "name": "SCAT Airlines",
+   "full": "не подтверждены",
+   "type": "авиакомпания",
+   "activity": "Авиаперевозки",
+   "region": "Шымкент",
+   "address": "не подтверждены",
+   "phone": "не подтверждены",
+   "email": "не подтверждены",
+   "site": "https://scat.kz/",
+   "procUrl": "",
+   "inn": "не подтверждены",
+   "kpp": "не подтверждены",
+   "ogrn": "не подтверждены",
+   "ceo": "не подтверждены",
+   "contact": "",
+   "method": "Wikipedia",
+   "etp": [
+    "KZ"
+   ],
+   "tech": "",
+   "capacity": "",
+   "status": "действует",
+   "conf": "medium",
+   "sources": [
+    "https://ru.wikipedia.org/wiki/SCAT"
+   ],
+   "notes": "По Википедии: штаб-квартира в Шымкенте, хабы Актау, Алматы, Астана, Шымкент. scat.kz из этой сети отвечает HTTP 403.",
+   "chiefEngineer": "",
+   "chiefDesigner": "",
+   "procContact": "",
+   "procPhone": "",
+   "procEmail": "",
+   "path": "SCAT Airlines",
+   "holdingId": "C-SCAT",
+   "holdingName": "SCAT Airlines",
+   "depth": 0,
+   "inherited": {},
+   "lat": 42.3418,
+   "lon": 69.2401,
+   "city": "Шымкент"
+  },
+  {
+   "id": "C-QAZAQAIR",
+   "parent": "",
+   "kind": "company",
+   "name": "Qazaq Air",
+   "full": "не подтверждены",
+   "type": "авиакомпания",
+   "activity": "Межрегиональные авиаперевозки",
+   "region": "Астана",
+   "address": "не подтверждены",
+   "phone": "не подтверждены",
+   "email": "не подтверждены",
+   "site": "https://qazaqair.kz/",
+   "procUrl": "",
+   "inn": "не подтверждены",
+   "kpp": "не подтверждены",
+   "ogrn": "не подтверждены",
+   "ceo": "не подтверждены",
+   "contact": "",
+   "method": "Wikipedia",
+   "etp": [
+    "KZ"
+   ],
+   "tech": "",
+   "capacity": "",
+   "status": "действует",
+   "conf": "medium",
+   "sources": [
+    "https://ru.wikipedia.org/wiki/Vietjet_Qazaqstan"
+   ],
+   "notes": "Страница Википедии в 2026 называется Vietjet Qazaqstan: базируется в аэропорту Астаны, по данным статьи дочерняя компания вьетнамской Sovico Group. qazaqair.kz из этой сети недоступен.",
+   "chiefEngineer": "",
+   "chiefDesigner": "",
+   "procContact": "",
+   "procPhone": "",
+   "procEmail": "",
+   "path": "Qazaq Air",
+   "holdingId": "C-QAZAQAIR",
+   "holdingName": "Qazaq Air",
+   "depth": 0,
+   "inherited": {},
+   "lat": 51.163,
+   "lon": 71.4931,
+   "city": "Астана"
+  },
+  {
+   "id": "C-SUNDAY",
+   "parent": "C-SCAT",
+   "kind": "company",
+   "name": "Sunday Airlines",
+   "full": "не подтверждены",
+   "type": "авиакомпания",
+   "activity": "Чартерные авиаперевозки",
+   "region": "Шымкент",
+   "address": "не подтверждены",
+   "phone": "не подтверждены",
+   "email": "не подтверждены",
+   "site": "не подтверждены",
+   "procUrl": "",
+   "inn": "не подтверждены",
+   "kpp": "не подтверждены",
+   "ogrn": "не подтверждены",
+   "ceo": "не подтверждены",
+   "contact": "",
+   "method": "Wikipedia",
+   "etp": [
+    "KZ"
+   ],
+   "tech": "",
+   "capacity": "",
+   "status": "действует",
+   "conf": "medium",
+   "sources": [
+    "https://ru.wikipedia.org/wiki/Sunday_Airlines"
+   ],
+   "notes": "По Википедии: дочерняя компания SCAT, чартерные рейсы, базируется в аэропорту Шымкента.",
+   "chiefEngineer": "",
+   "chiefDesigner": "",
+   "procContact": "",
+   "procPhone": "",
+   "procEmail": "",
+   "path": "SCAT Airlines → Sunday Airlines",
+   "holdingId": "C-SCAT",
+   "holdingName": "SCAT Airlines",
+   "depth": 1,
+   "inherited": {},
+   "lat": 42.3621,
+   "lon": 69.2069,
+   "city": "Шымкент"
+  },
+  {
+   "id": "C-KAZAVIASPAS",
+   "parent": "",
+   "kind": "company",
+   "name": "Казавиаспас",
+   "full": "не подтверждены",
+   "type": "авиакомпания",
+   "activity": "Авиационная служба Министерства по чрезвычайным ситуациям, ликвидация последствий ЧС",
+   "region": "не подтверждены",
+   "address": "не подтверждены",
+   "phone": "не подтверждены",
+   "email": "не подтверждены",
+   "site": "не подтверждены",
+   "procUrl": "",
+   "inn": "не подтверждены",
+   "kpp": "не подтверждены",
+   "ogrn": "не подтверждены",
+   "ceo": "не подтверждены",
+   "contact": "",
+   "method": "Wikipedia",
+   "etp": [
+    "KZ"
+   ],
+   "tech": "",
+   "capacity": "",
+   "status": "действует",
+   "conf": "medium",
+   "sources": [
+    "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D0%B7%D0%B0%D0%B2%D0%B8%D0%B0%D1%81%D0%BF%D0%B0%D1%81"
+   ],
+   "notes": "По Википедии: государственная авиакомпания, авиаслужба МЧС РК. Реквизиты не подтверждены.",
+   "chiefEngineer": "",
+   "chiefDesigner": "",
+   "procContact": "",
+   "procPhone": "",
+   "procEmail": "",
+   "path": "Казавиаспас",
+   "holdingId": "C-KAZAVIASPAS",
+   "holdingName": "Казавиаспас",
+   "depth": 0,
+   "inherited": {},
    "lat": null,
    "lon": null,
    "city": ""
@@ -3629,8 +3856,8 @@ window.KZ_REGISTRY = {
     "method": "C-ASTANAENERGO",
     "etp": "C-ASTANAENERGO"
    },
-   "lat": 51.1887,
-   "lon": 71.4835,
+   "lat": 51.1706,
+   "lon": 71.4041,
    "city": "Астана"
   },
   {
@@ -3692,8 +3919,8 @@ window.KZ_REGISTRY = {
     "method": "C-ALES",
     "etp": "C-ALES"
    },
-   "lat": 43.2624,
-   "lon": 76.7979,
+   "lat": 43.2238,
+   "lon": 76.8586,
    "city": "Алматы"
   },
   {
@@ -4007,8 +4234,8 @@ window.KZ_REGISTRY = {
     "method": "H-ERG",
     "etp": "H-ERG"
    },
-   "lat": 42.3418,
-   "lon": 69.2401,
+   "lat": 42.3119,
+   "lon": 69.244,
    "city": "Шымкент"
   },
   {
@@ -4070,8 +4297,8 @@ window.KZ_REGISTRY = {
     "method": "C-ALES",
     "etp": "C-ALES"
    },
-   "lat": 43.1948,
-   "lon": 76.8703,
+   "lat": 43.2506,
+   "lon": 76.8647,
    "city": "Алматы"
   },
   {
@@ -4133,8 +4360,8 @@ window.KZ_REGISTRY = {
     "method": "C-ALES",
     "etp": "C-ALES"
    },
-   "lat": 43.2506,
-   "lon": 76.8647,
+   "lat": 43.207,
+   "lon": 76.8123,
    "city": "Алматы"
   },
   {
@@ -4259,8 +4486,8 @@ window.KZ_REGISTRY = {
     "method": "C-ASTANAENERGO",
     "etp": "C-ASTANAENERGO"
    },
-   "lat": 51.1706,
-   "lon": 71.4041,
+   "lat": 51.1482,
+   "lon": 71.481,
    "city": "Астана"
   },
   {
@@ -4449,8 +4676,8 @@ window.KZ_REGISTRY = {
     "method": "H-KMG",
     "etp": "H-KMG"
    },
-   "lat": 51.1768,
-   "lon": 71.4945,
+   "lat": 51.228,
+   "lon": 71.4605,
    "city": "Астана"
   },
   {
@@ -4511,8 +4738,8 @@ window.KZ_REGISTRY = {
     "method": "H-KMG",
     "etp": "H-KMG"
    },
-   "lat": 51.228,
-   "lon": 71.4605,
+   "lat": 51.175,
+   "lon": 71.4338,
    "city": "Астана"
   },
   {
@@ -4573,8 +4800,8 @@ window.KZ_REGISTRY = {
     "method": "H-KMG",
     "etp": "H-KMG"
    },
-   "lat": 51.175,
-   "lon": 71.4338,
+   "lat": 51.202,
+   "lon": 71.5072,
    "city": "Астана"
   },
   {
@@ -4786,6 +5013,55 @@ window.KZ_REGISTRY = {
    "lat": 50.3003,
    "lon": 57.1268,
    "city": "Актобе"
+  },
+  {
+   "id": "P-ZENIT",
+   "parent": "",
+   "kind": "plant",
+   "name": "Уральский завод «Зенит»",
+   "full": "",
+   "type": "судостроительный завод",
+   "activity": "Производство электроэнергии и тепла",
+   "region": "Западно-Казахстанская область",
+   "address": "",
+   "phone": "",
+   "email": "",
+   "site": "",
+   "procUrl": "",
+   "inn": "",
+   "kpp": "",
+   "ogrn": "",
+   "ceo": "",
+   "contact": "",
+   "method": "",
+   "etp": [],
+   "capacity": "",
+   "status": "действует",
+   "conf": "medium",
+   "sources": [
+    "https://ru.wikipedia.org/wiki/%D0%97%D0%B5%D0%BD%D0%B8%D1%82_(%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4,_%D0%A3%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA)"
+   ],
+   "tech": "",
+   "notes": "",
+   "chiefEngineer": "",
+   "chiefDesigner": "",
+   "procContact": "",
+   "procPhone": "",
+   "procEmail": "",
+   "turbines": "",
+   "units": "",
+   "equipment": "",
+   "repairs": "",
+   "wiki": "",
+   "year": "",
+   "path": "Уральский завод «Зенит»",
+   "holdingId": "P-ZENIT",
+   "holdingName": "Уральский завод «Зенит»",
+   "depth": 0,
+   "inherited": {},
+   "lat": 51.204,
+   "lon": 51.363,
+   "city": ""
   }
  ]
 };

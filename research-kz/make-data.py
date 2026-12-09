@@ -369,6 +369,7 @@ def write_tsv(path, fields, rows):
 # перезаписывает уже известные значения, заметки объединяются.
 import glob
 import json
+import re
 
 EXTRA = os.path.join(os.path.dirname(__file__), 'extra')
 entity_by_id = {e['id']: e for e in entities}
@@ -420,11 +421,16 @@ for extra_path in sorted(glob.glob(os.path.join(EXTRA, '*.json'))):
                 plant_coords[rid] = [rec['lat'], rec['lon']]
             continue
         fields = {k: v for k, v in rec.items() if k in F and v not in (None, '', [])}
+        for key, value in list(fields.items()):
+            # Единый формат: «не подтверждён/ено/ена/ены» -> «не подтверждены».
+            if isinstance(value, str) and re.fullmatch(r'не подтвержд(ён|ено|ена|ены)', value.strip(), re.I):
+                fields[key] = U
         if isinstance(fields.get('sources'), list):
             fields['sources'] = ';'.join(fields['sources'])
-        # Обязательные поля карточки: если площадка не подтверждена, честно
-        # оставляем общий код KZ и «не подтверждены» вместо пустых строк.
-        fields.setdefault('method', U)
+        # Обязательные поля карточки: если данных нет, честно пишем
+        # «не подтверждены» и общий код площадки KZ вместо пустых строк.
+        for key in ('name', 'activity', 'phone', 'email', 'site', 'method'):
+            fields.setdefault(key, U)
         if not fields.get('etp'):
             fields['etp'] = 'KZ'
         overrides = set(rec.get('_override') or [])

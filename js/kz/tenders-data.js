@@ -639,7 +639,7 @@ window.KZ_TENDER_DATA = {
    "type": "авиакомпания",
    "holding": "Air Astana",
    "region": "Алматы",
-   "inn": "не подтверждены"
+   "inn": "010940000162"
   },
   {
    "id": "C-PP",
@@ -668,6 +668,56 @@ window.KZ_TENDER_DATA = {
    "kind": "company",
    "type": "металлургия",
    "holding": "ERG",
+   "region": "не подтверждены",
+   "inn": "не подтверждены"
+  },
+  {
+   "id": "C-FLYARYSTAN",
+   "name": "FlyArystan",
+   "full": "не подтверждены",
+   "kind": "company",
+   "type": "авиакомпания",
+   "holding": "Air Astana",
+   "region": "Алматы",
+   "inn": "не подтверждены"
+  },
+  {
+   "id": "C-SCAT",
+   "name": "SCAT Airlines",
+   "full": "не подтверждены",
+   "kind": "company",
+   "type": "авиакомпания",
+   "holding": "SCAT Airlines",
+   "region": "Шымкент",
+   "inn": "не подтверждены"
+  },
+  {
+   "id": "C-QAZAQAIR",
+   "name": "Qazaq Air",
+   "full": "не подтверждены",
+   "kind": "company",
+   "type": "авиакомпания",
+   "holding": "Qazaq Air",
+   "region": "Астана",
+   "inn": "не подтверждены"
+  },
+  {
+   "id": "C-SUNDAY",
+   "name": "Sunday Airlines",
+   "full": "не подтверждены",
+   "kind": "company",
+   "type": "авиакомпания",
+   "holding": "SCAT Airlines",
+   "region": "Шымкент",
+   "inn": "не подтверждены"
+  },
+  {
+   "id": "C-KAZAVIASPAS",
+   "name": "Казавиаспас",
+   "full": "не подтверждены",
+   "kind": "company",
+   "type": "авиакомпания",
+   "holding": "Казавиаспас",
    "region": "не подтверждены",
    "inn": "не подтверждены"
   },
@@ -929,6 +979,16 @@ window.KZ_TENDER_DATA = {
    "type": "машиностроение",
    "holding": "Актюбинский завод нефтяного оборудования",
    "region": "Актобе",
+   "inn": ""
+  },
+  {
+   "id": "P-ZENIT",
+   "name": "Уральский завод «Зенит»",
+   "full": "",
+   "kind": "plant",
+   "type": "судостроительный завод",
+   "holding": "Уральский завод «Зенит»",
+   "region": "Западно-Казахстанская область",
    "inn": ""
   }
  ],
