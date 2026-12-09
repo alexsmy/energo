@@ -121,6 +121,7 @@ build.js               сборка JS/CSV/JSON + version.json + валидац�
 .github/workflows/     tenders-update.yml, ensure-daily.yml, site-deploy.yml,
                        probe.yml
 wp-plugin/energo-visits/  плагин WordPress «Energo Visits» 2.3.0
+dist/energo-visits-2.3.0.zip  готовый архив плагина для установки
 docs/                  PROJECT.md, QUICKSTART.md, VISITOR_ANALYTICS.md,
                        ENERGO_VISITS_PLUGIN.md (README корневой не создавать)
 PLAN_zakupki.md, PLAN_parsing.md, PLAN_security_fixes.md  статусные заметки
