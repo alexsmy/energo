@@ -1,0 +1,14 @@
+id|parent|name|type|region|capacity|conf|sources|tech
+P-EGRES1|H-SAMRUK-ENERGY|Экибастузская ГРЭС-1|ГРЭС|Павлодарская область|3500|high|S4|steam
+P-EGRES2|H-SAMRUK-ENERGY|Экибастузская ГРЭС-2|ГРЭС|Павлодарская область|1000|high|S4|steam
+P-AKSU|H-ERG|Аксуская ГРЭС|ГРЭС|Павлодарская область|2450|high|S4|steam
+P-ZHAMBYL|C-TARAZENERGO|Жамбылская ГРЭС|ГРЭС|Жамбылская область|1230|high|S4|steam
+P-PAVTPP3|C-CAZ|Павлодарская ТЭЦ-3|ТЭЦ|Павлодарская область|555|high|S4|steam
+P-PETROPTPP2|C-CAZ|Петропавловская ТЭЦ-2|ТЭЦ|Северо-Казахстанская область|434|high|S4|steam
+P-ASTTPP2|C-ASTANAENERGO|Астанинская ТЭЦ-2|ТЭЦ|Астана|360|high|S4|steam
+P-ALMTPP2|H-SAMRUK-ENERGY|Алматинская ТЭЦ-2|ТЭЦ|Алматы|510|high|S4|steam
+P-KARGRES2|H-KAZMYSMYS|Карагандинская ГРЭС-2|ГРЭС|Карагандинская область|743|high|S4|steam
+P-KARTPP3|C-KKS|Карагандинская ТЭЦ-3|ТЭЦ|Карагандинская область|670|high|S4|steam
+P-USTKTPP|C-KKS|Усть-Каменогорская ТЭЦ|ТЭЦ|Восточно-Казахстанская область|373|high|S4|steam
+P-ATYRTPP|C-ATYRPOWER|Атырауская ТЭЦ|ТЭЦ|Атырауская область|414|high|S4|gas;steam
+P-SHIMTPP3|H-ERG|Шымкентская ТЭЦ-3|ТЭЦ|Шымкент|160|high|S4|steam

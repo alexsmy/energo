@@ -1,0 +1,10 @@
+{
+  "note": "Канонические площадки Казахстана и правила распознавания названий. Коды совпадают с etp-audit.json.",
+  "items": [
+    { "code": "GZ", "name": "ЕСЗ / Госзакупки РК", "kind": "eis", "hosts": ["goszakup.gov.kz"], "patterns": ["госзакупк", "единая система закупок", "есз", "goszakup"] },
+    { "code": "SK", "name": "Закупки «Самрук-Казына»", "kind": "etp", "hosts": ["zakupki.samruk-kazyna.kz", "samruk-kazyna.kz"], "patterns": ["самрук-казына", "samruk-kazyna", "единые правила закупок"] },
+    { "code": "MP", "name": "MP.kz", "kind": "etp", "hosts": ["mp.kz"], "patterns": ["mp.kz", "маркетплейс"] },
+    { "code": "KZ", "name": "Казахстанская площадка", "kind": "etp", "hosts": [], "patterns": ["казахстан", "тендер", "этп"] },
+    { "code": "KASE", "name": "Казахстанская фондовая биржа", "kind": "exchange", "hosts": ["kase.kz"], "patterns": ["kase", "фондовая биржа"] }
+  ]
+}

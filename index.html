@@ -10,6 +10,7 @@
 <title>Реестр предприятий России 2026</title>
 <meta name="description" content="Проверенный реестр холдингов, станций, ремонтных и машиностроительных предприятий России: энергетика, машиностроение, авиация и судостроение. Контакты, реквизиты, закупки, ЭТП.">
 <link rel="stylesheet" href="css/styles.css?v=2.72">
+<link rel="stylesheet" href="css/country-switch.css?v=2.72">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="anonymous">
 <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" integrity="sha384-pmjIAcz2bAn0xukfxADbZIb3t8oRT9Sv0rvO+BR5Csr6Dhqq+nZs59P0pPKQJkEV" crossorigin="anonymous">
 <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" integrity="sha384-wgw+aLYNQ7dlhK47ZPK7FRACiq7ROZwgFNg0m04avm4CaXS+Z9Y7nMu8yNjBKYC+" crossorigin="anonymous">
@@ -36,6 +37,9 @@
       <button class="tabs__nav tabs__nav--next" id="tabsNext" type="button" aria-label="Прокрутить вкладки вправо" tabindex="-1">›</button>
     </div>
     <div class="topbar__actions">
+      <a class="country-btn" href="index_kz.html" title="Перейти в реестр предприятий Казахстана" aria-label="Казахстан — перейти в реестр Казахстана">
+        <span class="country-btn__flag" aria-hidden="true">🇰🇿</span><span class="country-btn__full">Казахстан</span><span class="country-btn__short">KZ</span>
+      </a>
       <button class="icon-btn" id="favBtn" type="button" aria-label="Избранное" data-tip="Избранное">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.8 6.2 20.9l1.1-6.5-4.7-4.6 6.5-.9z"/></svg>
         <span class="icon-btn__count" id="favCount" hidden>0</span>

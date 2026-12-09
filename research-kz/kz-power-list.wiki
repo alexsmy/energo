@@ -1,0 +1,258 @@
+{{Информационный список}}
+По данным [[KEGOC]] — системного оператора единой электроэнергетической системы Казахстана — производство электрической энергии в стране осуществляют 119 [[Электростанция|электростанции]] различной формы собственности<ref name=kegoc_yr_2015 />.
+
+Фактическая установленная мощность на конец 2012 года — 19,4 ГВт<ref name=balans2012 />, на конец 2013 года — 19,6 ГВт<ref name=balans2013 />, на конец 2014 г. — 20,8 ГВт<ref name=kegoc_yr_2014 /><ref name=balans2014 />, на конец 2015 г. — 21,3 ГВт. Располагаемая мощность на 18 % ниже — всего 17,5 ГВт<ref name=kegoc_yr_2015 />.
+
+KEGOC подразделяет электрические станции на электростанции национального значения, электростанции в составе промышленных комплексов и электростанции регионального значения.
+
+В списке перечисляются [[Электростанция|электростанции]] [[Казахстан]]а, включённые в фактический баланс мощности ЕЭС Казахстана. Список сгруппирован по видам электростанций. Установленная мощность и структура собственности электростанций приводится в соответствии с официальными годовыми отчётами генерирующих компаний Казахстана. В качестве собственника электростанций АО «АлЭС» (Алматинские ТЭЦ-1, ТЭЦ-2 и ТЭЦ-3, Капчагайская ГЭС и Алматинский каскад ГЭС)<ref name=ales /> указывается [[Самрук-Энерго]], так как 100 % акций АО «АлЭС» принадлежит [[Самрук-Энерго]]<ref name=samruk2013/>. 
+
+В списке приводится современное наименование электростанций, при необходимости указываются и исторические (времён СССР) наименования.
+
+== Гидроэлектростанции ==
+{{ПозКарта+|Казахстан|alt = physical|width=800|float=|caption=<center>Карта гидроэлектростанций Казахстана<br/>(1 — Иссыкский каскад, 2 — Мойнакская ГЭС, 3 — Бухтарминская ГЭС, 4 — Лениногорский каскад, 5 — Тургусунская ГЭС)</center>|places=
+{{ПозКарта~|Казахстан|marksize=9|mark=Blue pog.svg|lat_deg=49.658878|lon_deg=83.347263|position=right|label=3}}
+{{ПозКарта~|Казахстан|marksize=9|mark=Blue pog.svg|lat_deg=43.922464|lon_deg=77.097931|position=left||label=Капчагайская ГЭС}}
+{{ПозКарта~|Казахстан|marksize=9|mark=Blue pog.svg|lat_deg=50.398670|lon_deg=81.068974|position=left|label=Шульбинская ГЭС}}
+{{ПозКарта~|Казахстан|marksize=9|mark=Blue pog.svg|lat_deg=49.901172|lon_deg=82.718682|position=left||label=Усть-Каменогорская ГЭС}}
+{{ПозКарта~|Казахстан|marksize=9|mark=Blue pog.svg|lat_deg=50.325299|lon_deg=83.487167|position=right||label=4}}
+{{ПозКарта~|Казахстан|marksize=9|mark=Blue pog.svg|lat_deg=49.950000|lon_deg=84.050000|position=right||label=5}}
+{{ПозКарта~|Казахстан|marksize=9|mark=Blue pog.svg|lat_deg=43.102223|lon_deg=78.780112|position=right||label=2}}
+{{ПозКарта~|Казахстан|marksize=9|mark=Blue pog.svg|lat_deg=41.248612|lon_deg=67.967134|position=left||label=Шардаринская ГЭС}}
+{{ПозКарта~|Казахстан|marksize=9|mark=Blue pog.svg|lat_deg=43.082802|lon_deg=76.976022|position=left||label=Алматинский каскад}}
+{{ПозКарта~|Казахстан|marksize=9|mark=Blue pog.svg|lat_deg=44.872184|lon_deg=78.736039|position=left||label=Каратальский каскад}}
+{{ПозКарта~|Казахстан|marksize=9|mark=Blue pog.svg|lat_deg=43.277112|lon_deg=77.494597|position=right||label=1}}
+}}
+
+{{Автонумерация
+  | Столбцов   = 7
+  | Оформление = standard sortable
+  | Заголовок2 = Название
+  | Заголовок3 = Собственник
+  | Заголовок4 = Установленная мощность, [[Ватт|МВт]]
+  | Заголовок5 = Область
+  | Заголовок6 = Река
+  | Заголовок7 = Источники
+  | Выравнивание4 = center
+  | Сортировка = 4#
+  | Сортировка7 = без сортировки
+| | [[Шульбинская ГЭС]] | [[Самрук-Энерго]] (92,14 %) | 702 | [[Абайская область]]| [[Иртыш (река)|Иртыш]] | ✓<ref name=samruk2013 /><ref name=samruk /><ref name=balans2014 />
+| | [[Бухтарминская ГЭС]] | [[Самрук-Энерго]] (90 %)<ref group="A">С 1997 года Бухтарминская ГЭС находится в финансовой аренде ([[Концессия|концессии]]) у АО «[[Казцинк]]».</ref>| 675 | [[Восточно-Казахстанская область]]| [[Иртыш (река)|Иртыш]] | ✓<ref name=samruk2013/><ref name=samruk/><ref name=balans2014 /><ref>{{cite web|url=http://bges.kz/images/ao13g.pdf|title=Аудиторский отчет АО «Бухтарминская ГЭС» за 2013 год|publisher=АО «Бухтарминская ГЭС»|lang=ru|access-date=2014-10-27|archive-date=2014-10-28|archive-url=https://web.archive.org/web/20141028015526/http://bges.kz/images/ao13g.pdf|url-status=live}}</ref>
+| | [[Капчагайская ГЭС]] (Капшагайская ГЭС) | [[Самрук-Энерго]] | 364 | [[Алматинская область]] | [[Или (река)|Или]] | ✓<ref name=samruk2013/><ref name=balans2014 />
+| | [[Усть-Каменогорская ГЭС]] | [[Самрук-Энерго]] (89,9 %) |367,8| [[Восточно-Казахстанская область]] | [[Иртыш (река)|Иртыш]] | ✓<ref name=samruk2013/><ref name=samruk/><ref name=balans2014 />
+| | [[Мойнакская ГЭС]] | [[Самрук-Энерго]] (51 %) | 300 | [[Алматинская область]] | [[Чарын (река)|Чарын]] | ✓<ref name=samruk2013/><ref name=samruk/><ref name=balans2014 />
+| | [[Шардаринская ГЭС]] | [[Самрук-Энерго]] (100 %) | 126<ref>{{Cite web |url=https://inbusiness.kz/ru/last/proizvoditelnost-shardarinskoj-gidroelektrostancii-uvelichena-na-26 |title=Производительность Шардаринской гидроэлектростанции увеличена на 26% |access-date=2020-03-16 |archive-date=2020-03-03 |archive-url=https://web.archive.org/web/20200303153124/https://inbusiness.kz/ru/last/proizvoditelnost-shardarinskoj-gidroelektrostancii-uvelichena-na-26 |url-status=live }}</ref> | [[Туркестанская область]] | [[Сырдарья]] | ✓<ref name=samruk2013/><ref name=samruk/><ref name=balans2014 />
+| | [[Алматинский каскад]] (9 станций) |  [[Самрук-Энерго]] | 43,7 | [[Алматинская область]] | [[Большая Алматинка|Большая]] и [[Малая Алматинка]] | ✓<ref name=samruk2018/><ref name=energo-cis />
+| | [[Коринская ГЭС]]  |  ТОО «Коринская ГЭС» | 28,5 | [[Жетысуская область]] | [[Кора (приток Каратала)|Кора]] | ✓<ref>{{cite web|url=http://aspmk519.kz/index.php/ru/o-kompanii/podrazdeleniya/84-podrazdeleniya/754-too-korinskaya-ges|title=ТОО «Коринская ГЭС»|publisher=ТОО «АСПМК-519»|access-date=2018-02-19|archive-date=2018-02-20|archive-url=https://web.archive.org/web/20180220033059/http://aspmk519.kz/index.php/ru/o-kompanii/podrazdeleniya/84-podrazdeleniya/754-too-korinskaya-ges|url-status=live}}</ref>
+| | [[Коринская ГЭС-3]]  |  ТОО «Коринская ГЭС-2» | 26 | [[Жетысуская область]] | [[Кора (приток Каратала)|Кора]] | ✓<ref>{{cite web|url=https://kz.kursiv.media/2025-06-09/zhnb-geszhetisuzapusk/|title=В Жетысуской области запустили гидроэлектростанцию|publisher=Kursiv|access-date=2018-02-19|archive-date=2026-02-10|archive-url=https://web.archive.org/web/20260210115217/https://kz.kursiv.media/2025-06-09/zhnb-geszhetisuzapusk/|url-status=live}}</ref>
+| | [[Чижинская ГЭС-2]]  |  ТОО «Каскад Каратальских ГЭС» | 25,8 | [[Жетысуская область]] | [[Чижа (приток Каратала)|Чижа]] | ✓<ref>{{cite web|url=https://rfc.kz/upload/iblock/349/fbbl462xmdjp5aa021mft6olwxl5q5hi.pdf|title=Годовой отчёт за 2023 год|publisher=ТОО «Расчетно-финансовый центр по поддержке возобновляемых источников энергии»|access-date=2025-04-03|archive-url=https://web.archive.org/web/20250403080341/https://rfc.kz/upload/iblock/349/fbbl462xmdjp5aa021mft6olwxl5q5hi.pdf|archive-date=2025-04-03}}</ref><ref name="cis2023" />
+| | [[Тургусунская ГЭС]]  |  ТОО «Тургусун-1» | 24,9 | [[Восточно-Казахстанская область]] | [[Тургусун (река)|Тургусун]] | ✓<ref>{{cite web|url=https://ru.sputnik.kz/economy/20210818/17895588/Turgusunskaya-GES-vvedena-v-ekspluatatsiyu-v-Vostochno-Kazakhstanskoy-oblasti.html|title=Тургусунская ГЭС введена в эксплуатацию в Восточно-Казахстанской области|publisher=Спутник|access-date=2021-08-30|archive-date=2021-08-30|archive-url=https://web.archive.org/web/20210830082050/https://ru.sputnik.kz/economy/20210818/17895588/Turgusunskaya-GES-vvedena-v-ekspluatatsiyu-v-Vostochno-Kazakhstanskoy-oblasti.html|url-status=live}}</ref>
+| | [[Ульбинская ГЭС]]  |  ТОО «Компания ЛК ГЭС»  | 27,6 | [[Восточно-Казахстанская область]] | [[Тихая (приток Ульбы)|Тихая]] | ✓<ref name=energo-cis />
+| | [[Малые ГЭС Казахстана#Каскад ГЭС на р. Лепсы|Лепсы-2]]  |  ТОО «ГЭС Лепсы-2» | 16,99 | [[Жетысуская область]] | [[Лепсы (река)|Лепсы]] | ✓<ref>{{cite web|url=http://aspmk519.kz/index.php/ru/homegapes/84-podrazdeleniya/728-too-ges-lepsy-2|title=ТОО «ГЭС Лепсы-2»|publisher=ТОО «АСПМК-519»|access-date=2018-02-19|archive-date=2017-05-04|archive-url=https://web.archive.org/web/20170504220142/http://aspmk519.kz/index.php/ru/homegapes/84-podrazdeleniya/728-too-ges-lepsy-2|url-status=live}}</ref>
+| | [[Иссыкский каскад]] (4 станции)| ТОО «ЭнергоАлем» | 11,08 | [[Алматинская область]] | [[Иссык (река)|Иссык]]  | ✓ <ref>{{cite web|url=http://vee.kz/projects/completed_projects|title=Завершенные объекты|publisher=ТОО «ВостокЭкоЭнергия»|access-date=2018-06-13|archive-url=https://web.archive.org/web/20180916202119/http://vee.kz/projects/completed_projects|archive-date=2018-09-16|url-status=dead}}</ref>
+| | Верхне-Басканская ГЭС-2 | ТОО «Baskan Power» | 10,6 | [[Алматинская область]] | р. Верхний Баскан  | ✓ <ref name="cis2024" />
+| | [[Малые ГЭС Казахстана#Каратальский каскад|Каратальская ГЭС (ГЭС-1)]] | ТОО «Каскад Каратальских ГЭС» | 10,08 | [[Жетысуская область]] | [[Каратал (река)|Каратал]] | ✓<ref name=balans2014 /><ref name=aspmk />
+| | [[Малые ГЭС Казахстана#Каратальский каскад|Каратальские ГЭС-2, 3, 4]] | ТОО «Каскад Каратальских ГЭС» | 11,9 | [[Жетысуская область]] | [[Каратал (река)|Каратал]] | ✓<ref name=balans2014 /><ref name=aspmk>{{cite web|url=http://aspmk519.kz/images/prezent/aspmk_ru.pdf|title=АСПМК-519 — буклет компании|publisher=ТОО «АСПМК-519»|lang=ru|access-date=2014-11-05}}</ref>
+| | [[Лениногорский каскад ГЭС]]<br />(Хариузовская и Тишинская ГЭС) |  ТОО «Компания ЛК ГЭС» | 11,8 | [[Восточно-Казахстанская область]] | [[Громотуха (приток Ульбы)|Громотуха]] | ✓<ref name=balans2014 />
+| | Тасоткельская ГЭС-1 | ТОО «Компания А&Т - энерго» | 9,2 | [[Жамбылская область]] | [[Шу (река)|Шу]] | ✓<ref name=balans2014 /><ref name="cis2023" />
+| | Тасоткельская ГЭС-2 |  | 9,2 | [[Жамбылская область]] | [[Шу (река)|Шу]] | ✓<ref name="cis2023" />
+| | ГЭС Дархан | ТОО «Келесгидрострой» | 4,5 | [[Туркестанская область]] |  | ✓<ref name="cis2023" />
+| | Верхне-Басканская ГЭС-3 | ТОО «Baskan Power» | 4,3 | [[Алматинская область]] | р. Верхний Баскан  | ✓ <ref name="cis2024" />
+| | Верхне-Басканская ГЭС-1 | ТОО «Baskan Power» | 4,2 | [[Алматинская область]] | р. Верхний Баскан  | ✓ <ref>{{cite web|url=http://vee.kz/projects/completed_projects/baskan_hpp1|title=Верхне-Басканская ГЭС-1|publisher=ТОО «ВостокЭкоЭнергия»|access-date=2018-06-13|archive-url=https://web.archive.org/web/20160306233820/http://vee.kz/projects/completed_projects/baskan_hpp1|archive-date=2016-03-06|url-status=dead}}</ref><ref name="cis2023" />
+| | [[Малые ГЭС Казахстана#Меркенский каскад|Меркенский каскад]] (3 станции) | ТОО «Гидроэнергетическая компания» | 3,25 | [[Жамбылская область]] | [[Мерке (река)|Мерке]] | ✓<ref name="cis2023" /><ref name=balans2014 />
+| | [[Малые ГЭС Казахстана#Каскад ГЭС на р. Келес|Каскад ГЭС на р. Келес]] (2 станции) | ТОО «Келесгидрострой» | 3,3 | [[Туркестанская область]] | [[Келес (река)|Келес]] | ✓<ref name=balans2014 />
+| | [[Талгарская ГЭС]] | ТОО «AlmatyEngineering» | 3,2 | [[Алматинская область]] | [[Талгар (река)|Талгар]] | ✓<ref name=energo-cis />
+| | ГЭС Каргалы | ТОО «ВЭС Толкын» | 3 | [[Алматинская область]] | р. Каргалы  | ✓ <ref name="cis2024" />
+| |  ГЭС «Манкент»| ТОО «Аксу-Энерго» | 2,5 | [[Туркестанская область]] | [[Аксу (приток Арыса)|Аксу (Правобережный канал)]] | ✓<ref>{{cite web|url=https://www.youtube.com/watch?v=bmKoi1osRVg|title=В Сайрамском районе запустили мини-ГЭС|publisher=OtyrarTV|access-date=2018-04-07|archive-date=2020-07-26|archive-url=https://web.archive.org/web/20200726193651/https://www.youtube.com/watch?v=bmKoi1osRVg&gl=US&hl=en|url-status=live}}</ref>
+| | [[Сергеевская ГЭС]] | РГП «Казводхоз» | 2,46 | [[Северо-Казахстанская область]] | [[Ишим (река)|Ишим]] | ✓<ref>{{cite web|url=https://www.youtube.com/watch?v=PrS0WWQsEkw|title=Сергеевская ГЭС|publisher=OtyrarTV|access-date=2018-04-07|archive-date=2019-12-24|archive-url=https://web.archive.org/web/20191224084530/https://www.youtube.com/watch?v=PrS0WWQsEkw|url-status=live}}</ref>
+| | [[Саркандская ГЭС]] | ТОО «ФИРМА «ТАМЕРЛАН» | 2,39 | [[Жетысуская область]] | р. Сарканд | ✓<ref name=energo-cis />
+| | Каракыстакская ГЭС | ТОО «Жамбылские ГЭС» | 2,3 | [[Жамбылская область]] | [[Каракыстак]] | ✓<ref name="cis2023" />
+| | Какпакская ГЭС | ТОО «Конаев и Компания» | 2,2 | [[Алматинская область]] | Орта Какпак|✓<ref>{{cite web|url=http://cawater-info.net/yearbook/2023/05_yearbook2023_kz_ru.htm|title=Обзор событий в Казахстане|publisher=|access-date=2024-08-29|archive-url=https://web.archive.org/web/20250123131131/http://cawater-info.net/yearbook/2023/05_yearbook2023_kz_ru.htm|archive-date=2025-01-23}}</ref><ref>{{cite web|url=https://damu.kz/ru/news/detail.php?ELEMENT_ID=65504|title=Чистая энергия и чистый воздух!|publisher=АО «Фонд развития предпринимательства «ДАМУ»|access-date=2025-04-03}}</ref>
+| |  ГЭС «Хоргос»| РГП «Казводхоз»  | 2,0 | [[Алматинская область]] | [[Хоргос (река)|Хоргос]] | ✓<ref>{{cite web|url=https://energy.hse.ru/data/2015/02/09/1091938676/Презентация Бляшко Я.И..pdf|title=Опыт и перспективы реализации проектов в области малой гидроэнергетики в СНГ|publisher=ЗАО «МНТО ИНСЭТ»|access-date=2018-04-07|url-status=dead}}</ref><ref name="cis2024">{{Cite web|url=http://energo-cis.ru/wyswyg/file/Gertzen/СБОРНИК 2014-2024 ИТОГ (корр).pdf|title=Электроэнергетика государств-участников СНГ за 2014-2024 гг.|access-date=2025-09-25}}</ref>
+| | [[Зайсанская ГЭС]] | [[Самрук-Энерго]] | 2,0 | [[Восточно-Казахстанская область]] | [[Уйдене]] | ✓<ref name=energo-cis /><ref name=balans2014 />
+| | [[Успеновская ГЭС|Успеновская ГЭС-4]] | ТОО «Кайнар-АКБ ГЭС-4» | 1,9 | [[Алматинская область]] | [[Тентек (река, впадает в Сасыкколь)|Тентек]] | ✓<ref name="cis2023" /><ref name=kegoc>{{cite web|url=https://kazenergy.kz/arhiv/54/22-%D0%A0%D0%B5%D0%B6%D0%B8%D0%BC%D1%8B-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B-%D1%80%D0%B0%D0%B7%D0%B2%D0%B8%D1%82%D0%B8%D0%B5-%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE-%D1%8D%D0%BD%D0%B5%D1%80%D0%B3%D0%BE%D1%80%D0%B5%D0%B3%D0%B8%D0%BE%D0%BD%D0%B0.pdf|title=Режимы работы и развитие Алматинского энергорегиона|publisher=ЭНЕРГЕТИКА № 3 (54), 2015|lang=ru|access-date=2017-12-26|url-status=dead|archive-date=2016-01-29|archive-url=https://web.archive.org/web/20160129221900/http://kazenergy.kz/arhiv/54/22-%D0%A0%D0%B5%D0%B6%D0%B8%D0%BC%D1%8B-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B-%D1%80%D0%B0%D0%B7%D0%B2%D0%B8%D1%82%D0%B8%D0%B5-%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE-%D1%8D%D0%BD%D0%B5%D1%80%D0%B3%D0%BE%D1%80%D0%B5%D0%B3%D0%B8%D0%BE%D0%BD%D0%B0.pdf}}</ref>
+| | Аксу ГЭС-1  | АО «ТАТЭК» | 1,9 | [[Алматинская область]] | [[Аксу (река, впадает в Балхаш)|Аксу]] | ✓<ref name=energo-cis /><ref name=kegoc />
+| | [[Малые ГЭС Казахстана#Каскад ГЭС на р. Лепсы|Антоновская ГЭС-3]]  |  ТОО «Кайнар-АКБ ГЭС-3» | 1,6 | [[Жетысуская область]] | [[Лепсы (река)|Лепсы]] | ✓<ref name=kegoc /><ref name="cis2023" />
+| | Мини ГЭС «СПК Ынтымак» | СПК «Ынтымак» | 1,5 | [[Туркестанская область]] | канал Зах | ✓<ref name="cis2023">{{Cite web|url=http://energo-cis.ru/wyswyg/file/Gertzen/%D0%A1%D0%91%D0%9E%D0%A0%D0%9D%D0%98%D0%9A%202013-2023_%D0%98%D0%A2%D0%9E%D0%93%20pdf.pdf|title=Электроэнергетика государств-участников СНГ за 2013-2023 гг.|access-date=2025-04-04|archive-date=2025-01-17|archive-url=https://web.archive.org/web/20250117032710/http://energo-cis.ru/wyswyg/file/Gertzen/%D0%A1%D0%91%D0%9E%D0%A0%D0%9D%D0%98%D0%9A%202013-2023_%D0%98%D0%A2%D0%9E%D0%93%20pdf.pdf|url-status=live}}</ref><ref>{{Cite web |url=https://yujanka.kz/a-u-nas-v-rajone-eshhe-odna-ges/|title=А у нас в районе еще одна ГЭС|access-date=2025-04-04}}</ref>.
+| | Тургеньская ГЭС | ТОО «Завод Электрокабель» | 1,4 | [[Алматинская область]] | [[Турген (река)|Тургень]] | ✓ <ref>{{cite web|url=http://ognialatau.kz/news/cat-8/1693/|title=Регион с большим будущим|publisher=Огни Алатау|access-date=2018-02-19|archive-date=2018-02-18|archive-url=https://web.archive.org/web/20180218173506/http://ognialatau.kz/news/cat-8/1693/|url-status=live}}</ref>
+| | ГЭС Кенес-1 | ТОО «Ак-Су Куат» | 1,25 | [[Туркестанская область]] | Сайрамсу | ✓<ref name="cis2023" />
+| | ГЭС «Достык» | ТОО «Salem Consulting» | 0,975 | [[Туркестанская область]] | канал Улкен-Кескен | ✓ <ref>{{cite web|url=http://energo.gov.kz/index.php?id=19411|title=Форум к отчетной встрече Министра перед населением 19 июня 2018 года|publisher=Минэнерго Казахстана|access-date=2018-06-13}}</ref>
+| | Экспериментальная ГЭС  | АО «КазНИИ энергетики им. академика Ш. Ч. Чокина» | 0,75 | [[Алматинская область]] | | ✓<ref name=energo-cis />
+| | [[Интумакская ГЭС]]  | Карагандинский  филиал  РГП  ПХВ  «Казводхоз» | 0,63 | [[Карагандинская область]] | [[Нура]] | ✓<ref name="Перечень" />
+| | Ынталинская ГЭС-5  | КХ «Татьяна» | 0,6 | [[Алматинская область]] | | ✓<ref name="cis2023" />
+| |  ГЭС «DEF ГЭС»| ТОО «DEF ГЭС» | 0,43 | [[Алматинская область]] | | ✓<ref name="cis2023" />
+| |  ГЭС Медеу-2| ТОО «Бастау Энерго» | 0,43 | [[Алматинская область]] | | ✓<ref name="cis2023" />
+| | ГЭС «Караш»  | ТОО  «ЖЕТЫСУ-ENERGO» | 0,125 | [[Алматинская область]] | [[Турген (река)|Тургень]] | ✓<ref name="Перечень">{{cite web|url=http://energo.gov.kz/index.php?id=1928|title=Перечень энергопроизводящих организаций, использующие возобновляемые источники энергии|publisher=Министерство энергетики Казахстана|access-date=2018-02-19|url-status=dead}}</ref><ref name=energo-cis />
+}}
+{{примечания|group="A"}}
+
+== Строящиеся гидроэлектростанции ==
+
+{{Автонумерация
+  | Столбцов   = 7
+  | Оформление = standard sortable
+  | Заголовок2 = Название
+  | Заголовок3 = Собственник
+  | Заголовок4 = Установленная мощность, [[Ватт|МВт]]
+  | Заголовок5 = Область
+  | Заголовок6 = Река
+  | Заголовок7 = Источники
+  | Выравнивание4 = center
+  | Сортировка = 4#
+  | Сортировка7 = без сортировки
+| | Коринская ГЭС-2 | ТОО «Коринская ГЭС-2» | 18,5 | [[Жетысуская область]] | [[Кора (приток Каратала)|Кора]] |
+| | Рудничная ГЭС-1 | ТОО «ЭнергоБилдСервис» | 19 | [[Жетысуская область]] | [[Коксу (приток Каратала)|Коксу]] | ✓<ref name="Рудничные">{{cite web|url=https://ecoportal.kz/Disscusion/DisHearings/LoadFile/92855|title=«Строительство Рудничных ГЭС-1 и ГЭС-2 в Кербулакском районе Алматинской области. Корректировка сметной документации». Книга 2. Общая пояснительная записка|publisher=ТОО «Алматы Гидроэнергопроект»|access-date=2026-05-06|archive-date=2026-05-18|archive-url=https://web.archive.org/web/20260518040800/https://ecoportal.kz/Disscusion/DisHearings/LoadFile/92855|url-status=live}}</ref><ref name="Возобновили">{{cite web|url=https://qazaqgreen.com/news/kazakhstan/2850/|title=Строительство ГЭС на реке Коксу возобновили: что известно о проекте|publisher=QazaqGreen|access-date=2026-05-06|archive-date=2026-05-18|archive-url=https://web.archive.org/web/20260518120505/https://qazaqgreen.com/news/kazakhstan/2850/|url-status=live}}</ref>
+| | Рудничная ГЭС-2 | ТОО «ЭнергоБилдСервис» | 23 | [[Жетысуская область]] | [[Коксу (приток Каратала)|Коксу]] | ✓<ref name="Рудничные" /><ref name="Возобновили" />
+| | Верхне-Талаптинская ГЭС| ТОО «Бекзат» | 12,8 | [[Жетысуская область]] | [[Коксу (приток Каратала)|Коксу]] | ✓<ref name="Возобновили" /><ref>{{cite web|url=https://hearings.ndbecology.gov.kz/Public/PubHearings/LoadFile/264833|title=Проект «ГЭС мощностью 12,8 мВт в Южной зоне. Верхне-Талаптинская ГЭС на реке Коксу. Корректировка». Том 1. Общая часть. Книга 2. Общая пояснительная записка|publisher=ТОО «Quality Stroy Invest»|access-date=2026-05-06|archive-date=2026-05-17|archive-url=https://web.archive.org/web/20260517123903/https://hearings.ndbecology.gov.kz/Public/PubHearings/LoadFile/264833|url-status=live}}</ref>
+}}
+
+== Тепловые электростанции ==
+{{ПозКарта+|Казахстан|alt = physical|width=800|float=|caption=<center>Карта ТЭС Казахстана<br/>(1 — Экибастузская ГРЭС-1 , 2 — Экибастузская ГРЭС-2, 3 — Павлодарские ТЭЦ, 4 — электростанции Темиртау)</center>|places=
+{{ПозКарта~|Казахстан|marksize=9|lat_deg=51.884809|lon_deg=75.377111|position=bottom|label=1}}
+{{ПозКарта~|Казахстан|marksize=9|lat_deg=52.023972|lon_deg=75.47625|position=top|label=2}}
+{{ПозКарта~|Казахстан|marksize=9|lat_deg=42.845702|lon_deg=71.472845|position=left|label=Жамбылская ГРЭС}}
+{{ПозКарта~|Казахстан|marksize=9|lat_deg=52.120247|lon_deg=76.877056|position=right|label=Аксуская ГРЭС}}
+{{ПозКарта~|Казахстан|marksize=9|lat_deg=47.784601|lon_deg=67.745476|position=bottom|label=Жезказганская ТЭЦ}}
+{{ПозКарта~|Казахстан|marksize=9|lat_deg=49.512044|lon_deg=72.798994|position=left|label=Карагандинская ГРЭС-2}}
+{{ПозКарта~|Казахстан|marksize=9|lat_deg=49.91528|lon_deg=73.23528|position=right|label=Карагандинская ТЭЦ-3}}
+{{ПозКарта~|Казахстан|marksize=9|lat_deg=46.828049|lon_deg=74.949503|position=top|label=Балхашская ТЭЦ}}
+{{ПозКарта~|Казахстан|marksize=9|lat_deg=50.04667|lon_deg=73.05194|position=top|label=4}}
+{{ПозКарта~|Казахстан|marksize=9|lat_deg=52.249835|lon_deg=77.058771|position=top|label=3}}
+{{ПозКарта~|Казахстан|marksize=9|lat_deg=43.60611|lon_deg=51.28194|position=bottom|label=Электростанции МАЭК}}
+{{ПозКарта~|Казахстан|marksize=9|lat_deg=43.25000|lon_deg=76.90000|position=top|label=Алматинские ТЭЦ}}
+{{ПозКарта~|Казахстан|marksize=9|lat_deg=52.483577|lon_deg=72.034006|position=left|label=Степногорская ТЭЦ}}
+}}
+
+В список не включены тепловые электростанции, мощность которых менее 10 МВт.
+{{Автонумерация
+  | Столбцов   = 7
+  | Оформление = standard sortable
+  | Заголовок2 = Название
+  | Заголовок3 = Собственник
+  | Заголовок4 = Топливо
+  | Заголовок5 = Установленная мощность, [[Ватт|МВт]]<ref>{{Cite web |url=https://kursiv.kz/news/otraslevye-temy/2021-03/pyat-krupneyshikh-elektrostanciy-kazakhstana-v-2020-godu-uvelichili |title=Пять крупнейших электростанций Казахстана в 2020 году увеличили выработку на 2,5% |access-date=2021-05-02 |archive-date=2021-05-02 |archive-url=https://web.archive.org/web/20210502165049/https://kursiv.kz/news/otraslevye-temy/2021-03/pyat-krupneyshikh-elektrostanciy-kazakhstana-v-2020-godu-uvelichili |url-status=live }}</ref>
+  | Заголовок6 = Область
+  | Заголовок7 = Источники
+  | Выравнивание5 = center
+  | Сортировка = 5#
+  | Сортировка7 = без сортировки
+  | Сортировка5 = число
+| | [[Экибастузская ГРЭС-1]] | [[Самрук-Энерго]] (100 %)| уголь | 3500<ref group="A">Без учёта мощности энергоблока № 1, находящегося в длительном ремонте (500 МВт).</ref> | [[Павлодарская область]] | ✓<ref name=samruk2018/>
+| | [[Экибастузская ГРЭС-2]] | Самрук-Энерго (50 %)<br />[[Самрук-Казына]] (50 %) | уголь | 1000 | [[Павлодарская область]] | ✓<ref name=samruk2013/><ref name=balans2014 />
+| | [[Жамбылская ГРЭС]] | ТОО «Таразэнерго-2005» | мазут | 1230 | [[Жамбылская область]]|✓<ref name=samruk2013/><ref name=balans2014 />
+| | [[Аксуская ГРЭС]] (Ермаковская ГРЭС)| [[Евроазиатская энергетическая корпорация]] (холдинг [[Eurasian Resources Group|ERG]]) | уголь | 2450 | [[Павлодарская область]] | ✓<ref>{{cite web|url=http://www.enrc.com/node/286|title=Подразделение энергетики|publisher=ENRC|lang=ru|access-date=2014-09-10|archive-url=https://web.archive.org/web/20140911001847/http://www.enrc.com/node/286|archive-date=2014-09-11|url-status=dead}}</ref><ref name=balans2014 />
+| | [[Павлодарская ТЭЦ-1]] | АО «[[Алюминий Казахстана]]» (холдинг ERG) |  | 350 | [[Павлодарская область]] | ✓<ref>{{cite web|url=http://www.enrc.com/node/285|title=Подразделение глинозема и алюминия|publisher=ENRC|lang=ru|access-date=2014-09-10|archive-url=https://web.archive.org/web/20140911002336/http://www.enrc.com/node/285|archive-date=2014-09-11|url-status=dead}}</ref><ref name=balans2014 />
+| | [[Павлодарская ТЭЦ-2]] | АО «ЦАЭК» |  | 110 | [[Павлодарская область]] | ✓<ref name=caepco_yr_2014 /><ref name=balans2014 />
+| | [[Павлодарская ТЭЦ-3]] | АО «[[Центрально-Азиатская электроэнергетическая корпорация|ЦАЭК]]» | | 555<ref>{{Cite web |url=https://tengrinews.kz/kazakhstan_news/ustanovlennaya-moschnost-pavlodarskoy-tets-3-uvelichilas-555-357188/ |title=Установленная мощность Павлодарской ТЭЦ-3 увеличилась до 555 МВт |access-date=2018-11-11 |archive-date=2018-11-11 |archive-url=https://web.archive.org/web/20181111133631/https://tengrinews.kz/kazakhstan_news/ustanovlennaya-moschnost-pavlodarskoy-tets-3-uvelichilas-555-357188/ |url-status=live }}</ref> | [[Павлодарская область]] | ✓<ref name=caepco_yr_2014 /><ref name=balans2014 />
+| | [[Экибастузская ТЭЦ]] | Самрук-Энерго | уголь | 12 | [[Павлодарская область]] | ✓<ref name=caepco_yr_2014 /><ref name=balans2014 />
+| | [[Петропавловская ТЭЦ-2]] | АО «ЦАЭК» |  | 434 | [[Северо-Казахстанская область]] | ✓<ref name=caepco_yr_2014 /><ref name=balans2014 />
+| | [[Жезказганская ТЭЦ]] | Казахмыс | уголь | 152 | [[Улытауская область]]|✓<ref name=balans2014 />
+| | [[Карагандинская ГРЭС-2]] | [[Казахмыс]] | уголь | 743 | [[Карагандинская область]]|✓<ref name=balans2014 />
+| | [[Балхашская ТЭЦ]] | Казахмыс | уголь | 115 | [[Карагандинская область]]|✓<ref name=balans2014 />
+| | [[Карагандинская ГРЭС-1]] | ТОО «Bassel Group LLS» | уголь | 84 | [[Карагандинская область]] | ✓<ref name=balans2014 />
+| | [[Карагандинская ТЭЦ-1]] | ТОО «Казахстанские коммунальные системы» | уголь | 32 |[[Карагандинская область]] | ✓<ref name=balans2014 />
+| | [[Карагандинская ТЭЦ-2]] | АО «[[Qarmet]]» | уголь | 435 | [[Карагандинская область]] | ✓<ref name=arcelor /><ref name=balans2014 />
+| | [[Карагандинская ТЭЦ-3]] | ТОО «[[Казахстанские коммунальные системы]]» | уголь | 670 |[[Карагандинская область]]|✓<ref name=balans2014 /><ref name="24KZ">{{cite news|last=Золотарева|first=Марина|title=На Карагандинской ТЭЦ-3 ввели в эксплуатацию новый энергоблок|url=http://www.24.kz/ru/news/social/item/119671-na-karagandinsk|access-date=2016-05-25|work=24 KZ|date=2016-05-12|archive-date=2016-06-25|archive-url=https://web.archive.org/web/20160625000811/http://www.24.kz/ru/news/social/item/119671-na-karagandinsk|url-status=live}}</ref>
+| | [[Шахтинская ТЭЦ (Казахстан)|Шахтинская ТЭЦ]] (Тентекская ТЭЦ) | ТОО «Шахтинсктеплоэнерго» | уголь | 18 | [[Карагандинская область]]|✓<ref name=shtec>{{cite web|url=http://shtec.kz/#/about/|title=О компании|publisher=ТОО «Шахтинсктеплоэнерго»|lang=ru|access-date=2014-09-10|archive-date=2016-01-09|archive-url=https://web.archive.org/web/20160109200746/http://shtec.kz/#/about/|url-status=live}}</ref><ref name=balans2014 />
+| | [[ТЭЦ-ПВС Карагандинского металлургического комбината|ТЭЦ-ПВС Карметкомбината]] (Темиртау) | АО «Qarmet»| угольная пыль, коксовый газ, мазут | 192 | [[Карагандинская область]] | ✓<ref name=arcelor>{{cite web|url=http://www.arcelormittal.kz/about/o_kompanii/stalnoj_departament/otdel_glavnogo_energetika|title=Отдел главного энергетика|publisher=АО «АрселорМиттал Темиртау»|lang=ru|access-date=2014-09-10|archive-url=https://web.archive.org/web/20140911002052/http://www.arcelormittal.kz/about/o_kompanii/stalnoj_departament/otdel_glavnogo_energetika|archive-date=2014-09-11|url-status=dead}}</ref><ref name=balans2014 />
+| | [[Астанинская ТЭЦ-1]] | АО «Астана-Энергия» |   | 22 | [[Астана]] | ✓<ref name=balans2014 />
+| | [[Астанинская ТЭЦ-2]] | АО «Астана-Энергия» |   | 360 | [[Астана]] | ✓<ref name=balans2014 />
+| | [[Степногорская ТЭЦ]] | Бауржан Даирбаев |  | 180 | [[Акмолинская область]] | ✓<ref name=balans2014 />
+| | [[Актюбинская ТЭЦ]] | ТОО «Энергохолдинг-А» |  |  88 | [[Актюбинская область]] | ✓<ref name=samruk2013 /><ref name=balans2014 />
+| | [[Алматинская ТЭЦ-1]] | Самрук-Энерго | уголь | 145 | [[Алматы]] | ✓<ref name=balans2014 />
+| | [[Алматинская ТЭЦ-2]] | Самрук-Энерго | уголь | 510 | [[Алматы]] | ✓<ref name=balans2014 />
+| | [[Алматинская ТЭЦ-3]] | Самрук-Энерго | уголь | 173 | [[Алматы]] | ✓<ref name=balans2014 />
+| | [[Текелийская ТЭЦ-2]] | ТОО «KOXU» |  | 24 | [[Жетысуская область]] | ✓<ref name=balans2014 />
+| | [[Жанажолская ГТЭС]] | Актобемунайфинанс |  | 120 | [[Актюбинская область]] | ✓<ref name=balans2014 />
+| | ГТЭС-45 | АО [[CNPC-Актобемунайгаз]] | газ | 34 | [[Актюбинская область]] | ✓<ref name=balans2014 />
+| | [[Риддерская ТЭЦ]] | АО «Шығыс Жылу» | уголь | 59 | [[Восточно-Казахстанская область]] | ✓<ref name=balans2014 />
+| | [[Семипалатинская ТЭЦ-1]] | ГКП «Теплокоммунэнерго» | уголь | 18 | [[Абайская область]] | ✓<ref name=balans2014 />
+| | [[Согринская ТЭЦ]] | Sogra Energy GmbH | уголь | 75 | [[Восточно-Казахстанская область]] | ✓<ref name=balans2014 />
+| | [[Усть-Каменогорская ТЭЦ]] | ТОО «Казахстанские коммунальные системы» | уголь |373| [[Восточно-Казахстанская область]] | ✓<ref name=balans2014 />
+| | [[Таразская ТЭЦ-4]] | АО «Таразэнергоцентр» |  | 60 | [[Жамбылская область]] | ✓<ref name=balans2014 />
+| | [[Шымкентская ТЭЦ-1]] | АО «[[Южполиметалл]]» |  | 18 | [[Шымкент]] | ✓<ref name=balans2014 />
+| | [[Шымкентская ТЭЦ-2]] | АО «Южполиметалл» |  | 12 | [[Шымкент]] | ✓<ref name=balans2014 />
+| | [[Шымкентская ТЭЦ-3]] | АО «3-Энергоорталык» (холдинг ERG) |  | 160 | [[Шымкент]] | ✓<ref name=balans2014 />
+| | [[Кентауская ТЭЦ-5]] | ГКП «Кентау сервис» |  | 13 | [[Туркестанская область]] | ✓<ref name=balans2014 />
+| | [[ГТЭС Актюбинского завода ферросплавов|ТЭЦ АЗФ]] (ГТЭС Актурбо) | АО «ТНК „[[Казхром]]“» (холдинг ERG) | газ | 135 | [[Актюбинская область]] | ✓<ref name=balans2014 />
+| | [[ГТЭС Акшабулак]] | ТОО «Кристалл Менеджмент» | попутный газ | 87 | [[Кызылординская область]] | ✓<ref name=balans2014 />
+| | [[ГТЭС Кумколь]] | АО «[[ПетроКазахстан|ПККР]]» | попутный газ | 102 | [[Карагандинская область]] | ✓<ref name=balans2014 />
+| | [[Рудненская ТЭЦ]] | АО «[[ССГПО]]» (холдинг ERG) |  | 267 | [[Костанайская область]] | ✓<ref name=balans2014 />
+| | [[Костанайская ТЭЦ]] | ГКП КТЭК |  | 12 | [[Костанайская область]] | ✓<ref name=balans2014 />
+| | [[Кызылординская ГТЭС]] | ГКП «Кызылордаэнергоцентр» | газ | 46 | [[Кызылординская область]] | ✓<ref name=balans2014 />
+| | [[Кызылординская ТЭЦ-6]] | ГКП «Кызылордаэнергоцентр» |  | 67 | [[Кызылординская область]] | ✓<ref name=balans2014 />
+| | ГТУ ТОО «{{comment|СК3|Сернокислотный завод}}-U» | [[Казатомпром]] | газ | 19 | [[Кызылординская область]] | ✓<ref name=balans2014 />
+| | [[Атырауская ТЭЦ]] (Гурьевская ТЭЦ) | ТОО «Атырау Пауэр» |  | 414 | [[Атырауская область]] | ✓<ref name="inatyrau.kz">{{cite news|title=Атырауская ТЭЦ увеличила мощность|url=http://www.inatyrau.kz/article/1061600|access-date=2016-06-21|work=inatyrau.kz|date=2015-12-15|archive-date=2016-09-23|archive-url=https://web.archive.org/web/20160923004802/http://www.inatyrau.kz/article/1061600}}</ref><ref name="Ак Жайык">{{cite news|last=Тасбулатова|first=Сауле|title=На ТЭЦ введена в строй новая газотурбинная станция|url=http://azh.kz/ru/news/view/33262|access-date=2016-06-21|work=Ак Жайык|date=2015-12-15|archive-date=2016-08-16|archive-url=https://web.archive.org/web/20160816175745/http://azh.kz/ru/news/view/33262}}</ref>
+| | ТЭЦ {{comment|АНПЗ|Атырауского нефтеперерабатывающего завода}} | [[КазМунайГаз]] |  | 30 | [[Атырауская область]] | ✓<ref name=balans2014 />
+| | [[ГТЭС Кашаган]] | [[Agip]] KCO |  | 314 | [[Атырауская область]] | ✓<ref name=balans2014 />
+| | ГТЭС-144 | ТОО «Тенгизшевройл» |  | 136 | [[Атырауская область]] | ✓<ref name=balans2014 />
+| | ГТЭС-242 | ТОО «[[Тенгизшевройл]]» |  | 242 | [[Атырауская область]] | ✓<ref name=balans2014 />
+| | ГТЭС-480 | ТОО «Тенгизшевройл» |  | 111 | [[Атырауская область]] | ✓<ref name=balans2014 />
+| | [[Уральская ТЭЦ]] | АО «Жайыктеплоэнерго» |  | 59 | [[Западно-Казахстанская область]] | ✓<ref name=balans2014 />
+| | [[Уральская ГТЭС]] | ТОО УГТЭС | газ | 54 | [[Западно-Казахстанская область]] | ✓<ref name=balans2014 />
+| | ГТЭС {{comment|КПК|Карачаганакского перерабатывающего комплекса}} |  |  | 145 | [[Западно-Казахстанская область]] | ✓<ref name=balans2014 />
+| | [[ГТЭС Каламкас]] | АО «[[Мангистаумунайгаз]]» |  | 90 | [[Мангистауская область]] | ✓<ref name=balans2014 />
+| | ТЭС МАЭК | ТОО «МАЭК» | газ | 625 | [[Мангистауская область]] | ✓<ref name=balans2014 />
+| | ТЭЦ-1 МАЭК | ТОО «МАЭК» | газ | 75 | [[Мангистауская область]] | ✓<ref name=balans2014 />
+| | ТЭЦ-2 МАЭК | ТОО «[[Мангистауский атомно-энергетический комбинат — Казатомпром|МАЭК]]» | газ | 630 | [[Мангистауская область]] | ✓<ref name=balans2014 />
+| | [[Байконурская ТЭЦ]] | ГУП «ПЭО „Байконурэнерго“» | мазут | 48 | [[Кызылординская область]]<ref group="B">Город республиканского значения Байконур, до 2050 года арендуется Российской Федерацией и на этот период в отношениях с ней наделён статусом, соответствующим городу федерального значения Российской Федерации</ref> | ✓<ref name="benergo">{{cite web|title=Тепловая электростанция|url=http://www.benergo.ru/obshay/index.php?id_page=53|publisher=ГУП ПЭО «Байконурэнерго»|access-date=2016-05-25|archive-date=2016-06-10|archive-url=https://web.archive.org/web/20160610213331/http://www.benergo.ru/obshay/index.php?id_page=53|url-status=live}}</ref>
+}}
+{{примечания|group="A"}}
+{{примечания|group="B"}}
+
+== Солнечные и ветряные электростанции ==
+Суммарная установленная электрическая мощность солнечных электростанций в Казахстане на 1 октября 2020 года составляет 839 МВт.<ref>{{Cite web |url=https://forbes.kz//process/energetics/kazahstan_voshel_v_chislo_liderov_po_perehodu_na_solnechnuyu_energetiku_v_sng/ |title=Казахстан вошел в число лидеров по переходу на солнечную энергетику в СНГ |access-date=2020-10-22 |archive-date=2020-10-27 |archive-url=https://web.archive.org/web/20201027000931/https://forbes.kz//process/energetics/kazahstan_voshel_v_chislo_liderov_po_perehodu_na_solnechnuyu_energetiku_v_sng/ |url-status=live }}</ref>
+{{Автонумерация
+  | Столбцов   = 7
+  | Оформление = standard sortable
+  | Заголовок2 = Название
+  | Заголовок3 = Собственник
+  | Заголовок4 = Вид
+  | Заголовок5 = Установленная мощность, [[Ватт|МВт]]
+  | Заголовок6 = Область
+  | Заголовок7 = Источники
+  | Выравнивание5 = center
+  | Сортировка = 5#
+  | Сортировка5 = число
+  | Сортировка7 = без сортировки
+| | [[СЭС Бурное]] | Samruk Kazyna - United Green | [[Солнечная электростанция|СЭС]] | 100 | [[Жамбылская область]] | ✓<ref name=autogenerated1>{{Cite web |url=http://expertonline.kz/a14442/ |title=Результативность отечественных программ в сфере ВИЭ достаточно низкая |access-date=2016-08-19 |archive-date=2016-08-20 |archive-url=https://web.archive.org/web/20160820093515/http://expertonline.kz/a14442/ |url-status=live }}</ref>
+| | [[Ерейментауская ВЭС]] | ТОО «ПВЭС» | [[Ветряная электростанция|ВЭС]] | 45 | [[Акмолинская область]] | ✓<ref name=autogenerated1 />
+| | [[Кордайская ВЭС]] | ТОО «Vista-International» | [[Ветряная электростанция|ВЭС]] | 21 | [[Жамбылская область]] | ✓<ref>{{Cite web |url=http://kazenergy.kz/arhiv/55/31-33.pdf# |title=Первая промышленная ветроэлектростанция в Казахстане введена на полную мощность |access-date=2016-08-19 |archive-url=https://web.archive.org/web/20161020065549/http://kazenergy.kz/arhiv/55/31-33.pdf# |archive-date=2016-10-20 |url-status=dead }}</ref>
+| | ВЭС «К-1» | ТОО «Изен-Су» | [[Ветряная электростанция|ВЭС]] | 1,6 | [[Жамбылская область]] | ✓<ref name=balans2013 /><ref name=kursiv>{{cite news|url=http://www.kursiv.kz/news/details/hi-tech/VIE-podnimayut-veki/|title=ВИЭ поднимают веки|last=Тасымов|first=Дулат|date=2013-07-23|publisher=Kursiv.kz|lang=ru|access-date=2014-10-31|archive-url=https://web.archive.org/web/20141031163050/http://www.kursiv.kz/news/details/hi-tech/VIE-podnimayut-veki/|archive-date=2014-10-31}}</ref>
+| | СЭС Отар | ТОО «КазЭкоВатт» | [[Солнечная электростанция|СЭС]] | 0,5 | [[Жамбылская область]] |✓<ref name=balans2013 /><ref name=kursiv />
+| | Капшагайская СЭС | ТОО «Samruk Green Energy» | [[Солнечная электростанция|СЭС]] | 2 | [[Алматинская область]] | ✓<ref name=balans2014 />
+| | [[СЭС Сарань]] | ТОО «SES Saran» | [[Солнечная электростанция|СЭС]] | 100 | [[Карагандинская область]] | ✓<ref>{{Cite web |url=https://www.inform.kz/ru/karagandinskaya-oblast_t99 |title=Карагандинская область ≡ Последние новости рубрики Карагандинская область за сегодня {{!}} КазИнформ<!-- Заголовок добавлен ботом --> |access-date=2019-01-31 |archive-date=2019-01-31 |archive-url=https://web.archive.org/web/20190131202835/https://www.inform.kz/ru/karagandinskaya-oblast_t99 |url-status=live }}</ref>
+| | [[СЭС Акадыр]] | ТОО «КазСолар50» | [[Солнечная электростанция|СЭС]] | 50 | [[Карагандинская область]] | ✓<ref>{{Cite web |url=https://www.zakon.kz/4987403-nadezhnoe-partnerstvo-pri-podderzhke.html |title=Надежное партнерство: при поддержке "KAZAKH INVEST" реализуются проекты по возобновляемой энергетике<!-- Заголовок добавлен ботом --> |access-date=2019-10-30 |archive-date=2019-10-30 |archive-url=https://web.archive.org/web/20191030210831/https://www.zakon.kz/4987403-nadezhnoe-partnerstvo-pri-podderzhke.html |url-status=live }}</ref>
+| | [[СЭС Гульшат]] | ТОО «КПМ-Дельта» | [[Солнечная электростанция|СЭС]] | 40 | [[Карагандинская область]] | ✓<ref>{{Cite web |url=https://profit.kz/news/53228/V-Karagandinskoj-oblasti-zapustili-vtoruu-solnechnuu-elektrostanciu/ |title=В Карагандинской области запустили вторую солнечную электростанцию<!-- Заголовок добавлен ботом --> |access-date=2019-05-23 |archive-date=2019-05-23 |archive-url=https://web.archive.org/web/20190523162423/https://profit.kz/news/53228/V-Karagandinskoj-oblasti-zapustili-vtoruu-solnechnuu-elektrostanciu/ |url-status=live }}</ref>
+| | [[СЭС Кенгир]] | Казахмыс | [[Солнечная электростанция|СЭС]] | 10 | [[Улытауская область]] | ✓<ref>{{Cite web |url=https://care-tech.kz/index.php/novosti/88-nachalo-raboty-ses-10-mvt-v-g-zhezkazgan |title=Начало работы СЭС 10 МВт в г.Жезказган<!-- Заголовок добавлен ботом --> |access-date=2020-02-13 |archive-date=2020-02-13 |archive-url=https://web.archive.org/web/20200213160633/https://care-tech.kz/index.php/novosti/88-nachalo-raboty-ses-10-mvt-v-g-zhezkazgan |url-status=live }}</ref><ref>{{Cite web |url=https://kapital.kz/economic/83919/v-karagandinskoy-oblasti-zarabotala-chetvertaya-solnechnaya-elektrostantsiya.html |title=В Карагандинской области заработала четвертая солнечная электростанция - новости Kapital.kz<!-- Заголовок добавлен ботом --> |access-date=2020-02-13 |archive-date=2020-02-13 |archive-url=https://web.archive.org/web/20200213160629/https://kapital.kz/economic/83919/v-karagandinskoy-oblasti-zarabotala-chetvertaya-solnechnaya-elektrostantsiya.html |url-status=live }}</ref>
+| | [[СЭС Нура]] | н/д | [[Солнечная электростанция|СЭС]] | 100 | [[Акмолинская область]] | ✓<ref name="Нура">{{cite news|title=Одна из крупнейших в СНГ солнечных электростанций находится в Акмолинской области|url=https://www.kt.kz/rus/state/odna_iz_krupneyshih_v_sng_solnechnaya_elektrostantsiya_1377903284.html|access-date=2020-12-21|work=[[Kazakhstan Today]]|date=2020-08-18|archive-date=2025-01-23|archive-url=https://web.archive.org/web/20250123130058/https://www.kt.kz/rus/state/odna_iz_krupneyshih_v_sng_solnechnaya_elektrostantsiya_1377903284.html|url-status=live}}</ref>
+| | [[Исатайская ВЭС]] | ТОО «Ветроэнерготехнологии» | [[Ветряная электростанция|ВЭС]] | 52 | [[Атырауская область]] | ✓<ref>{{Cite web |url=https://azh.kz/ru/news/view/61151 |title=Энергетики Атырау запустили ветряную электростанцию мощностью 52 МВатт<!-- Заголовок добавлен ботом --> |access-date=2022-06-11 |archive-date=2021-05-11 |archive-url=https://web.archive.org/web/20210511134209/https://azh.kz/ru/news/view/61151 |url-status=live }}</ref>
+| | [[Макатская ВЭС]] | ТОО «Дивитэл» | [[Ветряная электростанция|ВЭС]] | 48 | [[Атырауская область]] | ✓<ref>{{Cite web |url=https://azh.kz/ru/news/view/77941 |title=В Атырауской области строится вторая по счёту мощная ветровая электростанция<!-- Заголовок добавлен ботом --> |access-date=2022-06-11 |archive-date=2022-06-11 |archive-url=https://web.archive.org/web/20220611221041/https://azh.kz/ru/news/view/77941 |url-status=live }}</ref>
+}}
+
+== Электростанции, выведенные из эксплуатации ==
+* [[Мангистауский атомно-энергетический комбинат]] (Шевченковская АЭС): ядерный реактор [[БН-350]] фактической мощностью 150 МВт, действовавший в 1973—1999 годах.
+
+== См. также ==
+* [[Энергетика Казахстана]]
+* [[Малые ГЭС Казахстана]]
+
+== Примечания ==
+{{примечания|3|refs=
+<ref name=kegoc_yr_2014>{{cite web|url=http://kegoc.kz/upload/KEGOC_AR_2015_RU.pdf|title=Годовой отчет KEGOC за 2014 г.|publisher=KEGOC|lang=ru|access-date=2016-01-17|archive-url=https://www.webcitation.org/6ebFW9Y6z?url=http://kegoc.kz/upload/KEGOC_AR_2015_RU.pdf|archive-date=2016-01-17|url-status=live}}</ref>
+<ref name=kegoc_yr_2015>{{cite web|url=http://www.kegoc.kz/sites/default/files/content-manager/godovoy_otchet_2015g_na_sayt_rus_0.pdf|title=Годовой отчет KEGOC за 2015 г.|publisher=KEGOC|lang=ru|access-date=2016-05-03|archive-url=https://web.archive.org/web/20160603101218/http://www.kegoc.kz/sites/default/files/content-manager/godovoy_otchet_2015g_na_sayt_rus_0.pdf|archive-date=2016-06-03|url-status=dead}}</ref>
+<ref name=balans2012>{{cite web|url=http://www.kegoc.kz/up_files/balans_m_2013-2020.rar|title=Баланс мощности на час совмещенного максимума нагрузок ЕЭС Казахстана на период до 2020 г.|publisher=KEGOC|lang=ru|access-date=2015-11-12|archive-url=https://www.webcitation.org/6cysUbFQI?url=http://www.kegoc.kz/up_files/balans_m_2013-2020.rar#|archive-date=2015-11-12|url-status=dead}}</ref>
+<ref name=balans2013>{{cite web|url=http://www.kegoc.kz/up_files/z2014/balans_m_2015-2021.rar|title=Баланс мощности на час совмещенного максимума нагрузок ЕЭС Казахстана на период до 2021 г.|publisher=KEGOC|lang=ru|access-date=2015-11-12|archive-url=https://www.webcitation.org/6cysbsHNt?url=http://www.kegoc.kz/up_files/z2014/balans_m_2015-2021.rar#|archive-date=2015-11-12|url-status=dead}}</ref>
+<ref name=balans2014>{{cite web|url=http://kegoc.kz/upload/prognoz_balans.pdf|title=Баланс мощности на час совмещенного максимума нагрузок ЕЭС Казахстана на период до 2022 г.|publisher=KEGOC|lang=ru|access-date=2016-01-17|archive-url=https://www.webcitation.org/6ebIk5ZM1?url=http://kegoc.kz/upload/prognoz_balans.pdf#|archive-date=2016-01-17|url-status=live}}</ref>
+<ref name=samruk2013>{{cite web|url=http://ar2013.samruk-energy.kz/dwn/AR2013_SE_rus.pdf|title=Годовой отчет АО «Самрук-Энерго» за 2013 год|publisher=АО «Самрук-Энерго»|lang=ru|access-date=2014-09-07|archive-url=https://web.archive.org/web/20140907235819/http://ar2013.samruk-energy.kz/dwn/AR2013_SE_rus.pdf#|archive-date=2014-09-07|url-status=dead}}</ref>
+<ref name=samruk2018>{{cite web|url=https://www.samruk-energy.kz/images/2019/vacancies/se_ar_2018_ru_%D1%821.pdf|title=Годовой отчет АО «Самрук-Энерго» за 2018 год|publisher=АО «Самрук-Энерго»|lang=ru|access-date=2019-08-11|url-status=dead}}</ref>
+<ref name=samruk>{{cite web|url=http://www.samruk-energy.kz/index.php?option=com_content&view=article&id=309&Itemid=118&lang=ru|title=Структура активов АО «Самрук-Энерго»|publisher=АО «Самрук-Энерго»|lang=ru|access-date=2014-09-06|archive-url=https://web.archive.org/web/20141027215531/http://www.samruk-energy.kz/index.php?option=com_content&view=article&id=309&Itemid=118&lang=ru|archive-date=2014-10-27|url-status=dead}}</ref>
+<ref name=ales>{{cite web|url=http://www.ales.kz/ru/about-company/9-podrazdeleniya|title=Подразделения АО «Алматинские электрические станции»|lang=ru|access-date=2014-09-06|archive-date=2014-09-06|archive-url=https://web.archive.org/web/20140906223452/http://www.ales.kz/ru/about-company/9-podrazdeleniya|url-status=live}}</ref>
+<ref name=caepco_yr_2014>{{cite web|url=http://caepco.kz/assets/files/go_caepco_2014_ru.pdf|title=Годовой отчёт ЦАЭК за 2014 год|publisher=АО «ЦАЭК»|lang=ru|access-date=2016-01-17|archive-date=2016-06-24|archive-url=https://web.archive.org/web/20160624080714/http://caepco.kz/assets/files/go_caepco_2014_ru.pdf|url-status=live}}</ref>
+<ref name=energo-cis>{{cite web|url = http://energo-cis.ru/wyswyg/file/news/Энергосистема_Казахстана.pdf|title = Электроэнергетика Республики Казахстан|publisher = Электроэнергетический Совет Содружества Независимых Государств|lang = ru|access-date = 2024-12-12|archive-date = 2019-10-20|archive-url = https://web.archive.org/web/20191020190116/http://energo-cis.ru/wyswyg/file/news/Энергосистема_Казахстана.pdf|url-status = live}}</ref>
+}}
+
+[[Категория:Списки зданий и сооружений Казахстана|Электро]]
+[[Категория:Списки:Энергетика]]
+[[Категория:Электростанции Казахстана]]
+[[Категория:Списки плотин и гидроэлектростанций]]

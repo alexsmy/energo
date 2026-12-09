@@ -1,0 +1,22 @@
+{
+  "note": "Настройки закупок Казахстана. Источники: портал госзакупок РК (ЕСЗ), портал закупок ФНБ «Самрук-Казына», коммерческие площадки. Прямой доступ к казахстанским хостам из сети разработки ограничен, поэтому сбор запускается вручную/в Actions; при недоступности старые записи сохраняются.",
+  "defaultMode": "active",
+  "requireKeyword": true,
+  "activeDepthDays": 0,
+  "archiveDepthDays": 30,
+  "archiveOverlapDays": 2,
+  "sourcePriority": ["goszakup-kz", "samruk-kz", "mp-kz"],
+  "requestBudget": { "goszakup-kz": 60, "samruk-kz": 40, "mp-kz": 40 },
+  "intervalMs": 900,
+  "maxPages": 3,
+  "timeoutMs": 15000,
+  "modes": [
+    { "phase": "active", "label": "Действующие", "depthDays": 0 },
+    { "phase": "archive", "label": "Завершённые", "depthDays": 30 }
+  ],
+  "sources": [
+    { "id": "goszakup-kz", "name": "Портал госзакупок РК (ЕСЗ)", "url": "https://www.goszakup.gov.kz/ru/search" },
+    { "id": "samruk-kz", "name": "Закупки «Самрук-Казына»", "url": "https://zakupki.samruk-kazyna.kz" },
+    { "id": "mp-kz", "name": "Торговая площадка MP.kz", "url": "https://mp.kz" }
+  ]
+}

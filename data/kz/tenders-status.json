@@ -1,0 +1,52 @@
+{
+  "lastRun": "2026-12-09T06:39:13.378Z",
+  "mode": "offline",
+  "total": 0,
+  "unique": 0,
+  "count": 0,
+  "active": 0,
+  "archive": 0,
+  "partial": true,
+  "reason": "Казахстанские площадки недоступны из текущей сети; выдача не изменена.",
+  "sources": [
+    {
+      "id": "goszakup-kz",
+      "name": "Портал госзакупок РК (ЕСЗ)",
+      "status": "unreachable",
+      "requests": 0,
+      "found": 0,
+      "taken": 0,
+      "error": "This operation was aborted"
+    },
+    {
+      "id": "samruk-kz",
+      "name": "Закупки «Самрук-Казына»",
+      "status": "unreachable",
+      "requests": 0,
+      "found": 0,
+      "taken": 0,
+      "error": "fetch failed"
+    },
+    {
+      "id": "mp-kz",
+      "name": "Торговая площадка MP.kz",
+      "status": "unreachable",
+      "requests": 0,
+      "found": 0,
+      "taken": 0,
+      "error": "http 404"
+    }
+  ],
+  "modes": [
+    {
+      "phase": "active",
+      "label": "Действующие",
+      "depthDays": 0
+    },
+    {
+      "phase": "archive",
+      "label": "Завершённые",
+      "depthDays": 30
+    }
+  ]
+}

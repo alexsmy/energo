@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<!-- Документация проекта: docs/PROJECT.md -->
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://unpkg.com; style-src 'self' 'unsafe-inline' https://unpkg.com; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https://nppuast.com https://tile.openstreetmap.org https://tile.openstreetmap.de https://server.arcgisonline.com; object-src 'none'; base-uri 'self'">
+<title>Реестр предприятий Казахстана 2026</title>
+<meta name="description" content="Реестр холдингов, ТЭЦ и ГРЭС, ремонтных и машиностроительных предприятий Казахстана: энергетика, машиностроение, нефть и газ, авиация. Контакты, БИН, закупки, площадки.">
+<link rel="stylesheet" href="css/styles.css?v=2.72">
+<link rel="stylesheet" href="css/country-switch.css?v=2.72">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="anonymous">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" integrity="sha384-pmjIAcz2bAn0xukfxADbZIb3t8oRT9Sv0rvO+BR5Csr6Dhqq+nZs59P0pPKQJkEV" crossorigin="anonymous">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" integrity="sha384-wgw+aLYNQ7dlhK47ZPK7FRACiq7ROZwgFNg0m04avm4CaXS+Z9Y7nMu8yNjBKYC+" crossorigin="anonymous">
+</head>
+<body>
+<a class="skip" href="#main">К содержимому</a>
+
+<header class="topbar">
+  <div class="wrap topbar__in">
+    <div class="brand">
+      <div class="brand__mark" aria-hidden="true">⚡</div>
+      <div>
+        <div class="brand__title">Реестр&nbsp;KZ</div>
+        <div class="brand__sub">Энергетика · Машиностроение · Нефть и газ · Ремонт</div>
+      </div>
+    </div>
+    <div class="tabs-wrap" id="tabsWrap">
+      <button class="tabs__nav tabs__nav--prev" id="tabsPrev" type="button" aria-label="Прокрутить вкладки влево" tabindex="-1">‹</button>
+      <nav class="tabs" id="tabs" role="tablist" aria-label="Разделы реестра">
+        <button class="tab is-active" role="tab" aria-selected="true" data-tab="all">Реестр</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="tenders">Закупки</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="map">Карта</button>
+      </nav>
+      <button class="tabs__nav tabs__nav--next" id="tabsNext" type="button" aria-label="Прокрутить вкладки вправо" tabindex="-1">›</button>
+    </div>
+    <div class="topbar__actions">
+      <a class="country-btn" href="index.html" title="Перейти в реестр предприятий России" aria-label="Россия — перейти в реестр России">
+        <span class="country-btn__flag" aria-hidden="true">🇷🇺</span><span class="country-btn__full">Россия</span><span class="country-btn__short">RU</span>
+      </a>
+      <button class="icon-btn" id="favBtn" type="button" aria-label="Избранное" data-tip="Избранное">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.8 6.2 20.9l1.1-6.5-4.7-4.6 6.5-.9z"/></svg>
+        <span class="icon-btn__count" id="favCount" hidden>0</span>
+      </button>
+      <a class="icon-btn" href="print_kz.html" target="_blank" rel="noopener" aria-label="Печать / PDF" data-tip="Печать / PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2M6 15h12v6H6z"/><circle cx="18" cy="12" r="1" fill="currentColor" stroke="none"/></svg>
+      </a>
+      <button class="icon-btn icon-btn--primary" id="exportBtn" type="button" aria-label="Экспорт CSV" data-tip="Экспорт CSV">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v3h16v-3"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="stats-bar" id="statsBar" aria-hidden="true">
+  <div class="wrap stats-bar__in">
+    <div class="stats stats--compact" id="statsCompact"></div>
+  </div>
+</div>
+
+<div class="t-sticky" id="tSticky">
+  <div class="wrap t-sticky__in">
+    <span class="t-sticky__label">Ключевые слова</span>
+    <div class="t-chips" id="tStickyKeywords"></div>
+  </div>
+</div>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero__grid">
+      <div>
+        <h1>Реестр предприятий Казахстана</h1>
+        <div class="stats" id="stats"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main id="main" class="wrap layout">
+  <aside class="filters" id="filtersPanel" aria-label="Фильтры">
+    <div class="filters__head">
+      <h2>Фильтры</h2>
+      <button class="link" id="resetBtn" type="button">Сбросить</button>
+      <button class="filters__close" id="filtersClose" type="button" aria-label="Закрыть фильтры">✕</button>
+    </div>
+
+    <label class="field">
+      <span>Поиск</span>
+      <div class="t-auto">
+        <input type="search" id="q" placeholder="Название, БИН, город, телефон…" autocomplete="off">
+        <div class="t-suggest" id="qSuggest" hidden></div>
+      </div>
+    </label>
+
+    <label class="field">
+      <span>Холдинг / группа</span>
+      <select id="fHolding"><option value="">Все</option></select>
+    </label>
+
+    <label class="field">
+      <span>Регион</span>
+      <select id="fRegion"><option value="">Все</option></select>
+    </label>
+
+    <label class="field">
+      <span>Тип объекта</span>
+      <select id="fType"><option value="">Все</option></select>
+    </label>
+
+    <label class="field">
+      <span>Способ закупки</span>
+      <select id="fMethod">
+        <option value="">Любой</option>
+        <option value="gzk">Госзакупки РК (ЕСЗ)</option>
+        <option value="sk">Закупки «Самрук-Казына»</option>
+        <option value="comp">Конкурентные процедуры</option>
+        <option value="direct">Прямые договоры / из одного источника</option>
+      </select>
+    </label>
+
+    <label class="field">
+      <span>ЭТП</span>
+      <select id="fEtp"><option value="">Все</option></select>
+    </label>
+
+    <label class="check">
+      <input type="checkbox" id="fOnlyOrg">
+      <span>Только организации (без станций)</span>
+    </label>
+  </aside>
+
+  <section class="content">
+    <div class="toolbar">
+      <div class="toolbar__count"><strong id="count">0</strong> <span id="countWord">записей</span></div>
+      <div class="toolbar__right">
+        <button class="btn btn--ghost btn--filters" id="filterToggle" type="button" aria-expanded="false" aria-controls="filtersPanel">Фильтры</button>
+        <div class="seg" role="group" aria-label="Вид">
+          <button class="seg__btn is-active" data-view="cards" type="button">Карточки</button>
+          <button class="seg__btn" data-view="table" type="button">Таблица</button>
+        </div>
+        <select id="sort" class="select select--sm" aria-label="Сортировка">
+          <option value="path">По структуре</option>
+          <option value="name">По названию</option>
+          <option value="region">По региону</option>
+          <option value="tech">По типу турбин</option>
+        </select>
+        <div class="map-toolbar" id="mapToolbar" hidden>
+          <div class="basemap" id="basemap" role="group" aria-label="Подложка карты">
+            <button class="basemap__btn is-active" data-base="osm" type="button" title="Карта">Карта</button>
+            <button class="basemap__btn" data-base="sat" type="button" title="Спутник">Спутник</button>
+            <button class="basemap__btn" data-base="hybrid" type="button" title="Гибрид">Гибрид</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="cards" class="cards"></div>
+    <div id="tableWrap" class="table-wrap" hidden>
+      <table class="table">
+        <thead>
+          <tr>
+            <th>Название</th><th>Тип</th><th>Регион</th>
+            <th>Телефон</th><th>E-mail</th><th>ЭТП</th>
+          </tr>
+        </thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </div>
+
+    <div id="empty" class="empty" hidden>
+      <div class="empty__icon">⌕</div>
+      <p>Ничего не найдено. Ослабьте фильтры или измените запрос.</p>
+    </div>
+
+    <section id="mapView" class="map-view" hidden>
+      <div class="map-shell">
+        <div id="map" class="map" role="application" aria-label="Карта предприятий энергетики"></div>
+        <div class="map-legend" id="mapLegend"></div>
+        <div class="map-fallback" id="mapFallback" hidden>
+          <strong>Карта недоступна</strong>
+          <p>Для загрузки подложки OpenStreetMap нужен интернет. Реестр, фильтры и карточки работают без сети.</p>
+        </div>
+      </div>
+      <p class="map-hint">Координаты: города — центр населённого пункта; крупные станции — фактические координаты. Нажмите на иконку, чтобы открыть краткую карточку.</p>
+    </section>
+
+    <footer class="foot">
+      <p id="disclaimer"></p>
+      <p class="foot__meta">Реестр: <span id="ver"></span></p>
+    </footer>
+  </section>
+</main>
+
+<section id="tendersView" class="wrap tenders-view" hidden>
+  <div class="t-band">
+    <div class="t-head">
+      <h1>Аудит и поиск закупок на электронных площадках</h1>
+    </div>
+
+    <div class="t-tabs" role="group" aria-label="Разделы закупок">
+      <button class="t-tab is-active" data-tview="tenders" type="button">Найденные закупки</button>
+      <button class="t-tab" data-tview="etps" type="button">Аудит ЭТП</button>
+      <span class="t-updated" id="tUpdated"></span>
+    </div>
+  </div>
+
+  <div id="tTendersPane">
+   <div class="t-band t-band--inner">
+    <div class="t-toolbar">
+      <div class="toolbar__count"><strong id="tCount">0</strong> <span id="tCountWord">записей</span> <span class="t-mode-hint" id="tModeHint"></span></div>
+      <div class="t-toolbar__right">
+        <button class="btn btn--ghost btn--sm btn--filters" id="tFilterToggle" type="button" aria-expanded="false" aria-controls="tFiltersPanel">Фильтры</button>
+        <div class="seg" role="group" aria-label="Статус закупок">
+          <button class="seg__btn is-active" data-tmode="active" type="button">Действующие</button>
+          <button class="seg__btn" data-tmode="archive" type="button">Завершённые</button>
+        </div>
+        <button class="btn btn--ghost btn--sm" id="tReset" type="button">Сбросить</button>
+        <div class="seg" role="group" aria-label="Вид закупок">
+          <button class="seg__btn is-active" data-tcards="cards" type="button">Карточки</button>
+          <button class="seg__btn" data-tcards="table" type="button">Таблица</button>
+        </div>
+        <select id="tSort" class="select select--sm" aria-label="Сортировка закупок">
+          <option value="date">По дате</option>
+          <option value="deadline">Сначала заканчивающиеся</option>
+          <option value="new">Сначала новые</option>
+          <option value="name">По названию</option>
+          <option value="company">По предприятию</option>
+          <option value="price">По цене</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="t-filters" id="tFiltersPanel" hidden>
+      <label class="field field--search"><span>Ключевое слово или заказчик</span>
+        <div class="t-auto">
+          <input type="search" id="tQ" placeholder="Например: турбина или Карагандинская ТЭЦ-3" autocomplete="off">
+          <div class="t-suggest" id="tSuggest" hidden></div>
+        </div>
+        <div class="t-selected" id="tSelected" hidden></div>
+      </label>
+      <label class="field"><span>Дата с</span><input type="date" id="tDateFrom"></label>
+      <label class="field"><span>Дата по</span><input type="date" id="tDateTo"></label>
+      <label class="field field--source"><span>Площадка публикации</span><select id="tSource"><option value="">Все площадки</option></select></label>
+      <div class="field field--wide">
+        <span>Ключевые слова</span>
+        <div class="t-kw" id="tKeywords"></div>
+        <p class="t-hint">Базовые слова ищут по одному понятию, составные запросы — по фразе внутри базового слова.</p>
+      </div>
+    </div>
+
+   </div>
+
+    <div id="tCards" class="t-cards"></div>
+    <div id="tTableWrap" class="t-table-wrap" hidden>
+      <table class="table t-table">
+        <thead><tr><th>Дата</th><th>Название</th><th>Заказчик</th><th>Предприятие</th><th>Цена</th><th>Источник</th></tr></thead>
+        <tbody id="tTbody"></tbody>
+      </table>
+    </div>
+    <div id="tEmpty" class="empty" hidden><div class="empty__icon">⌕</div><p>Ничего не найдено. Измените параметры фильтра или дождитесь первого сбора данных.</p></div>
+    <button class="btn btn--ghost more-cards" id="tMore" type="button" hidden>Показать ещё</button>
+
+    <div class="t-deep">
+      <h2>Прямой поиск на площадке</h2>
+      <p>Открывает поиск на самой ЭТП с уже подставленным запросом — регистрация для просмотра выдачи не требуется на большинстве площадок.</p>
+      <div class="t-deep__row">
+        <select id="tLinkEtp" class="select" aria-label="Площадка"></select>
+        <input type="text" id="tLinkQuery" class="input" placeholder="Слово или название предприятия">
+        <button class="btn btn--primary" id="tOpenSearch" type="button">Открыть поиск</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="tEtpsPane" hidden><div class="t-etps" id="tEtps"></div></div>
+
+  <footer class="foot">
+    <p class="foot__meta">Поиск закупок · версия <span id="tVer"></span></p>
+  </footer>
+</section>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <div class="modal__head">
+      <div>
+        <div class="modal__kicker" id="mKicker"></div>
+        <h2 id="mTitle"></h2>
+        <div class="modal__path" id="mPath"></div>
+      </div>
+      <div class="modal__head-actions">
+        <button class="icon-btn" id="mFav" type="button" aria-label="В избранное" data-tip="В избранное">☆</button>
+        <button class="icon-btn" id="mClose" aria-label="Закрыть" data-close>✕</button>
+      </div>
+    </div>
+    <div class="modal__body" id="mBody"></div>
+    <div class="modal__foot">
+      <a class="qa" id="mTenders" href="#">⌕ <span>Закупки организации</span></a>
+      <a class="qa" id="mMap" href="#">📍 <span>На карте</span></a>
+      <a class="qa qa--primary" id="mSite" href="#" target="_blank" rel="noopener">↗ <span>Сайт организации</span></a>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="favModal" hidden>
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__panel modal__panel--sm" role="dialog" aria-modal="true" aria-labelledby="favTitle">
+    <div class="modal__head">
+      <div>
+        <div class="modal__kicker">Сохранённое на этом устройстве</div>
+        <h2 id="favTitle">Избранное</h2>
+      </div>
+      <button class="icon-btn" type="button" aria-label="Закрыть" data-close>✕</button>
+    </div>
+    <div class="modal__body" id="favBody"></div>
+    <div class="modal__foot">
+      <button class="qa" id="favImportBtn" type="button">⇩ <span>Импорт JSON</span></button>
+      <button class="qa qa--primary" id="favExportBtn" type="button">⇧ <span>Экспорт JSON</span></button>
+      <input type="file" id="favFile" accept="application/json,.json" hidden>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="tenderModal" hidden>
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="tDetailTitle">
+    <div class="modal__head t-detail__hero">
+      <div>
+        <div class="modal__kicker" id="tDetailKicker"></div>
+        <h2 id="tDetailTitle"></h2>
+        <div class="t-detail__keyword" id="tDetailKeyword" hidden></div>
+        <div class="t-detail__badges" id="tDetailBadges"></div>
+      </div>
+      <div class="modal__head-actions">
+        <button class="icon-btn" id="tDetailFav" type="button" aria-label="В избранное" data-tip="В избранное">☆</button>
+        <button class="icon-btn" type="button" aria-label="Закрыть" data-close>✕</button>
+      </div>
+    </div>
+    <div class="modal__body" id="tDetailBody"></div>
+    <div class="modal__foot">
+      <button class="qa" id="tDetailCopy" type="button">⧉ <span>Копировать номер</span></button>
+      <a class="qa qa--primary" id="tDetailOpen" href="#" target="_blank" rel="noopener">↗ <span>Открыть на площадке</span></a>
+    </div>
+  </div>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" integrity="sha384-eXVCORTRlv4FUUgS/xmOyr66XBVraen8ATNLMESp92FKXLAMiKkerixTiBvXriZr" crossorigin="anonymous"></script>
+<script src="js/kz/data.js?v=2.72"></script>
+<script src="js/kz/tenders-data.js?v=2.72"></script>
+<script src="js/kz/text-match.js?v=2.72"></script>
+<script src="js/kz/tech-types.js?v=2.72"></script>
+<script src="js/kz/sort.js?v=2.72"></script>
+<script src="js/kz/favorites.js?v=2.72"></script>
+<script src="js/kz/tenders.js?v=2.72"></script>
+<script src="js/kz/app.js?v=2.72"></script>
+</body>
+</html>
