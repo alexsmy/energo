@@ -18,3 +18,6 @@ P-KAPCHAGAI|C-ALES|Капчагайская ГЭС им. Ш. Чокина|ГЭС
 P-ASTTPP1|C-ASTANAENERGO|Астанинская ТЭЦ-1|ТЭЦ|Астана|22|medium|https://astana-energy.kz/|steam
 P-EKIBASTEC|C-ESC|Экибастузская ТЭЦ|ТЭЦ|Павлодарская область|12|high|https://ekibastec.kz/ru/|steam
 P-PAVTPP2|C-PAVLODARENERGO|Павлодарская ТЭЦ-2|ТЭЦ|Павлодарская область|110|medium|https://pavlodarenergo.kz/ru/o-kompanii/contacts.html|steam
+P-ANPZ|H-KMG|Атырауский нефтеперерабатывающий завод|ТЭС|Атырауская область|5,5 млн т/год|high|https://www.anpz.kz/;https://www.anpz.kz/company/;https://www.kmg.kz/ru/company/business-lines/|oil
+P-PNHZ|H-KMG|Павлодарский нефтехимический завод|ТЭС|Павлодарская область|6,0 млн т/год|medium|https://www.kmg.kz/ru/company/business-lines/|oil
+P-PKOP|H-KMG|Шымкентский нефтеперерабатывающий завод|ТЭС|Туркестанская область|6,0 млн т/год|medium|https://www.kmg.kz/ru/company/business-lines/|oil
