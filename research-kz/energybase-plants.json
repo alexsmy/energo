@@ -1,0 +1,313 @@
+{
+ "totalParsed": 104,
+ "matched": [
+  {
+   "slug": "/power-plant/pavlodar-chp-3",
+   "name": "Павлодарская ТЭЦ-3",
+   "operator": "n>",
+   "capacity": "",
+   "thermal": "",
+   "type": "ТЭЦ",
+   "fuel": "уголь Поставщики",
+   "tenders": "",
+   "target": "Павлодарская ТЭЦ-3"
+  },
+  {
+   "slug": "/power-plant/karagandinskaya-chp-3",
+   "name": "Карагандинская ТЭЦ-3",
+   "operator": "n>",
+   "capacity": "",
+   "thermal": "",
+   "type": "ТЭС",
+   "fuel": "уголь Поставщики",
+   "tenders": "",
+   "target": "Карагандинская ТЭЦ-3"
+  },
+  {
+   "slug": "/power-plant/Bukhtarma-HPP",
+   "name": "Бухтарминская ГЭС",
+   "operator": "n>",
+   "capacity": "",
+   "thermal": "",
+   "type": "ГЭС",
+   "fuel": "",
+   "tenders": "",
+   "target": "Бухтарминская ГЭС"
+  },
+  {
+   "slug": "/power-plant/Ekibaztuzskaya-TPP-1",
+   "name": "Экибастузская ГРЭС-1",
+   "operator": "n>",
+   "capacity": "",
+   "thermal": "",
+   "type": "ТЭС",
+   "fuel": "",
+   "tenders": "",
+   "target": "Экибастузская ГРЭС-1"
+  },
+  {
+   "slug": "/power-plant/ust-kamenogorsk-chp",
+   "name": "Усть-Каменогорская ТЭЦ",
+   "operator": "n>",
+   "capacity": "",
+   "thermal": "",
+   "type": "ТЭЦ",
+   "fuel": "",
+   "tenders": "",
+   "target": "Усть-Каменогорская ТЭЦ"
+  },
+  {
+   "slug": "/power-plant/Almaty-CHP-2",
+   "name": "Алматинская ТЭЦ-2",
+   "operator": "n>",
+   "capacity": "",
+   "thermal": "",
+   "type": "ТЭЦ",
+   "fuel": "природный газ, уголь Поставщики",
+   "tenders": "",
+   "target": "Алматинская ТЭЦ-2"
+  },
+  {
+   "slug": "/power-plant/Petropavlovskaya-TPP-2",
+   "name": "Петропавловская ТЭЦ-2",
+   "operator": "n>",
+   "capacity": "",
+   "thermal": "",
+   "type": "ТЭЦ",
+   "fuel": "",
+   "tenders": "",
+   "target": "Петропавловская ТЭЦ-2"
+  },
+  {
+   "slug": "/power-plant/Ust-Kamenogorsk-HPP",
+   "name": "Усть-Каменогорская ГЭС",
+   "operator": "n>",
+   "capacity": "",
+   "thermal": "",
+   "type": "ГЭС",
+   "fuel": "",
+   "tenders": "",
+   "target": "Усть-Каменогорская ТЭЦ"
+  },
+  {
+   "slug": "/power-plant/Ekibaztuzskaya-TPP-2",
+   "name": "Экибастузская ГРЭС-2",
+   "operator": "n>",
+   "capacity": "",
+   "thermal": "",
+   "type": "ТЭС",
+   "fuel": "уголь Высота над уровнем моря",
+   "tenders": "",
+   "target": "Экибастузская ГРЭС-2"
+  },
+  {
+   "slug": "/power-plant/Shulbinsk-HPP",
+   "name": "Шульбинская ГЭС",
+   "operator": "n>",
+   "capacity": "",
+   "thermal": "",
+   "type": "ГЭС",
+   "fuel": "",
+   "tenders": "",
+   "target": "Шульбинская ГЭС"
+  },
+  {
+   "slug": "/power-plant/aksuskaya-tpp-ermakovskaya",
+   "name": "Аксуская ГРЭС (Ермаковская ГРЭС)",
+   "operator": "n>",
+   "capacity": "",
+   "thermal": "",
+   "type": "ТЭС",
+   "fuel": "",
+   "tenders": "",
+   "target": "Аксуская ГРЭС"
+  },
+  {
+   "slug": "/power-plant/pavlodar-chp-2",
+   "name": "Павлодарская ТЭЦ-2",
+   "operator": "n>",
+   "capacity": "",
+   "thermal": "",
+   "type": "ТЭЦ",
+   "fuel": "уголь Закупки",
+   "tenders": "",
+   "target": "Павлодарская ТЭЦ-2"
+  },
+  {
+   "slug": "/power-plant/karagandinskaya-chp-2",
+   "name": "Карагандинская ТЭЦ-2",
+   "operator": "n>",
+   "capacity": "",
+   "thermal": "",
+   "type": "ТЭС",
+   "fuel": "уголь Высота над уровнем моря",
+   "tenders": "",
+   "target": "Карагандинская ГРЭС-2"
+  },
+  {
+   "slug": "/power-plant/Almaty-CHP-3",
+   "name": "Алматинская ТЭЦ-3",
+   "operator": "n>",
+   "capacity": "",
+   "thermal": "",
+   "type": "ТЭЦ",
+   "fuel": "природный газ, уголь Закупки",
+   "tenders": "",
+   "target": "Алматинская ТЭЦ-3"
+  },
+  {
+   "slug": "/power-plant/Moynak-HPP",
+   "name": "Мойнакская ГЭС",
+   "operator": "n>",
+   "capacity": "",
+   "thermal": "",
+   "type": "ГЭС",
+   "fuel": "",
+   "tenders": "",
+   "target": "Мойнакская ГЭС"
+  },
+  {
+   "slug": "/power-plant/sorginskaya-chp",
+   "name": "Согринская ТЭЦ",
+   "operator": "n>",
+   "capacity": "",
+   "thermal": "",
+   "type": "ТЭЦ",
+   "fuel": "",
+   "tenders": "",
+   "target": "Согринская ТЭЦ"
+  },
+  {
+   "slug": "/power-plant/atyrau-chp",
+   "name": "Атырауская ТЭЦ",
+   "operator": "n>",
+   "capacity": "",
+   "thermal": "",
+   "type": "ТЭЦ",
+   "fuel": "природный газ Закупки",
+   "tenders": "",
+   "target": "Атырауская ТЭЦ"
+  },
+  {
+   "slug": "/power-plant/semipalatinsk-hpp",
+   "name": "Семипалатинская ГЭС",
+   "operator": "n>",
+   "capacity": "",
+   "thermal": "",
+   "type": "ГЭС",
+   "fuel": "",
+   "tenders": "",
+   "target": "Семипалатинская ТЭЦ-1"
+  },
+  {
+   "slug": "/power-plant/gttp-uralsk",
+   "name": "Уральская ГТЭС",
+   "operator": "n>",
+   "capacity": "",
+   "thermal": "",
+   "type": "ГТЭС",
+   "fuel": "",
+   "tenders": "",
+   "target": "Уральская ТЭЦ"
+  },
+  {
+   "slug": "/power-plant/zhezkazganskaya-chp",
+   "name": "Жезказганская ТЭЦ",
+   "operator": "n>",
+   "capacity": "",
+   "thermal": "",
+   "type": "ТЭЦ",
+   "fuel": "",
+   "tenders": "",
+   "target": "Жезказганская ТЭЦ"
+  },
+  {
+   "slug": "/power-plant/Shardarinskaya-HPP",
+   "name": "Шардаринская ГЭС",
+   "operator": "n>",
+   "capacity": "",
+   "thermal": "",
+   "type": "ГЭС",
+   "fuel": "",
+   "tenders": "",
+   "target": "Шардаринская ГЭС"
+  },
+  {
+   "slug": "/power-plant/TPP-2-MAEK",
+   "name": "ТЭЦ-2 МАЭК",
+   "operator": "n>",
+   "capacity": "",
+   "thermal": "",
+   "type": "ТЭЦ",
+   "fuel": "природный газ Высота над уровнем моря",
+   "tenders": "",
+   "target": "ТЭЦ-2 МАЭК"
+  },
+  {
+   "slug": "/power-plant/rudnenskii-chp",
+   "name": "Рудненская ТЭЦ",
+   "operator": "n>",
+   "capacity": "",
+   "thermal": "",
+   "type": "ТЭЦ",
+   "fuel": "уголь Высота над уровнем моря",
+   "tenders": "",
+   "target": "Рудненская ТЭЦ"
+  },
+  {
+   "slug": "/power-plant/shymkent-solar-pp",
+   "name": "СЭС Шымкент",
+   "operator": "n>",
+   "capacity": "",
+   "thermal": "",
+   "type": "СЭС",
+   "fuel": "",
+   "tenders": "",
+   "target": "Шымкентская ТЭЦ-3"
+  },
+  {
+   "slug": "/power-plant/ekibastuz-chp",
+   "name": "Экибастузская ТЭЦ",
+   "operator": "n>",
+   "capacity": "",
+   "thermal": "",
+   "type": "ТЭЦ",
+   "fuel": "уголь Поставщики",
+   "tenders": "",
+   "target": "Экибастузская ТЭЦ"
+  },
+  {
+   "slug": "/power-plant/karaganda-tpp-1",
+   "name": "Карагандинская ГРЭС-1",
+   "operator": "n>",
+   "capacity": "",
+   "thermal": "",
+   "type": "ТЭС",
+   "fuel": "уголь Состояние в эксплуатации Поставщик",
+   "tenders": "",
+   "target": "Карагандинская ТЭЦ-1"
+  },
+  {
+   "slug": "/power-plant/Almaty-CHP-1",
+   "name": "Алматинская ТЭЦ-1",
+   "operator": "n>",
+   "capacity": "",
+   "thermal": "",
+   "type": "ТЭЦ",
+   "fuel": "природный газ Состояние в эксплуатации Н",
+   "tenders": "",
+   "target": "Алматинская ТЭЦ-1"
+  },
+  {
+   "slug": "/power-plant/balkhash-tpp",
+   "name": "Балхашская ТЭЦ",
+   "operator": "n>",
+   "capacity": "",
+   "thermal": "",
+   "type": "ТЭС",
+   "fuel": "",
+   "tenders": "",
+   "target": "Балхашская ТЭЦ"
+  }
+ ]
+}

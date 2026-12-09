@@ -26,3 +26,50 @@ C-UTMK||Усть-Каменогорский титано-магниевый ко
 C-UZPA||Усть-Каменогорский завод промышленной арматуры|машиностроение|Восточно-Казахстанская область||high|https://kase.kz/ru/issuers/UZPA/|
 C-AZNO||Актюбинский завод нефтяного оборудования|машиностроение|Актобе||high|https://kase.kz/ru/issuers/AZNO/|
 P-ZENIT||Уральский завод «Зенит»|судостроительный завод|Западно-Казахстанская область||medium|https://ru.wikipedia.org/wiki/%D0%97%D0%B5%D0%BD%D0%B8%D1%82_(%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4,_%D0%A3%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA)|
+P-PAVTPP1|C-ALUHK|Павлодарская ТЭЦ-1|ТЭЦ|Павлодарская область|350|medium|https://ru.wikipedia.org/wiki/Список_электростанций_Казахстана|steam
+P-KARTPP2|H-QARMET|Карагандинская ТЭЦ-2|ТЭЦ|Карагандинская область|435|medium|https://ru.wikipedia.org/wiki/Список_электростанций_Казахстана|steam
+P-KARTEZ_PVS|H-QARMET|ТЭЦ-ПВС Карметкомбината|ТЭЦ|Карагандинская область|192|medium|https://ru.wikipedia.org/wiki/Список_электростанций_Казахстана|steam
+P-ZHEZTPP|C-KAZENERGY|Жезказганская ТЭЦ|ТЭЦ|Улытауская область|252|medium|https://energybase.ru/power-plant/zhezkazganskaya-chp|steam
+P-BALTHASH|C-KAZENERGY|Балхашская ТЭЦ|ТЭЦ|Карагандинская область|145|medium|https://energybase.ru/power-plant/balkhash-tpp|steam
+P-RUDNTPP|C-SSGPO|Рудненская ТЭЦ|ТЭЦ|Костанайская область|267|medium|https://ru.wikipedia.org/wiki/Список_электростанций_Казахстана|steam
+P-STEPNOG|C-STEPTEZ|Степногорская ТЭЦ|ТЭЦ|Акмолинская область|180|medium|https://ru.wikipedia.org/wiki/Список_электростанций_Казахстана|steam
+P-AKTOBE|C-AKBTEZ|Актюбинская ТЭЦ|ТЭЦ|Актюбинская область|175|medium|https://ru.wikipedia.org/wiki/Актюбинская_ТЭЦ|steam;gas
+P-KARTEZ1|C-KARTEC|Карагандинская ТЭЦ-1|ТЭЦ|Карагандинская область|32|medium|https://ru.wikipedia.org/wiki/Список_электростанций_Казахстана|steam
+P-KARGRES1|C-BASSEL|Карагандинская ГРЭС-1|ГРЭС|Карагандинская область|84|medium|https://ru.wikipedia.org/wiki/Карагандинская_ГРЭС-1|steam
+P-SHAKHT|C-SHAKHTEP|Шахтинская ТЭЦ|ТЭЦ|Карагандинская область|18|medium|https://ru.wikipedia.org/wiki/Шахтинская_ТЭЦ_(Казахстан)|steam
+P-RIDDER|C-SHIGYS|Риддерская ТЭЦ|ТЭЦ|Восточно-Казахстанская область|59|medium|https://ru.wikipedia.org/wiki/Риддерская_ТЭЦ|steam
+P-SEMEI|C-TEPLOKK|Семипалатинская ТЭЦ-1|ТЭЦ|Абайская область|18|medium|https://ru.wikipedia.org/wiki/Семипалатинская_ТЭЦ-1|steam
+P-TEKELI|C-TEKELIEC|Текелийская ТЭЦ-2|ТЭЦ|Жетысуская область|77|medium|https://ru.wikipedia.org/wiki/Список_электростанций_Казахстана|steam;gas
+P-SOGRIN|C-SOGRIN|Согринская ТЭЦ|ТЭЦ|Восточно-Казахстанская область|75|medium|https://ru.wikipedia.org/wiki/Согринская_ТЭЦ|steam
+P-TARAZ4|C-TARAZEC|Таразская ТЭЦ-4|ТЭЦ|Жамбылская область|60|medium|https://ru.wikipedia.org/wiki/Список_электростанций_Казахстана|steam;gas
+P-URAL|C-ZHAYYK|Уральская ТЭЦ|ТЭЦ|Западно-Казахстанская область|59|medium|https://ru.wikipedia.org/wiki/Уральская_ТЭЦ|steam;gas
+P-URALGTES|C-URALGTES|Уральская ГТЭС|ГТЭС|Западно-Казахстанская область|54|medium|https://ru.wikipedia.org/wiki/Список_электростанций_Казахстана|gas
+P-KZL6|C-KZLTEC|Кызылординская ТЭЦ-6|ТЭЦ|Кызылординская область|67|medium|https://ru.wikipedia.org/wiki/Список_электростанций_Казахстана|steam;gas
+P-BAYKONUR|C-BAYKONUR|Байконурская ТЭЦ|ТЭЦ|Кызылординская область|48|medium|https://ru.wikipedia.org/wiki/Байконурская_ТЭЦ|steam;gas
+P-MAEK1|C-MAEK|ТЭЦ-1 МАЭК|ТЭЦ|Мангистауская область|75|medium|https://ru.wikipedia.org/wiki/Список_электростанций_Казахстана|gas;steam
+P-MAEK2|C-MAEK|ТЭЦ-2 МАЭК|ТЭЦ|Мангистауская область|630|medium|https://ru.wikipedia.org/wiki/Список_электростанций_Казахстана|gas;steam
+P-MAEKTES|C-MAEK|ТЭС МАЭК|ТЭС|Мангистауская область|625|medium|https://ru.wikipedia.org/wiki/Список_электростанций_Казахстана|gas;steam
+P-SHIM1|C-YUZHPOLIM|Шымкентская ТЭЦ-1|ТЭЦ|Шымкент|18|medium|https://ru.wikipedia.org/wiki/Шымкентская_ТЭЦ-1|gas
+P-SHIM2|C-YUZHPOLIM|Шымкентская ТЭЦ-2|ТЭЦ|Шымкент|12|medium|https://ru.wikipedia.org/wiki/Список_электростанций_Казахстана|gas
+P-KENTAU|C-KENTAU|Кентауская ТЭЦ-5|ТЭЦ|Туркестанская область|13|medium|https://ru.wikipedia.org/wiki/Список_электростанций_Казахстана|steam
+P-KOSTANAI|C-KTEK|Костанайская ТЭЦ|ТЭЦ|Костанайская область|12|medium|https://ru.wikipedia.org/wiki/Список_электростанций_Казахстана|gas
+P-JANAZHOL|C-JANAZHOL|Жанажолская ГТЭС-120|ГТЭС|Актюбинская область|120|medium|https://ru.wikipedia.org/wiki/Список_электростанций_Казахстана|gas
+P-JANAZHOL45|C-SNPS|Жанажолская ГТЭС-45|ГТЭС|Актюбинская область|45|medium|https://ru.wikipedia.org/wiki/Список_электростанций_Казахстана|gas
+P-KUMKOL|C-PKKR|ГТЭС Кумколь|ГТЭС|Кызылординская область|102|medium|https://ru.wikipedia.org/wiki/Список_электростанций_Казахстана|gas
+P-AKSHABULAK|C-KRISTALL|ГТЭС Акшабулак|ГТЭС|Кызылординская область|87|medium|https://ru.wikipedia.org/wiki/Список_электростанций_Казахстана|gas
+P-KALAMKAS|C-MMG|ГТЭС Каламкас|ГТЭС|Мангистауская область|90|medium|https://ru.wikipedia.org/wiki/Список_электростанций_Казахстана|gas
+P-KASHAGAN|C-NCOC|ГТЭС Кашаган|ГТЭС|Атырауская область|314|medium|https://ru.wikipedia.org/wiki/Список_электростанций_Казахстана|gas
+P-TENGIZ4|C-TCO|ГТЭС-4 Тенгиз|ГТЭС|Атырауская область|625|medium|https://ru.wikipedia.org/wiki/Список_электростанций_Казахстана|gas
+P-TENGIZ144|C-TCO|ГТЭС-144 Тенгиз|ГТЭС|Атырауская область|136|medium|https://ru.wikipedia.org/wiki/Список_электростанций_Казахстана|gas
+P-TENGIZ242|C-TCO|ГТЭС-242 Тенгиз|ГТЭС|Атырауская область|242|medium|https://ru.wikipedia.org/wiki/Список_электростанций_Казахстана|gas
+P-TENGIZ480|C-TCO|ГТЭС-480 Тенгиз|ГТЭС|Атырауская область|111|medium|https://ru.wikipedia.org/wiki/Список_электростанций_Казахстана|gas
+P-KARACHAGANAK|C-KPO|Карачаганакская ГТЭС (КПК)|ГТЭС|Западно-Казахстанская область|145|medium|https://ru.wikipedia.org/wiki/Список_электростанций_Казахстана|gas
+P-TEZ|C-KARATON|ГТЭС-310 Карабатан|ГТЭС|Атырауская область|310|medium|https://ru.wikipedia.org/wiki/Список_электростанций_Казахстана|gas
+P-AZF|C-KZCR|ТЭЦ АЗФ (ГТЭС Актурбо)|ГТЭС|Актюбинская область|135|medium|https://ru.wikipedia.org/wiki/Список_электростанций_Казахстана|gas
+P-KZPGU|C-AKSA|Кызылординская ПГУ-240|ПГУ|Кызылординская область|240|medium|https://ru.wikipedia.org/wiki/Список_электростанций_Казахстана|gas
+P-ZHANAOZEN|C-OZEN|ГТЭС Жанаозен|ГТЭС|Мангистауская область|120|medium|https://ru.wikipedia.org/wiki/Список_электростанций_Казахстана|gas
+P-ALIBEKMOLA|C-KAZAKHOIL|ГПЭС Алибекмола|ГПЭС|Актюбинская область|15|medium|https://ru.wikipedia.org/wiki/Список_электростанций_Казахстана|gas
+P-KAZAZOT|C-KAZAZOT|ГПЭС КазАзот|ГПЭС|Мангистауская область|40|medium|https://ru.wikipedia.org/wiki/Список_электростанций_Казахстана|gas
+P-ZETYBAY|C-MMG|ГПЭС Жетыбай|ГПЭС|Мангистауская область|32|medium|https://ru.wikipedia.org/wiki/Список_электростанций_Казахстана|gas
+P-NDFZ|C-KAZPHOSPHATE|ТЭЦ Новоджамбулского фосфорного завода|ТЭЦ|Жамбылская область|25|medium|https://ru.wikipedia.org/wiki/Список_электростанций_Казахстана|gas
+P-SKZ|C-SKZU|ГТУ СКЗ-U|ГТУ|Кызылординская область|19|medium|https://ru.wikipedia.org/wiki/Список_электростанций_Казахстана|gas

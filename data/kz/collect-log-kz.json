@@ -1,30 +1,30 @@
 {
-  "updated": "2026-12-09T13:16:10.692Z",
+  "updated": "2026-12-09T19:43:52.750Z",
   "sources": [
     {
       "id": "mp-direct",
       "name": "mp-direct",
       "status": "ok",
-      "requests": 22,
-      "found": 360,
-      "taken": 4,
+      "requests": 24,
+      "found": 463,
+      "taken": 28,
       "error": "",
-      "log": 22
+      "log": 24
     },
     {
       "id": "samruk-direct",
       "name": "samruk-direct",
-      "status": "error",
-      "requests": 1,
-      "found": 0,
-      "taken": 0,
+      "status": "ok",
+      "requests": 4,
+      "found": 200,
+      "taken": 13,
       "error": "",
-      "log": 1
+      "log": 4
     },
     {
       "id": "goszakup-direct",
       "name": "goszakup-direct",
-      "status": "error",
+      "status": "empty",
       "requests": 1,
       "found": 0,
       "taken": 0,
@@ -35,29 +35,29 @@
   "log": [
     {
       "source": "mp-direct",
-      "url": "https://mp.kz/tenders/?keyword=%D1%82%D1%83%D1%80%D0%B1%D0%B8%D0%BD%D0%B0&page=1&sort=2",
+      "url": "https://mp.kz/tenders/?keyword=%D0%B2%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0&page=1&sort=2",
       "http": 200,
-      "bytes": 226450,
-      "ms": 1847,
-      "term": "турбина",
+      "bytes": 177984,
+      "ms": 6813,
+      "term": "вставка",
       "page": 1
     },
     {
       "source": "mp-direct",
-      "url": "https://mp.kz/tenders/?keyword=%D1%82%D1%83%D1%80%D0%B1%D0%B8%D0%BD%D0%B0&page=2&sort=2",
+      "url": "https://mp.kz/tenders/?keyword=%D0%B2%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0&page=2&sort=2",
       "http": 200,
-      "bytes": 173020,
-      "ms": 531,
-      "term": "турбина",
+      "bytes": 199152,
+      "ms": 1312,
+      "term": "вставка",
       "page": 2
     },
     {
       "source": "mp-direct",
-      "url": "https://mp.kz/tenders/?keyword=%D1%82%D1%83%D1%80%D0%B1%D0%B8%D0%BD%D0%B0&page=3&sort=2",
+      "url": "https://mp.kz/tenders/?keyword=%D0%B2%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0&page=3&sort=2",
       "http": 200,
-      "bytes": 226450,
-      "ms": 1745,
-      "term": "турбина",
+      "bytes": 168450,
+      "ms": 1301,
+      "term": "вставка",
       "page": 3
     },
     {
@@ -65,7 +65,7 @@
       "url": "https://mp.kz/tenders/?keyword=%D0%BB%D0%BE%D0%BF%D0%B0%D1%82%D0%BA%D0%B0&page=1&sort=2",
       "http": 200,
       "bytes": 216032,
-      "ms": 539,
+      "ms": 654,
       "term": "лопатка",
       "page": 1
     },
@@ -74,7 +74,7 @@
       "url": "https://mp.kz/tenders/?keyword=%D0%BB%D0%BE%D0%BF%D0%B0%D1%82%D0%BA%D0%B0&page=2&sort=2",
       "http": 200,
       "bytes": 206638,
-      "ms": 1012,
+      "ms": 1465,
       "term": "лопатка",
       "page": 2
     },
@@ -83,116 +83,8 @@
       "url": "https://mp.kz/tenders/?keyword=%D0%BB%D0%BE%D0%BF%D0%B0%D1%82%D0%BA%D0%B0&page=3&sort=2",
       "http": 200,
       "bytes": 167807,
-      "ms": 1197,
+      "ms": 1085,
       "term": "лопатка",
-      "page": 3
-    },
-    {
-      "source": "mp-direct",
-      "url": "https://mp.kz/tenders/?keyword=%D1%80%D0%BE%D1%82%D0%BE%D1%80&page=1&sort=2",
-      "http": 200,
-      "bytes": 220052,
-      "ms": 691,
-      "term": "ротор",
-      "page": 1
-    },
-    {
-      "source": "mp-direct",
-      "url": "https://mp.kz/tenders/?keyword=%D1%80%D0%BE%D1%82%D0%BE%D1%80&page=2&sort=2",
-      "http": 200,
-      "bytes": 215345,
-      "ms": 1084,
-      "term": "ротор",
-      "page": 2
-    },
-    {
-      "source": "mp-direct",
-      "url": "https://mp.kz/tenders/?keyword=%D1%80%D0%BE%D1%82%D0%BE%D1%80&page=3&sort=2",
-      "http": 200,
-      "bytes": 209334,
-      "ms": 1188,
-      "term": "ротор",
-      "page": 3
-    },
-    {
-      "source": "mp-direct",
-      "url": "https://mp.kz/tenders/?keyword=%D0%B4%D0%B8%D0%B0%D1%84%D1%80%D0%B0%D0%B3%D0%BC%D0%B0&page=1&sort=2",
-      "http": 200,
-      "bytes": 239544,
-      "ms": 774,
-      "term": "диафрагма",
-      "page": 1
-    },
-    {
-      "source": "mp-direct",
-      "url": "https://mp.kz/tenders/?keyword=%D0%B4%D0%B8%D0%B0%D1%84%D1%80%D0%B0%D0%B3%D0%BC%D0%B0&page=2&sort=2",
-      "http": 200,
-      "bytes": 245035,
-      "ms": 1023,
-      "term": "диафрагма",
-      "page": 2
-    },
-    {
-      "source": "mp-direct",
-      "url": "https://mp.kz/tenders/?keyword=%D0%B4%D0%B8%D0%B0%D1%84%D1%80%D0%B0%D0%B3%D0%BC%D0%B0&page=3&sort=2",
-      "http": 200,
-      "bytes": 134879,
-      "ms": 899,
-      "term": "диафрагма",
-      "page": 3
-    },
-    {
-      "source": "mp-direct",
-      "url": "https://mp.kz/tenders/?keyword=%D0%BD%D0%B0%D0%BF%D1%8B%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5&page=1&sort=2",
-      "http": 200,
-      "bytes": 193527,
-      "ms": 1005,
-      "term": "напыление",
-      "page": 1
-    },
-    {
-      "source": "mp-direct",
-      "url": "https://mp.kz/tenders/?keyword=%D0%BD%D0%B0%D0%BF%D1%8B%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5&page=2&sort=2",
-      "http": 200,
-      "bytes": 165827,
-      "ms": 923,
-      "term": "напыление",
-      "page": 2
-    },
-    {
-      "source": "mp-direct",
-      "url": "https://mp.kz/tenders/?keyword=%D0%BD%D0%B0%D0%BF%D1%8B%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5&page=3&sort=2",
-      "http": 200,
-      "bytes": 193527,
-      "ms": 1812,
-      "term": "напыление",
-      "page": 3
-    },
-    {
-      "source": "mp-direct",
-      "url": "https://mp.kz/tenders/?keyword=%D0%BA%D0%BE%D1%82%D1%91%D0%BB&page=1&sort=2",
-      "http": 200,
-      "bytes": 110262,
-      "ms": 319,
-      "term": "котёл",
-      "page": 1
-    },
-    {
-      "source": "mp-direct",
-      "url": "https://mp.kz/tenders/?keyword=%D0%BA%D0%BE%D1%82%D1%91%D0%BB&page=2&sort=2",
-      "http": 200,
-      "bytes": 110262,
-      "ms": 1171,
-      "term": "котёл",
-      "page": 2
-    },
-    {
-      "source": "mp-direct",
-      "url": "https://mp.kz/tenders/?keyword=%D0%BA%D0%BE%D1%82%D1%91%D0%BB&page=3&sort=2",
-      "http": 200,
-      "bytes": 110262,
-      "ms": 1141,
-      "term": "котёл",
       "page": 3
     },
     {
@@ -200,7 +92,7 @@
       "url": "https://mp.kz/tenders/?keyword=%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F&page=1&sort=2",
       "http": 200,
       "bytes": 169971,
-      "ms": 763,
+      "ms": 212,
       "term": "модернизация",
       "page": 1
     },
@@ -209,7 +101,7 @@
       "url": "https://mp.kz/tenders/?keyword=%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F&page=2&sort=2",
       "http": 200,
       "bytes": 165953,
-      "ms": 926,
+      "ms": 984,
       "term": "модернизация",
       "page": 2
     },
@@ -218,33 +110,183 @@
       "url": "https://mp.kz/tenders/?keyword=%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F&page=3&sort=2",
       "http": 200,
       "bytes": 199456,
-      "ms": 952,
+      "ms": 1012,
       "term": "модернизация",
       "page": 3
     },
     {
       "source": "mp-direct",
-      "url": "https://mp.kz/tenders/?keyword=%D1%82%D1%83%D1%80%D0%B1%D0%BE%D0%B3%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80&page=1&sort=2",
+      "url": "https://mp.kz/tenders/?keyword=%D0%BD%D0%B0%D0%BF%D1%8B%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5&page=1&sort=2",
       "http": 200,
-      "bytes": 60977,
-      "ms": 919,
-      "term": "турбогенератор",
+      "bytes": 193527,
+      "ms": 1420,
+      "term": "напыление",
       "page": 1
+    },
+    {
+      "source": "mp-direct",
+      "url": "https://mp.kz/tenders/?keyword=%D0%BD%D0%B0%D0%BF%D1%8B%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5&page=2&sort=2",
+      "http": 200,
+      "bytes": 165827,
+      "ms": 1383,
+      "term": "напыление",
+      "page": 2
+    },
+    {
+      "source": "mp-direct",
+      "url": "https://mp.kz/tenders/?keyword=%D0%BD%D0%B0%D0%BF%D1%8B%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5&page=3&sort=2",
+      "http": 200,
+      "bytes": 193527,
+      "ms": 833,
+      "term": "напыление",
+      "page": 3
+    },
+    {
+      "source": "mp-direct",
+      "url": "https://mp.kz/tenders/?keyword=%D0%BF%D0%BE%D1%80%D0%BE%D1%88%D0%BA%D0%BE%D0%B2%D0%BE%D0%B9&page=1&sort=2",
+      "http": 200,
+      "bytes": 158436,
+      "ms": 398,
+      "term": "порошковой",
+      "page": 1
+    },
+    {
+      "source": "mp-direct",
+      "url": "https://mp.kz/tenders/?keyword=%D0%BF%D0%BE%D1%80%D0%BE%D1%88%D0%BA%D0%BE%D0%B2%D0%BE%D0%B9&page=2&sort=2",
+      "http": 200,
+      "bytes": 185583,
+      "ms": 1039,
+      "term": "порошковой",
+      "page": 2
+    },
+    {
+      "source": "mp-direct",
+      "url": "https://mp.kz/tenders/?keyword=%D0%BF%D0%BE%D1%80%D0%BE%D1%88%D0%BA%D0%BE%D0%B2%D0%BE%D0%B9&page=3&sort=2",
+      "http": 200,
+      "bytes": 174286,
+      "ms": 1002,
+      "term": "порошковой",
+      "page": 3
+    },
+    {
+      "source": "mp-direct",
+      "url": "https://mp.kz/tenders/?keyword=%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82&page=1&sort=2",
+      "http": 200,
+      "bytes": 161625,
+      "ms": 2100,
+      "term": "ремонт",
+      "page": 1
+    },
+    {
+      "source": "mp-direct",
+      "url": "https://mp.kz/tenders/?keyword=%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82&page=2&sort=2",
+      "http": 200,
+      "bytes": 194184,
+      "ms": 1180,
+      "term": "ремонт",
+      "page": 2
+    },
+    {
+      "source": "mp-direct",
+      "url": "https://mp.kz/tenders/?keyword=%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82&page=3&sort=2",
+      "http": 200,
+      "bytes": 188601,
+      "ms": 1733,
+      "term": "ремонт",
+      "page": 3
+    },
+    {
+      "source": "mp-direct",
+      "url": "https://mp.kz/tenders/?keyword=%D1%82%D1%83%D1%80%D0%B1%D0%B8%D0%BD%D0%B0&page=1&sort=2",
+      "http": 200,
+      "bytes": 226450,
+      "ms": 391,
+      "term": "турбина",
+      "page": 1
+    },
+    {
+      "source": "mp-direct",
+      "url": "https://mp.kz/tenders/?keyword=%D1%82%D1%83%D1%80%D0%B1%D0%B8%D0%BD%D0%B0&page=2&sort=2",
+      "http": 200,
+      "bytes": 173020,
+      "ms": 1245,
+      "term": "турбина",
+      "page": 2
+    },
+    {
+      "source": "mp-direct",
+      "url": "https://mp.kz/tenders/?keyword=%D1%82%D1%83%D1%80%D0%B1%D0%B8%D0%BD%D0%B0&page=3&sort=2",
+      "http": 200,
+      "bytes": 226450,
+      "ms": 992,
+      "term": "турбина",
+      "page": 3
+    },
+    {
+      "source": "mp-direct",
+      "url": "https://mp.kz/tenders/?keyword=%D1%83%D0%BF%D0%BB%D0%BE%D1%82%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5&page=1&sort=2",
+      "http": 200,
+      "bytes": 231182,
+      "ms": 677,
+      "term": "уплотнение",
+      "page": 1
+    },
+    {
+      "source": "mp-direct",
+      "url": "https://mp.kz/tenders/?keyword=%D1%83%D0%BF%D0%BB%D0%BE%D1%82%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5&page=2&sort=2",
+      "http": 200,
+      "bytes": 227032,
+      "ms": 1228,
+      "term": "уплотнение",
+      "page": 2
+    },
+    {
+      "source": "mp-direct",
+      "url": "https://mp.kz/tenders/?keyword=%D1%83%D0%BF%D0%BB%D0%BE%D1%82%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5&page=3&sort=2",
+      "http": 200,
+      "bytes": 220327,
+      "ms": 865,
+      "term": "уплотнение",
+      "page": 3
     },
     {
       "source": "samruk-direct",
       "url": "https://zakup.sk.kz/eprocsearch/api/external/plan-items/filter?page=1&size=50",
-      "http": 0,
-      "bytes": 0,
-      "ms": 22056,
+      "http": 200,
+      "bytes": 83398,
+      "ms": 1237,
       "page": 1
+    },
+    {
+      "source": "samruk-direct",
+      "url": "https://zakup.sk.kz/eprocsearch/api/external/plan-items/filter?page=2&size=50",
+      "http": 200,
+      "bytes": 82629,
+      "ms": 228,
+      "page": 2
+    },
+    {
+      "source": "samruk-direct",
+      "url": "https://zakup.sk.kz/eprocsearch/api/external/plan-items/filter?page=3&size=50",
+      "http": 200,
+      "bytes": 83674,
+      "ms": 1072,
+      "page": 3
+    },
+    {
+      "source": "samruk-direct",
+      "url": "https://zakup.sk.kz/eprocsearch/api/external/plan-items/filter?page=4&size=50",
+      "http": 200,
+      "bytes": 82742,
+      "ms": 1259,
+      "page": 4
     },
     {
       "source": "goszakup-direct",
       "url": "https://old.goszakup.gov.kz/ru/search/lots?filter%5Bend_date_from%5D=09.12.2026&filter%5Bend_date_to%5D=23.12.2026&count_record=50&page=1",
-      "http": 0,
-      "bytes": 0,
-      "ms": 22006,
+      "http": 200,
+      "bytes": 175403,
+      "ms": 13465,
       "page": 1
     }
   ]

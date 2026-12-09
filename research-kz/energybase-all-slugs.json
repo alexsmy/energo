@@ -1,0 +1,198 @@
+[
+ {
+  "slug": "Akmola-CHP-2",
+  "name": "Акмолинская ТЭЦ-2"
+ },
+ {
+  "slug": "Akmola-CHP-1",
+  "name": "Акмолинская ТЭЦ-1"
+ },
+ {
+  "slug": "pavlodar-chp-3",
+  "name": "Павлодарская ТЭЦ-3"
+ },
+ {
+  "slug": "pavlodar-chp-3/tenders",
+  "name": "529"
+ },
+ {
+  "slug": "karagandinskaya-chp-3",
+  "name": "Карагандинская ТЭЦ-3"
+ },
+ {
+  "slug": "Bukhtarma-HPP",
+  "name": "Бухтарминская ГЭС"
+ },
+ {
+  "slug": "Ekibaztuzskaya-TPP-1",
+  "name": "Экибастузская ГРЭС-1"
+ },
+ {
+  "slug": "Ekibaztuzskaya-TPP-1/tenders",
+  "name": "2422"
+ },
+ {
+  "slug": "ust-kamenogorsk-chp",
+  "name": "Усть-Каменогорская ТЭЦ"
+ },
+ {
+  "slug": "Almaty-CHP-2",
+  "name": "Алматинская ТЭЦ-2"
+ },
+ {
+  "slug": "Petropavlovskaya-TPP-2",
+  "name": "Петропавловская ТЭЦ-2"
+ },
+ {
+  "slug": "Ust-Kamenogorsk-HPP",
+  "name": "Усть-Каменогорская ГЭС"
+ },
+ {
+  "slug": "Ekibaztuzskaya-TPP-2",
+  "name": "Экибастузская ГРЭС-2"
+ },
+ {
+  "slug": "Ekibaztuzskaya-TPP-2/tenders",
+  "name": "2310"
+ },
+ {
+  "slug": "Shulbinsk-HPP",
+  "name": "Шульбинская ГЭС"
+ },
+ {
+  "slug": "Akmola-CHP-3",
+  "name": "Акмолинская ТЭЦ-3"
+ },
+ {
+  "slug": "Aktobe-CHP",
+  "name": "Актобе ТЭЦ"
+ },
+ {
+  "slug": "aksuskaya-tpp-ermakovskaya",
+  "name": "Аксуская ГРЭС (Ермаковская ГРЭС)"
+ },
+ {
+  "slug": "pavlodar-chp-2",
+  "name": "Павлодарская ТЭЦ-2"
+ },
+ {
+  "slug": "pavlodar-chp-2/tenders",
+  "name": "447"
+ },
+ {
+  "slug": "karagandinskaya-chp-2",
+  "name": "Карагандинская ТЭЦ-2"
+ },
+ {
+  "slug": "Almaty-CHP-3",
+  "name": "Алматинская ТЭЦ-3"
+ },
+ {
+  "slug": "wpp-yereimentau",
+  "name": "ВЭС Ерейментау"
+ },
+ {
+  "slug": "wpp-yereimentau/tenders",
+  "name": "513"
+ },
+ {
+  "slug": "Moynak-HPP",
+  "name": "Мойнакская ГЭС"
+ },
+ {
+  "slug": "Moynak-HPP/tenders",
+  "name": "695"
+ },
+ {
+  "slug": "sorginskaya-chp",
+  "name": "Согринская ТЭЦ"
+ },
+ {
+  "slug": "sorginskaya-chp/tenders",
+  "name": "902"
+ },
+ {
+  "slug": "atyrau-chp",
+  "name": "Атырауская ТЭЦ"
+ },
+ {
+  "slug": "atyrau-chp/tenders",
+  "name": "335"
+ },
+ {
+  "slug": "tpp-turkestan",
+  "name": "ПГУ Туркестан"
+ },
+ {
+  "slug": "semipalatinsk-hpp",
+  "name": "Семипалатинская ГЭС"
+ },
+ {
+  "slug": "semey-tpp-3",
+  "name": "Семей ТЭЦ-3"
+ },
+ {
+  "slug": "gttp-uralsk",
+  "name": "Уральская ГТЭС"
+ },
+ {
+  "slug": "gttp-uralsk/tenders",
+  "name": "111"
+ },
+ {
+  "slug": "ridder-chp",
+  "name": "Риддер ТЭЦ"
+ },
+ {
+  "slug": "lukoil-solar-pp",
+  "name": "СЭС Лукойл"
+ },
+ {
+  "slug": "zhezkazganskaya-chp",
+  "name": "Жезказганская ТЭЦ"
+ },
+ {
+  "slug": "semey-tpp-1",
+  "name": "Семей ТЭЦ-1"
+ },
+ {
+  "slug": "Shardarinskaya-HPP",
+  "name": "Шардаринская ГЭС"
+ },
+ {
+  "slug": "TPP-2-MAEK",
+  "name": "ТЭЦ-2 МАЭК"
+ },
+ {
+  "slug": "rudnenskii-chp",
+  "name": "Рудненская ТЭЦ"
+ },
+ {
+  "slug": "shymkent-solar-pp",
+  "name": "СЭС Шымкент"
+ },
+ {
+  "slug": "ekibastuz-chp",
+  "name": "Экибастузская ТЭЦ"
+ },
+ {
+  "slug": "semei-boiler",
+  "name": "Районная котельная РК-1 в г. Семей"
+ },
+ {
+  "slug": "karaganda-tpp-1",
+  "name": "Карагандинская ГРЭС-1"
+ },
+ {
+  "slug": "karaganda-tpp-2",
+  "name": "ГРЭС Топар"
+ },
+ {
+  "slug": "Almaty-CHP-1",
+  "name": "Алматинская ТЭЦ-1"
+ },
+ {
+  "slug": "balkhash-tpp",
+  "name": "Балхашская ТЭЦ"
+ }
+]

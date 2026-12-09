@@ -106,7 +106,7 @@
     return m ? `${m[3]}.${m[2]}.${m[1]}` : esc(s);
   }
   function moneyValue(s) {
-    // Цена приходит в разных форматах: «25182027.08 ₽», «3 295 421,86 ₽», «965464 ₽».
+    // Цена приходит в разных форматах: «25182027.08 ₸», «3 295 421,86 ₸», «965464 ₸».
     const raw = String(s == null ? '' : s)
       .replace(/[\u00a0\u202f\s]/g, '')
       .replace(/,/g, '.')
@@ -139,7 +139,7 @@
     const n = moneyValue(v);
     if (!n) return esc(String(v));
     const hasFraction = /[.,]\d/.test(String(v));
-    return n.toLocaleString('ru-RU', { minimumFractionDigits: hasFraction ? 2 : 0, maximumFractionDigits: 2 }) + ' ₽';
+    return n.toLocaleString('ru-RU', { minimumFractionDigits: hasFraction ? 2 : 0, maximumFractionDigits: 2 }) + ' ₸';
   }
   function badge(text, cls) { return '<span class="t-badge t-badge--' + esc(cls) + '">' + esc(text) + '</span>'; }
   function lawLabel(law) {
