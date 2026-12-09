@@ -54,6 +54,33 @@ class EV_Telegram {
 		return (string) get_option( 'ev_tg_last_error', '' );
 	}
 
+	public static function site_label( $site ) {
+		return 'energo-kz' === $site ? 'ENERGO KZ' : 'ENERGO RUS';
+	}
+
+	/** Отдельное сообщение при каждом новом заходе (сессии) на страницу. */
+	public static function site_visit( $site, $ev, $geo ) {
+		if ( ! (int) ev_options()['tg_notify_visit'] ) { return false; }
+		$geo_parts = array_filter( array(
+			trim( (string) ( $geo['country'] ?? '' ) ),
+			trim( (string) ( $geo['city'] ?? '' ) ),
+			trim( (string) ( $geo['isp'] ?? '' ) ),
+		) );
+		$geo_text = implode( ' · ', array_map( 'esc_html', $geo_parts ) );
+		$lines = array(
+			'🔵 ЗАХОД · ' . self::site_label( $site ),
+			'━━━━━━━━━━━━━━━━━━━━',
+			'🕒 ' . esc_html( (string) ( $ev['ts'] ?? '' ) ),
+			'📄 ' . esc_html( (string) ( $ev['site'] ?? $site ) ),
+			'📍 Гео: ' . $geo_text,
+			'🌐 IP: ' . esc_html( (string) ( $geo['ip'] ?? '' ) ),
+			'🖥 ' . esc_html( (string) ( $ev['device'] ?? '' ) ) . ' / ' . esc_html( (string) ( $ev['os'] ?? '' ) ) . ' / ' . esc_html( (string) ( $ev['browser'] ?? '' ) ),
+			'',
+			'===',
+		);
+		return self::send( implode( "\n", $lines ) );
+	}
+
 	public static function new_device( $device_id, $ev, $geo ) {
 		if ( ! (int) ev_options()['tg_notify_new'] ) { return false; }
 
@@ -89,7 +116,7 @@ class EV_Telegram {
 		$network_text = implode( ' · ', $net_parts );
 
 		$lines = array(
-			'🆕 НОВОЕ УСТРОЙСТВО · ENERGO',
+			'🆕 НОВОЕ УСТРОЙСТВО · ' . self::site_label( $ev['site'] ?? 'energo-rus' ),
 			'━━━━━━━━━━━━━━━━━━━━',
 			'🕒 ' . esc_html( (string) ( $ev['ts'] ?? '' ) ),
 			'📍 Гео: ' . $geo_text,
@@ -108,9 +135,12 @@ class EV_Telegram {
 
 	public static function digest( $counts, $day ) {
 		if ( ! (int) ev_options()['tg_digest'] ) { return false; }
+		$by_site = EV_Store::site_counts( $day );
 		$text = "<b>Статистика energo за $day</b>\n"
-			. 'Сессии: ' . (int) $counts['sessions'] . ' · Устройства: ' . (int) $counts['new_devices'] . "\n"
-			. 'События: ' . (int) $counts['events'] . ' · Клики: ' . (int) $counts['clicks'] . ' · Поиск: ' . (int) $counts['searches'];
+			. 'Всего: сессии ' . (int) $counts['sessions'] . ' · события ' . (int) $counts['events']
+			. ' · клики ' . (int) $counts['clicks'] . ' · поиск ' . (int) $counts['searches'] . "\n"
+			. '🇷🇺 energo-rus: сессии ' . (int) $by_site['energo-rus']['sessions'] . ' · события ' . (int) $by_site['energo-rus']['events'] . "\n"
+			. '🇰🇿 energo-kz: сессии ' . (int) $by_site['energo-kz']['sessions'] . ' · события ' . (int) $by_site['energo-kz']['events'];
 		return self::send( $text, true );
 	}
 }

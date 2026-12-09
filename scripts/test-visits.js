@@ -8,6 +8,15 @@ const ROOT = path.join(__dirname, '..');
 const js = fs.readFileSync(path.join(ROOT, 'js', 'visits.js'), 'utf8');
 const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'visits-config.json'), 'utf8'));
 const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+const kz = fs.readFileSync(path.join(ROOT, 'js', 'kz', 'visits.js'), 'utf8');
+const kzHtml = fs.readFileSync(path.join(ROOT, 'index_kz.html'), 'utf8');
+const plugin = ['wp-plugin/energo-visits/energo-visits.php',
+  'wp-plugin/energo-visits/includes/class-ev-activator.php',
+  'wp-plugin/energo-visits/includes/class-ev-inbox.php',
+  'wp-plugin/energo-visits/includes/class-ev-store.php',
+  'wp-plugin/energo-visits/includes/class-ev-telegram.php',
+  'wp-plugin/energo-visits/includes/class-ev-admin.php']
+  .map(f => fs.readFileSync(path.join(ROOT, f), 'utf8')).join('\n');
 let passed = 0;
 function test(name, fn) {
   try { fn(); console.log('ok   ' + name); passed++; }
@@ -75,6 +84,46 @@ test('собираются все нужные группы событий', () 
   assert.match(js, /utm_source/, 'нет UTM-полей');
   assert.match(js, /hasInteracted/);
   assert.match(js, /isHeadless/);
+});
+
+test('потоки разделены: energo-rus и energo-kz', () => {
+  assert.match(js, /var SITE = 'energo-rus'/);
+  assert.match(kz, /var SITE = 'energo-kz'/);
+  assert.match(js, /ev\.site = SITE/);
+  assert.match(kz, /ev\.site = SITE/);
+  assert.ok(js.includes("schema: 'energo-visits-v1', site: SITE"), 'нет метки сайта в теле запроса РФ');
+  assert.ok(kz.includes("schema: 'energo-visits-v1', site: SITE"), 'нет метки сайта в теле запроса KZ');
+  assert.match(plugin, /energo-rus/);
+  assert.match(plugin, /energo-kz/);
+  assert.match(plugin, /function site_of|function site_label/);
+});
+
+test('KZ-трекер включён только на index_kz.html и шлёт на тот же endpoint', () => {
+  assert.match(kzHtml, /<script src="js\/kz\/visits\.js\?v=/);
+  assert.match(kz, /alexsmy\.github\.io\/energo\/index_kz\.html/);
+  assert.match(kz, /if \(!PROD\) return/);
+  assert.match(kz, /data\/visits-config\.json/);
+  assert.ok(!/workers\.dev|api\.github\.com|repository_dispatch/.test(kz), 'новый канал не должен появиться');
+  assert.ok(!js.includes('index_kz'), 'РФ-клиент не должен срабатывать на KZ-странице');
+});
+
+test('заход на index_kz даёт отдельное сообщение в Telegram', () => {
+  assert.match(plugin, /tg_notify_visit/);
+  assert.match(plugin, /site_visit\(/);
+  assert.match(plugin, /new_sessions/);
+  assert.match(plugin, /ENERGO KZ|site_label/);
+  assert.match(plugin, /site VARCHAR\(24\)/);
+  assert.match(plugin, /site_counts\(/);
+  assert.match(plugin, /define\( 'EV_VERSION', '2\.3\.0' \)/);
+});
+
+test('клики по карточкам учитываются на обеих страницах', () => {
+  for (const src of [js, kz]) {
+    assert.match(src, /kind: 'org_card'/);
+    assert.match(src, /kind: 'tender_card'/);
+    assert.match(src, /kind: 'map_marker'/);
+  }
+  assert.ok(kz.includes("'energo-kz-visit-session'"), 'у KZ должна быть своя сессия');
 });
 
 if (!process.exitCode) console.log('\nПроверки логирования посещений пройдены: ' + passed);

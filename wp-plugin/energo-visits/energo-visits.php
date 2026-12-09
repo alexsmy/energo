@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Energo Visits
  * Description: Приём и отображение статистики посещений сайта energo (GitHub Pages). Работает на одном сайте WordPress: endpoint в admin-ajax.php, данные в MySQL, просмотр только в админке.
- * Version: 2.2.2
+ * Version: 2.3.0
  * Author: alexsmy
  * Text Domain: energo-visits
  */
@@ -18,7 +18,7 @@ if ( defined( 'ENERGO_VISITS_LOADED' ) ) {
 }
 define( 'ENERGO_VISITS_LOADED', true );
 
-define( 'EV_VERSION', '2.2.2' );
+define( 'EV_VERSION', '2.3.0' );
 define( 'EV_FILE', __FILE__ );
 define( 'EV_DIR', plugin_dir_path( __FILE__ ) );
 define( 'EV_URL', plugin_dir_url( __FILE__ ) );
@@ -103,6 +103,7 @@ function ev_default_options() {
 		'tg_token'        => '',
 		'tg_chat'         => '',
 		'tg_notify_new'   => 1,
+		'tg_notify_visit' => 1,
 		'tg_digest'       => 0,
 		'tg_sslverify'    => 1,
 		'show_full_ip'    => 0,

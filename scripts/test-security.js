@@ -159,8 +159,8 @@ test('CSP, антифрейминг, noindex и новый кэш-бастер',
   for (const f of ['theme-lab.html', 'header-lab.html', 'header-bg-lab.html', 'dark-header-lab.html', 'dark-stats-lab.html']) {
     assert.match(read(f), /name="robots"/, f + ': нет noindex');
   }
-  assert.match(read('index.html'), /\?v=2\.72/);
-  assert.match(read('print.html'), /\?v=2\.72/);
+  assert.match(read('index.html'), /\?v=2\.73/);
+  assert.match(read('print.html'), /\?v=2\.73/);
 });
 
 test('CSV-инъекции нейтрализуются во всех экспортах', () => {

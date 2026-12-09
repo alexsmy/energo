@@ -1,18 +1,19 @@
 # Логирование посещений
 
 Сайт развёрнут на GitHub Pages, приём событий — на WordPress «Energo Visits» 2.2.2:
-**https://nppuast.com**. Это единственный канал. Код — `wp-plugin/energo-visits/`,
+**https://nppuast.com**. Это единственный канал. Плагин — **2.3.0**. Код — `wp-plugin/energo-visits/`,
 спецификация — `docs/ENERGO_VISITS_PLUGIN.md`.
 
 ## Поток данных
 
 ```
-index.html → js/visits.js → POST admin-ajax.php?action=energo_visit
+index.html  → js/visits.js     → POST admin-ajax.php?action=energo_visit
+index_kz.html → js/kz/visits.js ┘        (поле site: energo-rus / energo-kz)
            → EV_Inbox → EV_Store → страница «Энерго · статистика»
 ```
 
-Клиент включается только на `https://alexsmy.github.io/energo/index.html`:
-локальные и IP-заходы игнорируются. Endpoint берётся из `data/visits-config.json`,
+Клиент РФ включается только на `https://alexsmy.github.io/energo/index.html`,
+KZ — только на `index_kz.html`; локальные и IP-заходы игнорируются. Endpoint берётся из `data/visits-config.json`,
 секретов в репозитории нет. Query-оверрайд endpoint удалён и запрещён тестами.
 Плашка согласия не показывается — прямое решение пользователя.
 
@@ -34,10 +35,12 @@ index.html → js/visits.js → POST admin-ajax.php?action=energo_visit
 | `search` | чипы ключевых слов и введённые запросы |
 | `link` | `tel:`, `mailto:`, скачивания, внешние ссылки |
 | `heartbeat` | раз в 60 с, пока вкладка видна |
+| `site` | `energo-rus` или `energo-kz` — у каждого события и в теле запроса |
 | Сервер | гео по `REMOTE_ADDR`, дедуп по `event_id`, срок хранения |
 
-Просмотр мини-карточек закупок и скролл событиями не являются. `deviceId` лежит
-в `localStorage`, `sessionId` — в `sessionStorage`. IP в админке маскируется.
+Просмотр мини-карточек закупок и скролл событиями не являются. `deviceId` общий
+для обеих страниц (в `localStorage`), `sessionId` у KZ отдельный — поэтому заход
+на `index_kz.html` всегда создаёт новую сессию. IP в админке маскируется.
 
 ## Настройка и доступ
 
@@ -54,12 +57,15 @@ index.html → js/visits.js → POST admin-ajax.php?action=energo_visit
 карточки устройств и сессии; детализация — внутри карточки. Есть периодический
 опрос раз в 15 с. Настройки приёма (Origin, лимиты, срок хранения, Telegram) —
 в закрытом блоке меню «Энерго · статистика». Telegram: уведомление о новом
-устройстве и ежедневная сводка; cron `ev_daily` чистит старые события.
+устройстве (с подписью `ENERGO RUS`/`ENERGO KZ`), **отдельное сообщение о каждом
+заходе на `index_kz.html`** и ежедневная сводка с разбивкой по сайтам; cron
+`ev_daily` чистит старые события.
 
 ## Проверки
 
 1. `node build.js` — `scripts/test-visits.js` входит в `ci-checks.js`.
-2. `php -l` по файлам плагина; curl-тест дедупа — в `wp-plugin/energo-visits/README.md`.
+2. `php -l` по файлам плагина (или PHP-парсер); curl-тест дедупа — в `wp-plugin/energo-visits/README.md`.
+   Ответ с новым `eid` содержит `stored:1`, повтор — `duplicates:1`.
 3. Сквозной тест: в копии клиента разрешить локальный адрес и направить конфиг
    на тестовый приёмник; продакшн-конфиг не трогать.
 4. Логику меняют в четырёх местах: клиент, плагин, документы и тесты.

@@ -17,7 +17,7 @@
   Внешние шрифты не используются.
 - При каждой публикации поднимать версию в `version.json` и кэш-бастер `?v=…` во всех
   подключениях CSS/JS в `index.html` и `print.html`; `node build.js` синхронизирует
-  `meta.version` в `js/data.js`. Сейчас версия `2.72.202611271200`, кэш-бастер `?v=2.72`.
+  `meta.version` в `js/data.js`. Сейчас версия `2.73.20261209`, кэш-бастер `?v=2.73`.
 - Сетевые git-команды и push — только по явной просьбе; push одной командой. Статус проверять
   локально. Author/committer — служебный адрес GitHub; персональный адрес автора в историю и
   файлы не возвращать.
@@ -120,7 +120,7 @@ scripts/check-release.js, scripts/ci-checks.js  проверки перед сб
 build.js               сборка JS/CSV/JSON + version.json + валидация
 .github/workflows/     tenders-update.yml, ensure-daily.yml, site-deploy.yml,
                        probe.yml
-wp-plugin/energo-visits/  плагин WordPress «Energo Visits» 2.2.2
+wp-plugin/energo-visits/  плагин WordPress «Energo Visits» 2.3.0
 docs/                  PROJECT.md, QUICKSTART.md, VISITOR_ANALYTICS.md,
                        ENERGO_VISITS_PLUGIN.md (README корневой не создавать)
 PLAN_zakupki.md, PLAN_parsing.md, PLAN_security_fixes.md  статусные заметки
@@ -175,17 +175,21 @@ PDF: `chrome --headless=new --no-pdf-header-footer --virtual-time-budget=9000
 
 ## Аналитика
 
-- Один канал: WordPress-плагин **Energo Visits** 2.2.2 на `https://nppuast.com`, код —
+- Один канал: WordPress-плагин **Energo Visits** 2.3.0 на `https://nppuast.com`, код —
   в `wp-plugin/energo-visits/`, спецификация — `docs/ENERGO_VISITS_PLUGIN.md`,
   кратко — `docs/VISITOR_ANALYTICS.md`. Старый контур удалён из репозитория.
-- Клиент `js/visits.js` работает только на главной странице сайта; локальные и IP-заходы
-  игнорируются. Endpoint берётся из `data/visits-config.json`, секретов в репозитории нет.
+- Клиент `js/visits.js` работает на `index.html`, `js/kz/visits.js` — на `index_kz.html`;
+  у каждого события метка `site` = `energo-rus` / `energo-kz`. Локальные и IP-заходы
+  игнорируются; у KZ отдельный `sessionId`, поэтому заход даёт новую сессию. Endpoint берётся из `data/visits-config.json`, секретов в репозитории нет.
 - События: `session`, `tab`, `click`, `search`, `link`. Просмотр мини-карточек и скролл
   событиями не являются. Плашка согласия сознательно не используется по решению пользователя.
 - `FormData` без предварительного запроса, таймаут 5 с, чанки ≤32 КБ, `eid`,
   очередь исходящих событий, одна активная отправка, задержка с нарастанием до 60 с.
 - Статистика — в wp-admin (`manage_options`), без публичной ссылки и без PAT.
-- При изменении логики править клиент, плагин, оба документа и оба набора тестов.
+  Уведомления: `ENERGO RUS` / `ENERGO KZ`; отдельное сообщение `🔵 ЗАХОД · ENERGO KZ`
+  при каждом заходе на `index_kz.html` (`tg_notify_visit`), суточная сводка с разбивкой.
+- При изменении логики править оба клиента, плагин (2.3.0: колонка `site`, `site_visit()`),
+  оба документа и тесты `test-visits.js`.
 
 ## Безопасность и маскировка
 

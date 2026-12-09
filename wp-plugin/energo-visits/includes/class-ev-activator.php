@@ -54,6 +54,7 @@ class EV_Activator {
 			session_id CHAR(36) NOT NULL,
 			device_id CHAR(36) NOT NULL,
 			type VARCHAR(32) NOT NULL,
+			site VARCHAR(24) NOT NULL DEFAULT 'energo-rus',
 			event_ts DATETIME NOT NULL,
 			received_at DATETIME NOT NULL,
 			page VARCHAR(512) NOT NULL DEFAULT '',
@@ -74,6 +75,7 @@ class EV_Activator {
 			KEY idx_ts (event_ts),
 			KEY idx_device (device_id),
 			KEY idx_type (type),
+			KEY idx_site (site),
 			KEY idx_tab_act (type, tab, act)
 		) $charset;";
 

@@ -390,6 +390,7 @@ class EV_Admin {
 		self::field( 'Telegram: chat_id', '<input type="text" class="regular-text" name="tg_chat" value="' . esc_attr( $o['tg_chat'] ) . '">' );
 		self::field( 'Проверять TLS Telegram', '<label><input type="checkbox" name="tg_sslverify" value="1" ' . checked( (int) $o['tg_sslverify'], 1, false ) . '> да (рекомендуется)</label>' );
 		self::field( 'Уведомлять о новых устройствах', '<label><input type="checkbox" name="tg_notify_new" value="1" ' . checked( (int) $o['tg_notify_new'], 1, false ) . '> да</label>' );
+		self::field( 'Отдельно о заходах на index_kz', '<label><input type="checkbox" name="tg_notify_visit" value="1" ' . checked( (int) $o['tg_notify_visit'], 1, false ) . '> да</label>' );
 		self::field( 'Ежедневная сводка', '<label><input type="checkbox" name="tg_digest" value="1" ' . checked( (int) $o['tg_digest'], 1, false ) . '> да</label>' );
 		self::field( 'Показывать полный IP', '<label><input type="checkbox" name="show_full_ip" value="1" ' . checked( (int) $o['show_full_ip'], 1, false ) . '> да (по умолчанию маска)</label>' );
 		self::field( 'Доверять X-Forwarded-For', '<label><input type="checkbox" name="trust_proxy" value="1" ' . checked( (int) $o['trust_proxy'], 1, false ) . '> только если перед PHP reverse proxy</label>' );
@@ -522,7 +523,7 @@ class EV_Admin {
 		$o['rate_per_minute'] = isset( $_POST['rate_per_minute'] ) ? max( 1, min( 1000, (int) $_POST['rate_per_minute'] ) ) : $o['rate_per_minute'];
 		$o['new_devices_per_minute'] = isset( $_POST['new_devices_per_minute'] ) ? max( 0, min( 100, (int) $_POST['new_devices_per_minute'] ) ) : $o['new_devices_per_minute'];
 		$o['retention_days'] = isset( $_POST['retention_days'] ) ? max( 1, min( 3650, (int) $_POST['retention_days'] ) ) : $o['retention_days'];
-		foreach ( array( 'geo_enabled','tg_notify_new','tg_digest','tg_sslverify','show_full_ip','trust_proxy' ) as $k ) { $o[ $k ] = isset( $_POST[ $k ] ) ? 1 : 0; }
+		foreach ( array( 'geo_enabled','tg_notify_new','tg_notify_visit','tg_digest','tg_sslverify','show_full_ip','trust_proxy' ) as $k ) { $o[ $k ] = isset( $_POST[ $k ] ) ? 1 : 0; }
 		$o['tg_chat'] = isset( $_POST['tg_chat'] ) ? sanitize_text_field( wp_unslash( $_POST['tg_chat'] ) ) : $o['tg_chat'];
 		if ( ! empty( $_POST['tg_token'] ) ) { $o['tg_token'] = sanitize_text_field( wp_unslash( $_POST['tg_token'] ) ); }
 		update_option( 'ev_settings', $o );

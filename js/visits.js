@@ -21,6 +21,7 @@
   var flushing = false;
   var flushAgain = false;
   var outboxKey = 'energo-visit-outbox';
+  var SITE = 'energo-rus';
   var MAX_CHUNK_BYTES = 32 * 1024;
   var sessionId = readStore(sessionStorage, 'energo-visit-session') || uuid();
   var deviceId = readStore(localStorage, 'energo-visit-device') || uuid();
@@ -100,6 +101,7 @@
     if (!enabled) return;
     var ev = data || {};
     ev.type = type;
+    ev.site = SITE;
     ev.ts = now();
     ev.eid = uuid();
     ev.sessionId = sessionId;
@@ -173,7 +175,7 @@
         try {
           var fd = new FormData();
           fd.append('payload', JSON.stringify({
-            schema: 'energo-visits-v1', page: location.href, sentAt: now(), events: chunks[b]
+            schema: 'energo-visits-v1', site: SITE, page: location.href, sentAt: now(), events: chunks[b]
           }));
           navigator.sendBeacon(endpoint, fd);
         } catch (e) {}
@@ -199,7 +201,7 @@
         return;
       }
       var part = chunks[i];
-      var body = JSON.stringify({ schema: 'energo-visits-v1', page: location.href, sentAt: now(), events: part });
+      var body = JSON.stringify({ schema: 'energo-visits-v1', site: SITE, page: location.href, sentAt: now(), events: part });
       sendOnce(endpoint, body).then(function () {
         var ids = {};
         for (var k = 0; k < part.length; k++) ids[part[k].eid] = 1;

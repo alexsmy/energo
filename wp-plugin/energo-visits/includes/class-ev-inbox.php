@@ -42,6 +42,27 @@ class EV_Inbox {
 		if ( count( $devices ) ) {
 			set_transient( $notify_key, $used + count( $devices ), 2 * MINUTE_IN_SECONDS );
 		}
+		// Отдельные сообщения о заходах: тоже с собственной квотой, чтобы
+		// массовые поддельные сессии не завалили Telegram.
+		$visit_key = 'ev_sitevisit_' . gmdate( 'YmdHi' );
+		$visit_used = (int) get_transient( $visit_key );
+		$sessions = array_slice( (array) ( $result['new_sessions'] ?? array() ), 0, max( 0, $notify_cap - $visit_used ) );
+		if ( count( $sessions ) ) {
+			set_transient( $visit_key, $visit_used + count( $sessions ), 2 * MINUTE_IN_SECONDS );
+		}
+		foreach ( $sessions as $session_id ) {
+			foreach ( $payload['events'] as $ev ) {
+				if ( 'session' === ( $ev['type'] ?? '' ) && ( $ev['sessionId'] ?? '' ) === $session_id ) {
+					// РФ-страница сохраняет прежнее уведомление «новое устройство»;
+					// отдельное сообщение о заходе — только для index_kz.
+					if ( 'energo-kz' === EV_Store::site_of( $ev, $payload ) ) {
+						EV_Telegram::site_visit( 'energo-kz', $ev, $geo );
+					}
+					break;
+				}
+			}
+		}
+
 		foreach ( $devices as $device_id ) {
 			foreach ( $payload['events'] as $ev ) {
 				if ( 'session' === ( $ev['type'] ?? '' ) && ( $ev['deviceId'] ?? '' ) === $device_id ) {
@@ -76,7 +97,7 @@ class EV_Inbox {
 
 	/* Поля событий, которые приходят из js/visits.js. Всё остальное
 	 * отбрасывается: публичный endpoint не должен хранить произвольный JSON. */
-	private static $base_keys = array( 'type', 'ts', 'eid', 'sessionId', 'deviceId', 'tab' );
+	private static $base_keys = array( 'type', 'ts', 'eid', 'sessionId', 'deviceId', 'tab', 'site' );
 	private static $type_keys = array(
 		'session'     => array( 'userAgent', 'browser', 'os', 'device', 'screen', 'network', 'language', 'timezoneOffset', 'referrer', 'utm', 'hasInteracted', 'isHeadless' ),
 		'fingerprint' => array( 'hardId' ),
@@ -90,7 +111,7 @@ class EV_Inbox {
 		'query' => 512, 'href' => 512, 'userAgent' => 512, 'referrer' => 512,
 		'label' => 256, 'id' => 128, 'hardId' => 128, 'type' => 32, 'ts' => 40,
 		'sessionId' => 128, 'deviceId' => 128, 'eid' => 64, 'tab' => 64,
-		'kind' => 64, 'source' => 64, 'field' => 64, 'action' => 64,
+		'kind' => 64, 'source' => 64, 'field' => 64, 'action' => 64, 'site' => 24,
 		'browser' => 64, 'os' => 64, 'device' => 64, 'language' => 64,
 	);
 
@@ -118,6 +139,7 @@ class EV_Inbox {
 		if ( ! is_array( $payload ) ) { return null; }
 		$out = $payload;
 		$out['page'] = self::clean_value( 'page', $payload['page'] ?? '', 0 );
+		$out['site'] = EV_Store::site_of( array(), $payload );
 		$clean_events = array();
 		foreach ( (array) ( $payload['events'] ?? array() ) as $ev ) {
 			if ( ! is_array( $ev ) ) { return null; }
@@ -130,6 +152,7 @@ class EV_Inbox {
 			foreach ( array( 'type', 'ts', 'sessionId', 'deviceId' ) as $required ) {
 				if ( ! isset( $item[ $required ] ) || '' === $item[ $required ] ) { return null; }
 			}
+			$item['site'] = EV_Store::site_of( $item, $out );
 			$clean_events[] = $item;
 		}
 		$out['events'] = $clean_events;

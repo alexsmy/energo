@@ -27,6 +27,7 @@ class EV_Store {
 		$stored = 0;
 		$duplicates = 0;
 		$new_devices = array();
+		$new_sessions = array();
 
 		foreach ( $payload['events'] as $ev ) {
 			$session_id = substr( (string) ( $ev['sessionId'] ?? '' ), 0, 36 );
@@ -44,6 +45,7 @@ class EV_Store {
 			$event_ts = self::to_utc( $ev['ts'] ?? '' );
 			$json = wp_json_encode( $ev );
 			$page = substr( (string) ( $payload['page'] ?? '' ), 0, 512 );
+			$site = self::site_of( $ev, $payload );
 			$tab = substr( (string) ( $ev['tab'] ?? '' ), 0, 64 );
 			$act = substr( (string) ( $ev['action'] ?? $ev['kind'] ?? '' ), 0, 32 );
 			$seconds = isset( $ev['seconds'] ) ? (float) $ev['seconds'] : 0;
@@ -53,10 +55,10 @@ class EV_Store {
 
 			$sql = $wpdb->prepare(
 				"INSERT IGNORE INTO $events_table
-				(event_id, session_id, device_id, type, event_ts, received_at, page, payload, ip, country, city, isp, is_vpn,
+				(event_id, session_id, device_id, type, site, event_ts, received_at, page, payload, ip, country, city, isp, is_vpn,
 				 tab, act, seconds, max_scroll, seen_pct, is_headless)
-				VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %d, %s, %s, %f, %f, %f, %d)",
-				$event_id, $session_id, $device_id, $type, $event_ts, self::now_utc(), $page, $json,
+				VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %d, %s, %s, %f, %f, %f, %d)",
+				$event_id, $session_id, $device_id, $type, $site, $event_ts, self::now_utc(), $page, $json,
 				$ip, $geo['country'], $geo['city'], $geo['isp'], (int) $geo['is_vpn'],
 				$tab, $act, $seconds, $max_scroll, $seen_pct, $is_headless
 			);
@@ -68,6 +70,7 @@ class EV_Store {
 				continue;
 			}
 			$stored++;
+			if ( 'session' === $type ) { $new_sessions[] = $session_id; }
 			self::upsert_session( $session_id, $device_id, $type, $event_ts, $ev, $geo );
 
 			if ( 'session' === $type ) {
@@ -91,7 +94,16 @@ class EV_Store {
 			'stored'      => $stored,
 			'duplicates'  => $duplicates,
 			'new_devices' => array_values( array_unique( $new_devices ) ),
+			'new_sessions' => array_values( array_unique( $new_sessions ) ),
 		);
+	}
+
+	/** Разделение потоков: energo-rus (index.html) и energo-kz (index_kz.html). */
+	public static function site_of( $ev, $payload ) {
+		$site = strtolower( trim( (string) ( $ev['site'] ?? $payload['site'] ?? '' ) ) );
+		if ( in_array( $site, array( 'energo-rus', 'energo-kz' ), true ) ) { return $site; }
+		$page = strtolower( (string) ( $payload['page'] ?? '' ) );
+		return false !== strpos( $page, 'index_kz' ) ? 'energo-kz' : 'energo-rus';
 	}
 
 	private static function upsert_device( $device_id, $ev, $geo, $ip, $event_ts ) {
@@ -332,6 +344,30 @@ class EV_Store {
 		}
 		$devices = self::prefix() . 'devices';
 		$out['devices'] = (int) $wpdb->get_var( $wpdb->prepare( "SELECT COUNT(*) FROM $devices WHERE last_seen >= %s", $since ) );
+		return $out;
+	}
+
+	/** Сводка по сайтам за день для Telegram и админки. */
+	public static function site_counts( $day ) {
+		global $wpdb;
+		$events = self::prefix() . 'events';
+		$start = $day . ' 00:00:00';
+		$end = gmdate( 'Y-m-d H:i:s', strtotime( $day . ' +1 day' ) );
+		$rows = $wpdb->get_results( $wpdb->prepare(
+			"SELECT site, COUNT(*) AS n, COUNT(DISTINCT session_id) AS sessions FROM $events WHERE event_ts >= %s AND event_ts < %s GROUP BY site",
+			$start, $end
+		) );
+		$out = array(
+			'energo-rus' => array( 'events' => 0, 'sessions' => 0 ),
+			'energo-kz'  => array( 'events' => 0, 'sessions' => 0 ),
+		);
+		foreach ( (array) $rows as $row ) {
+			$site = (string) $row->site;
+			if ( isset( $out[ $site ] ) ) {
+				$out[ $site ]['events'] = (int) $row->n;
+				$out[ $site ]['sessions'] = (int) $row->sessions;
+			}
+		}
 		return $out;
 	}
 
