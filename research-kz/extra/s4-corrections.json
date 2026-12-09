@@ -1,0 +1,13 @@
+{
+  "entities": [
+    {"id":"H-ERG","_override":["site"],"site":"https://erg.kz"},
+    {"id":"H-KTZh","_override":["ceo","phone","email","address"],
+     "ceo":"Отыншиев Елжас Муратович (Председатель Правления)",
+     "phone":"+7 (7172) 60-37-23; +7 (7172) 60-42-29",
+     "email":"kense@railways.kz",
+     "address":"010000, г. Астана, ул. Динмухамеда Кунаева, 6"},
+    {"id":"H-KAZMYSMYS","_override":["full"],
+     "full":"АО «Корпорация Казахмыс» (Kazakhmys Corporation)",
+     "notes":"Офис в Караганде: ул. Абая, 12, каб. 102; закупки: purchase@kazakhmys.com."}
+  ]
+}

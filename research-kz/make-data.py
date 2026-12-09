@@ -403,7 +403,7 @@ for extra_path in sorted(glob.glob(os.path.join(EXTRA, '*.json'))):
         if rec.get('kind') == 'plant':
             name = rec.get('name', '')
             typ = rec.get('type', '')
-            if typ not in ('ГРЭС', 'ТЭЦ', 'ГЭС', 'ТЭС'):
+            if typ in ('', 'генерация'):
                 typ = ('ГЭС' if 'ГЭС' in name else 'ГРЭС' if 'ГРЭС' in name
                        else 'ТЭЦ' if 'ТЭЦ' in name else 'ТЭС')
             src = rec.get('sources') or ['S4']
@@ -422,6 +422,12 @@ for extra_path in sorted(glob.glob(os.path.join(EXTRA, '*.json'))):
         fields = {k: v for k, v in rec.items() if k in F and v not in (None, '', [])}
         if isinstance(fields.get('sources'), list):
             fields['sources'] = ';'.join(fields['sources'])
+        # Обязательные поля карточки: если площадка не подтверждена, честно
+        # оставляем общий код KZ и «не подтверждены» вместо пустых строк.
+        fields.setdefault('method', U)
+        if not fields.get('etp'):
+            fields['etp'] = 'KZ'
+        overrides = set(rec.get('_override') or [])
         old = entity_by_id.get(rid)
         if old is None:
             row = E(**fields)
@@ -429,7 +435,9 @@ for extra_path in sorted(glob.glob(os.path.join(EXTRA, '*.json'))):
             entity_by_id[rid] = row
         else:
             for key, value in fields.items():
-                if key == 'notes':
+                if key in overrides:
+                    old[key] = value
+                elif key == 'notes':
                     old[key] = merge_text(old.get(key), value)
                 elif not old.get(key) or old.get(key) == U:
                     old[key] = value

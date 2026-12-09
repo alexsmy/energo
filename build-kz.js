@@ -175,7 +175,8 @@ const GEO = require('./data/kz/geo.js');
       if (it.kind === 'plant' && par && par.lat != null) { lat = par.lat; lon = par.lon; city = par.city; }
     }
     if (lat == null) {
-      city = city || GEO.STATION_CITY[it.name] || GEO.REGION_CITY[it.region] || '';
+      city = city || GEO.STATION_CITY[it.name]
+        || (GEO.CITY[it.region] ? it.region : GEO.REGION_CITY[it.region] || '');
       const c = GEO.CITY[city] || GEO.CITY[GEO.REGION_CITY[it.region]];
       if (c) { lat = c[0]; lon = c[1]; }
     }

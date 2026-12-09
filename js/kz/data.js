@@ -8,17 +8,17 @@ window.KZ_REGISTRY = {
   "disclaimer": ""
  },
  "stats": {
-  "total": 80,
+  "total": 93,
   "holdings": 10,
-  "companies": 48,
-  "plants": 22,
+  "companies": 57,
+  "plants": 26,
   "repair": 11,
   "oem": 3,
-  "high": 41,
-  "medium": 39,
+  "high": 51,
+  "medium": 42,
   "low": 0,
-  "regions": 16,
-  "geo": 78
+  "regions": 19,
+  "geo": 88
  },
  "etps": [
   {
@@ -233,7 +233,7 @@ window.KZ_REGISTRY = {
    "parent": "",
    "kind": "holding",
    "name": "Казахмыс",
-   "full": "АО «Казахмыс» (Kazakhmys Corporation)",
+   "full": "АО «Корпорация Казахмыс» (Kazakhmys Corporation)",
    "type": "холдинг",
    "activity": "Горно-металлургический холдинг; собственная генерация (Карагандинская ГРЭС-2, Жезказганская и Балхашская ТЭЦ)",
    "region": "Улытауская область",
@@ -259,7 +259,7 @@ window.KZ_REGISTRY = {
    "sources": [
     "https://www.kazakhmys.kz/"
    ],
-   "notes": "Горно-металлургическая группа с собственной энергетикой в Карагандинском, Жезказганском и Балхашском регионах. Карагандинская ГРЭС-2 (743 МВт) — крупнейшее генерирующее предприятие группы; избыток энергии продаётся на оптовом рынке. Заказчик капитальных ремонтов и модернизации турбоагрегатов. Штаб-квартира в Жезказгане (Улытауская область). С 2018 г. Топарская ГРЭС выведена в отдельное юрлицо «Топарская ГРЭС» (по истории на сайте). ОПФ (АО/ТОО) требует сверки.",
+   "notes": "Горно-металлургическая группа с собственной энергетикой в Карагандинском, Жезказганском и Балхашском регионах. Карагандинская ГРЭС-2 (743 МВт) — крупнейшее генерирующее предприятие группы; избыток энергии продаётся на оптовом рынке. Заказчик капитальных ремонтов и модернизации турбоагрегатов. Штаб-квартира в Жезказгане (Улытауская область). С 2018 г. Топарская ГРЭС выведена в отдельное юрлицо «Топарская ГРЭС» (по истории на сайте). ОПФ (АО/ТОО) требует сверки. Офис в Караганде: ул. Абая, 12, каб. 102; закупки: purchase@kazakhmys.com.",
    "chiefEngineer": "",
    "chiefDesigner": "",
    "procContact": "",
@@ -286,7 +286,7 @@ window.KZ_REGISTRY = {
    "address": "не подтверждены",
    "phone": "не подтверждены",
    "email": "не подтверждены",
-   "site": "https://eurasianresources.com",
+   "site": "https://erg.kz",
    "procUrl": "не подтверждены",
    "inn": "не подтверждены",
    "kpp": "не подтверждены",
@@ -329,15 +329,15 @@ window.KZ_REGISTRY = {
    "type": "холдинг",
    "activity": "Железнодорожные перевозки; эксплуатация и ремонт магистральной сети, локомотивов и инфраструктуры",
    "region": "Астана",
-   "address": "не подтверждены",
-   "phone": "не подтверждены",
-   "email": "не подтверждены",
+   "address": "010000, г. Астана, ул. Динмухамеда Кунаева, 6",
+   "phone": "+7 (7172) 60-37-23; +7 (7172) 60-42-29",
+   "email": "kense@railways.kz",
    "site": "https://www.railways.kz",
    "procUrl": "не подтверждены",
    "inn": "не подтверждены",
    "kpp": "не подтверждены",
    "ogrn": "не подтверждены",
-   "ceo": "не подтверждены",
+   "ceo": "Отыншиев Елжас Муратович (Председатель Правления)",
    "contact": "",
    "method": "Единая система закупок КТЖ; госзакупки РК",
    "etp": [
@@ -907,8 +907,8 @@ window.KZ_REGISTRY = {
    "holdingName": "Казахстан Инжиниринг",
    "depth": 1,
    "inherited": {},
-   "lat": 43.2458,
-   "lon": 76.8786,
+   "lat": 43.2059,
+   "lon": 76.8892,
    "city": "Алматы"
   },
   {
@@ -1364,8 +1364,8 @@ window.KZ_REGISTRY = {
    "holdingName": "Самрук-Энерго",
    "depth": 1,
    "inherited": {},
-   "lat": 51.1544,
-   "lon": 71.4102,
+   "lat": 51.163,
+   "lon": 71.4931,
    "city": "Астана"
   },
   {
@@ -1411,8 +1411,8 @@ window.KZ_REGISTRY = {
    "holdingName": "Самрук-Энерго",
    "depth": 1,
    "inherited": {},
-   "lat": 43.2168,
-   "lon": 76.8069,
+   "lat": 43.251,
+   "lon": 76.8395,
    "city": "Алматы"
   },
   {
@@ -1923,8 +1923,8 @@ window.KZ_REGISTRY = {
    "holdingName": "Самрук-Энерго",
    "depth": 1,
    "inherited": {},
-   "lat": 43.2059,
-   "lon": 76.8892,
+   "lat": 43.1954,
+   "lon": 76.8305,
    "city": "Алматы"
   },
   {
@@ -2016,8 +2016,8 @@ window.KZ_REGISTRY = {
    "holdingName": "Самрук-Энерго",
    "depth": 1,
    "inherited": {},
-   "lat": 49.9689,
-   "lon": 82.5764,
+   "lat": 49.9724,
+   "lon": 82.637,
    "city": "Усть-Каменогорск"
   },
   {
@@ -2179,7 +2179,7 @@ window.KZ_REGISTRY = {
    "contact": "",
    "method": "не подтверждены",
    "etp": [
-    "SK"
+    "KZ"
    ],
    "tech": "gas",
    "capacity": "",
@@ -2200,8 +2200,7 @@ window.KZ_REGISTRY = {
    "holdingName": "QazaqGaz",
    "depth": 1,
    "inherited": {
-    "procUrl": "H-QAZAQGAZ",
-    "etp": "H-QAZAQGAZ"
+    "procUrl": "H-QAZAQGAZ"
    },
    "lat": null,
    "lon": null,
@@ -2228,7 +2227,7 @@ window.KZ_REGISTRY = {
    "contact": "",
    "method": "не подтверждены",
    "etp": [
-    "SK"
+    "KZ"
    ],
    "tech": "gas",
    "capacity": "",
@@ -2249,11 +2248,10 @@ window.KZ_REGISTRY = {
    "holdingName": "QazaqGaz",
    "depth": 1,
    "inherited": {
-    "procUrl": "H-QAZAQGAZ",
-    "etp": "H-QAZAQGAZ"
+    "procUrl": "H-QAZAQGAZ"
    },
-   "lat": 51.163,
-   "lon": 71.4931,
+   "lat": 51.1939,
+   "lon": 71.4232,
    "city": "Астана"
   },
   {
@@ -2277,7 +2275,7 @@ window.KZ_REGISTRY = {
    "contact": "",
    "method": "не подтверждены",
    "etp": [
-    "SK"
+    "KZ"
    ],
    "tech": "gas",
    "capacity": "",
@@ -2298,11 +2296,10 @@ window.KZ_REGISTRY = {
    "holdingName": "QazaqGaz",
    "depth": 1,
    "inherited": {
-    "procUrl": "H-QAZAQGAZ",
-    "etp": "H-QAZAQGAZ"
+    "procUrl": "H-QAZAQGAZ"
    },
-   "lat": 43.251,
-   "lon": 76.8395,
+   "lat": 43.2323,
+   "lon": 76.8935,
    "city": "Алматы"
   },
   {
@@ -2326,7 +2323,7 @@ window.KZ_REGISTRY = {
    "contact": "",
    "method": "не подтверждены",
    "etp": [
-    "SK"
+    "KZ"
    ],
    "tech": "gas",
    "capacity": "",
@@ -2347,8 +2344,7 @@ window.KZ_REGISTRY = {
    "holdingName": "QazaqGaz",
    "depth": 1,
    "inherited": {
-    "procUrl": "H-QAZAQGAZ",
-    "etp": "H-QAZAQGAZ"
+    "procUrl": "H-QAZAQGAZ"
    },
    "lat": null,
    "lon": null,
@@ -2386,7 +2382,7 @@ window.KZ_REGISTRY = {
     "https://www.kmg.kz/ru/sustainable-development/corporate-governance/management-board/",
     "https://www.kmg.kz/ru/company/business-lines/"
    ],
-   "notes": "Национальный оператор нефтегазовой отрасли. 43 компании, 52 035 работников, 14 регионов присутствия; 26% добычи нефти РК, 55% транспортировки, 80% переработки (сайт КМГ, 2025–2026). Крупные ассоциированные компании: Тенгизшевройл (20%), КПО (10%), NCOC (16,88%), КТК (20,75%). В группе также KMG Systems and Services, KMG Drilling&Services, Oil Services Company, KPI (49,5%).",
+   "notes": "Национальный оператор нефтегазовой отрасли. 43 компании, 52 035 работников, 14 регионов присутствия; 26% добычи нефти РК, 55% транспортировки, 80% переработки (сайт КМГ, 2025–2026). Крупные ассоциированные компании: Тенгизшевройл (20%), КПО (10%), NCOC (16,88%), КТК (20,75%). В группе также KMG Systems and Services, KMG Drilling&Services, Oil Services Company, KPI (49,5%). Национальный оператор нефтегазовой отрасли. На kmg.kz указаны морская транспортировка нефти КМГ 10,7 млн т/год, морские сервисные активы KMG Systems & Services и СПБУ Satti. Отдельное судоходное юрлицо (флот) в рамках лимита загрузок не подтверждено.",
    "chiefEngineer": "",
    "chiefDesigner": "",
    "procContact": "",
@@ -2422,7 +2418,7 @@ window.KZ_REGISTRY = {
    "contact": "",
    "method": "не подтверждены",
    "etp": [
-    "SK"
+    "KZ"
    ],
    "tech": "oil;gas",
    "capacity": "",
@@ -2442,8 +2438,7 @@ window.KZ_REGISTRY = {
    "holdingName": "КазМунайГаз",
    "depth": 1,
    "inherited": {
-    "procUrl": "H-KMG",
-    "etp": "H-KMG"
+    "procUrl": "H-KMG"
    },
    "lat": 43.6735,
    "lon": 51.139,
@@ -2470,7 +2465,7 @@ window.KZ_REGISTRY = {
    "contact": "",
    "method": "не подтверждены",
    "etp": [
-    "SK"
+    "KZ"
    ],
    "tech": "oil;gas",
    "capacity": "",
@@ -2490,8 +2485,7 @@ window.KZ_REGISTRY = {
    "holdingName": "КазМунайГаз",
    "depth": 1,
    "inherited": {
-    "procUrl": "H-KMG",
-    "etp": "H-KMG"
+    "procUrl": "H-KMG"
    },
    "lat": 47.0646,
    "lon": 51.9273,
@@ -2518,7 +2512,7 @@ window.KZ_REGISTRY = {
    "contact": "",
    "method": "не подтверждены",
    "etp": [
-    "SK"
+    "KZ"
    ],
    "tech": "oil;gas",
    "capacity": "",
@@ -2538,8 +2532,7 @@ window.KZ_REGISTRY = {
    "holdingName": "КазМунайГаз",
    "depth": 1,
    "inherited": {
-    "procUrl": "H-KMG",
-    "etp": "H-KMG"
+    "procUrl": "H-KMG"
    },
    "lat": 43.6233,
    "lon": 51.1761,
@@ -2566,7 +2559,7 @@ window.KZ_REGISTRY = {
    "contact": "",
    "method": "не подтверждены",
    "etp": [
-    "SK"
+    "KZ"
    ],
    "tech": "oil;gas",
    "capacity": "",
@@ -2586,8 +2579,7 @@ window.KZ_REGISTRY = {
    "holdingName": "КазМунайГаз",
    "depth": 1,
    "inherited": {
-    "procUrl": "H-KMG",
-    "etp": "H-KMG"
+    "procUrl": "H-KMG"
    },
    "lat": 43.677,
    "lon": 51.1996,
@@ -2614,7 +2606,7 @@ window.KZ_REGISTRY = {
    "contact": "",
    "method": "не подтверждены",
    "etp": [
-    "SK"
+    "KZ"
    ],
    "tech": "oil",
    "capacity": "17,52 млн т/год (Атырау–Самара); 5,2 млн т/год (порт Актау)",
@@ -2634,11 +2626,10 @@ window.KZ_REGISTRY = {
    "holdingName": "КазМунайГаз",
    "depth": 1,
    "inherited": {
-    "procUrl": "H-KMG",
-    "etp": "H-KMG"
+    "procUrl": "H-KMG"
    },
-   "lat": 51.1939,
-   "lon": 71.4232,
+   "lat": 51.1396,
+   "lon": 71.4433,
    "city": "Астана"
   },
   {
@@ -2662,7 +2653,7 @@ window.KZ_REGISTRY = {
    "contact": "",
    "method": "не подтверждены",
    "etp": [
-    "SK"
+    "KZ"
    ],
    "tech": "oil;gas",
    "capacity": "",
@@ -2684,8 +2675,7 @@ window.KZ_REGISTRY = {
    "holdingName": "КазМунайГаз",
    "depth": 1,
    "inherited": {
-    "procUrl": "H-KMG",
-    "etp": "H-KMG"
+    "procUrl": "H-KMG"
    },
    "lat": 47.1183,
    "lon": 51.9508,
@@ -2712,7 +2702,7 @@ window.KZ_REGISTRY = {
    "contact": "",
    "method": "Собственные закупки (раздел «Поставщикам» на официальном сайте)",
    "etp": [
-    "SK"
+    "KZ"
    ],
    "tech": "oil;gas",
    "capacity": "",
@@ -2734,8 +2724,7 @@ window.KZ_REGISTRY = {
    "holdingName": "КазМунайГаз",
    "depth": 1,
    "inherited": {
-    "procUrl": "H-KMG",
-    "etp": "H-KMG"
+    "procUrl": "H-KMG"
    },
    "lat": 51.23,
    "lon": 51.92,
@@ -2762,7 +2751,7 @@ window.KZ_REGISTRY = {
    "contact": "",
    "method": "не подтверждены",
    "etp": [
-    "SK"
+    "KZ"
    ],
    "tech": "oil",
    "capacity": "67 млн т/год",
@@ -2782,12 +2771,426 @@ window.KZ_REGISTRY = {
    "holdingName": "КазМунайГаз",
    "depth": 1,
    "inherited": {
-    "procUrl": "H-KMG",
-    "etp": "H-KMG"
+    "procUrl": "H-KMG"
    },
    "lat": 47.0893,
    "lon": 51.8791,
    "city": "Атырау"
+  },
+  {
+   "id": "C-KZCR",
+   "parent": "H-ERG",
+   "kind": "company",
+   "name": "Казхром",
+   "full": "АО «Транснациональная компания «Казхром»»",
+   "type": "горнодобыча и металлургия",
+   "activity": "Добыча и обогащение хромовой и марганцевой руды; производство феррохрома, ферросиликомарганца, ферросилиция",
+   "region": "Актобе",
+   "address": "030008, г. Актобе, ул. М. Маметовой, 4а",
+   "phone": "(7132) 97 33 88",
+   "email": "kaseinfo@erg.kz",
+   "site": "https://www.kazchrome.com",
+   "procUrl": "не подтверждены",
+   "inn": "не подтверждены",
+   "kpp": "не подтверждены",
+   "ogrn": "не подтверждены",
+   "ceo": "Мухаметкалиев Береке Сагатович (Генеральный директор)",
+   "contact": "",
+   "method": "не подтверждены",
+   "etp": [
+    "KZ"
+   ],
+   "tech": "",
+   "capacity": "",
+   "status": "действует",
+   "conf": "high",
+   "sources": [
+    "https://www.kazchrome.com/",
+    "https://kase.kz/ru/issuers/KZCR/"
+   ],
+   "notes": "В составе одного юрлица: Донской ГОК (Хромтау), Актюбинский завод ферросплавов (Актобе), Аксуский завод ферросплавов (Аксу), рудоуправление «Казмарганец» (Караганда) — это подразделения, а не отдельные организации.",
+   "chiefEngineer": "",
+   "chiefDesigner": "",
+   "procContact": "",
+   "procPhone": "",
+   "procEmail": "",
+   "path": "ERG → Казхром",
+   "holdingId": "H-ERG",
+   "holdingName": "ERG",
+   "depth": 1,
+   "inherited": {
+    "procUrl": "H-ERG"
+   },
+   "lat": 50.2501,
+   "lon": 57.1639,
+   "city": "Актобе"
+  },
+  {
+   "id": "C-ATEC",
+   "parent": "",
+   "kind": "company",
+   "name": "AltynEx Company",
+   "full": "АО «AltynEx Company»",
+   "type": "горная добыча",
+   "activity": "Добыча и переработка полезных ископаемых (золотосодержащие руды)",
+   "region": "Актюбинская область",
+   "address": "030713, Актюбинская обл., Мугалжарский р-н, Кайындинский сельский округ, с. Алтынды, ул. Астана, 21",
+   "phone": "(7132) 90 50 82",
+   "email": "info@altynex.com",
+   "site": "https://www.altynex.com",
+   "procUrl": "",
+   "inn": "не подтверждены",
+   "kpp": "не подтверждены",
+   "ogrn": "не подтверждены",
+   "ceo": "Алимова Юлия Сергеевна (Председатель Правления)",
+   "contact": "",
+   "method": "не подтверждены",
+   "etp": [
+    "KZ"
+   ],
+   "tech": "",
+   "capacity": "",
+   "status": "действует",
+   "conf": "high",
+   "sources": [
+    "https://kase.kz/ru/issuers/ATEC/"
+   ],
+   "notes": "Акции обращаются на KASE (ATEC).",
+   "chiefEngineer": "",
+   "chiefDesigner": "",
+   "procContact": "",
+   "procPhone": "",
+   "procEmail": "",
+   "path": "AltynEx Company",
+   "holdingId": "C-ATEC",
+   "holdingName": "AltynEx Company",
+   "depth": 0,
+   "inherited": {},
+   "lat": 50.28,
+   "lon": 57.16,
+   "city": "Актобе"
+  },
+  {
+   "id": "C-SHZN",
+   "parent": "",
+   "kind": "company",
+   "name": "ШалкияЦинк",
+   "full": "АО «ШалкияЦинк ЛТД»",
+   "type": "горная добыча",
+   "activity": "Добыча полиметаллических руд",
+   "region": "Кызылординская область",
+   "address": "120302, Кызылординская обл., Жанакорганский р-н, п. Шалкия, ул. Мустафа Шокай, 32",
+   "phone": "(7243) 57 91 07; (727) 311 06 24",
+   "email": "info@zinc.kz",
+   "site": "https://www.zinc.kz",
+   "procUrl": "",
+   "inn": "не подтверждены",
+   "kpp": "не подтверждены",
+   "ogrn": "не подтверждены",
+   "ceo": "Тлеулин Аскар Сагатович (Генеральный директор)",
+   "contact": "",
+   "method": "не подтверждены",
+   "etp": [
+    "KZ"
+   ],
+   "tech": "",
+   "capacity": "",
+   "status": "действует",
+   "conf": "high",
+   "sources": [
+    "https://kase.kz/ru/issuers/SHZN/"
+   ],
+   "notes": "Акции обращаются на KASE (SHZN).",
+   "chiefEngineer": "",
+   "chiefDesigner": "",
+   "procContact": "",
+   "procPhone": "",
+   "procEmail": "",
+   "path": "ШалкияЦинк",
+   "holdingId": "C-SHZN",
+   "holdingName": "ШалкияЦинк",
+   "depth": 0,
+   "inherited": {},
+   "lat": 44.85,
+   "lon": 65.51,
+   "city": "Кызылорда"
+  },
+  {
+   "id": "C-ALMS",
+   "parent": "",
+   "kind": "company",
+   "name": "Алтыналмас",
+   "full": "АО «АК Алтыналмас»",
+   "type": "горная добыча",
+   "activity": "Добыча и переработка золотосодержащих руд",
+   "region": "Алматы",
+   "address": "г. Алматы, БЦ Venus, ул. Елебекова, 10/1",
+   "phone": "+7 (727) 350-02-00",
+   "email": "info@altynalmas.kz",
+   "site": "https://altynalmas.kz",
+   "procUrl": "https://altynalmas.kz/contact-us",
+   "inn": "не подтверждены",
+   "kpp": "не подтверждены",
+   "ogrn": "не подтверждены",
+   "ceo": "не подтверждены",
+   "contact": "",
+   "method": "не подтверждены",
+   "etp": [
+    "KZ"
+   ],
+   "tech": "",
+   "capacity": "",
+   "status": "действует",
+   "conf": "high",
+   "sources": [
+    "https://altynalmas.kz/contacts",
+    "https://kase.kz/ru/issuers/"
+   ],
+   "notes": "Акции обращаются на KASE (ALMS). Контакт для закупа: Tender@altynalmas.kz; комплаенс-горячая линия 8 800 080 20 37.",
+   "chiefEngineer": "",
+   "chiefDesigner": "",
+   "procContact": "",
+   "procPhone": "",
+   "procEmail": "",
+   "path": "Алтыналмас",
+   "holdingId": "C-ALMS",
+   "holdingName": "Алтыналмас",
+   "depth": 0,
+   "inherited": {},
+   "lat": 43.2458,
+   "lon": 76.8786,
+   "city": "Алматы"
+  },
+  {
+   "id": "C-DTJL",
+   "parent": "",
+   "kind": "company",
+   "name": "Dosjan temir joly",
+   "full": "АО «Dosjan temir joly»",
+   "type": "железнодорожная инфраструктура",
+   "activity": "Реализация проекта строительства и эксплуатации железнодорожной линии «станция Шар — г. Усть-Каменогорск»",
+   "region": "Астана",
+   "address": "Z05H9K6, г. Астана, Есильский р-н, пр. Мангилик Ел, 35а",
+   "phone": "(7172) 79 29 72",
+   "email": "info@dtj.kz",
+   "site": "https://www.dtj.kz",
+   "procUrl": "",
+   "inn": "не подтверждены",
+   "kpp": "не подтверждены",
+   "ogrn": "не подтверждены",
+   "ceo": "Сақ Нурлан Ибадуллаұлы (Председатель Правления)",
+   "contact": "",
+   "method": "не подтверждены",
+   "etp": [
+    "KZ"
+   ],
+   "tech": "",
+   "capacity": "",
+   "status": "действует",
+   "conf": "high",
+   "sources": [
+    "https://kase.kz/ru/issuers/DTJL/"
+   ],
+   "notes": "Облигации обращаются на KASE (DTJLb1).",
+   "chiefEngineer": "",
+   "chiefDesigner": "",
+   "procContact": "",
+   "procPhone": "",
+   "procEmail": "",
+   "path": "Dosjan temir joly",
+   "holdingId": "C-DTJL",
+   "holdingName": "Dosjan temir joly",
+   "depth": 0,
+   "inherited": {},
+   "lat": 51.1544,
+   "lon": 71.4102,
+   "city": "Астана"
+  },
+  {
+   "id": "C-AIRA",
+   "parent": "",
+   "kind": "company",
+   "name": "Air Astana",
+   "full": "АО «Эйр Астана»",
+   "type": "авиакомпания",
+   "activity": "Авиационные перевозки пассажиров, багажа, грузов, почты по международным и внутренним авиалиниям",
+   "region": "Алматы",
+   "address": "050039, г. Алматы, Турксибский р-н, ул. Закарпатская, 4а",
+   "phone": "(727) 258 41 35, 258 41 36",
+   "email": "reception@airastana.com",
+   "site": "https://airastana.com",
+   "procUrl": "",
+   "inn": "не подтверждены",
+   "kpp": "не подтверждены",
+   "ogrn": "не подтверждены",
+   "ceo": "Жанлыел Ибрахим (Главный исполнительный директор)",
+   "contact": "",
+   "method": "не подтверждены",
+   "etp": [
+    "KZ"
+   ],
+   "tech": "",
+   "capacity": "",
+   "status": "действует",
+   "conf": "high",
+   "sources": [
+    "https://kase.kz/ru/issuers/AIRA/"
+   ],
+   "notes": "Акции обращаются на KASE (AIRA). Сайт airastana.com защищён Imperva и из этой сети не открылся; данные взяты с карточки эмитента KASE.",
+   "chiefEngineer": "",
+   "chiefDesigner": "",
+   "procContact": "",
+   "procPhone": "",
+   "procEmail": "",
+   "path": "Air Astana",
+   "holdingId": "C-AIRA",
+   "holdingName": "Air Astana",
+   "depth": 0,
+   "inherited": {},
+   "lat": 43.2168,
+   "lon": 76.8069,
+   "city": "Алматы"
+  },
+  {
+   "id": "C-PP",
+   "parent": "H-KTZh",
+   "kind": "company",
+   "name": "Пассажирские перевозки",
+   "full": "АО «Пассажирские перевозки»",
+   "type": "железнодорожные перевозки",
+   "activity": "Пассажирские железнодорожные перевозки",
+   "region": "не подтверждены",
+   "address": "не подтверждены",
+   "phone": "1433 (единый справочно-информационный центр); +7 (778) 257-64-94 (WhatsApp, возврат билетов)",
+   "email": "KensePP@railways.kz",
+   "site": "https://bilet.railways.kz",
+   "procUrl": "не подтверждены",
+   "inn": "не подтверждены",
+   "kpp": "не подтверждены",
+   "ogrn": "не подтверждены",
+   "ceo": "не подтверждены",
+   "contact": "",
+   "method": "не подтверждены",
+   "etp": [
+    "KZ"
+   ],
+   "tech": "",
+   "capacity": "",
+   "status": "действует",
+   "conf": "medium",
+   "sources": [
+    "https://www.railways.kz/ru/contacts/"
+   ],
+   "notes": "Упомянуто как АО на официальной странице контактов КТЖ. Адрес, БИН и руководитель не подтверждены.",
+   "chiefEngineer": "",
+   "chiefDesigner": "",
+   "procContact": "",
+   "procPhone": "",
+   "procEmail": "",
+   "path": "Казахстан темир жолы → Пассажирские перевозки",
+   "holdingId": "H-KTZh",
+   "holdingName": "Казахстан темир жолы",
+   "depth": 1,
+   "inherited": {
+    "procUrl": "H-KTZh"
+   },
+   "lat": null,
+   "lon": null,
+   "city": ""
+  },
+  {
+   "id": "C-SSGPO",
+   "parent": "H-ERG",
+   "kind": "company",
+   "name": "ССКӨБ",
+   "full": "«ССКӨБ» АҚ",
+   "type": "горнодобыча",
+   "activity": "Добыча и обогащение железной руды (по наименованию объединения; требует подтверждения)",
+   "region": "не подтверждены",
+   "address": "не подтверждены",
+   "phone": "не подтверждены",
+   "email": "не подтверждены",
+   "site": "https://erg.kz",
+   "procUrl": "не подтверждены",
+   "inn": "не подтверждены",
+   "kpp": "не подтверждены",
+   "ogrn": "не подтверждены",
+   "ceo": "не подтверждены",
+   "contact": "",
+   "method": "не подтверждены",
+   "etp": [
+    "KZ"
+   ],
+   "tech": "",
+   "capacity": "",
+   "status": "действует",
+   "conf": "medium",
+   "sources": [
+    "https://erg.kz/"
+   ],
+   "notes": "Указано в перечне предприятий ERG на erg.kz. Русское наименование (Соколовско-Сарбайское ГОПО) и реквизиты официальной страницей не подтверждены.",
+   "chiefEngineer": "",
+   "chiefDesigner": "",
+   "procContact": "",
+   "procPhone": "",
+   "procEmail": "",
+   "path": "ERG → ССКӨБ",
+   "holdingId": "H-ERG",
+   "holdingName": "ERG",
+   "depth": 1,
+   "inherited": {
+    "procUrl": "H-ERG"
+   },
+   "lat": null,
+   "lon": null,
+   "city": ""
+  },
+  {
+   "id": "C-KAZAL",
+   "parent": "H-ERG",
+   "kind": "company",
+   "name": "«Қазақстан алюминийі»",
+   "full": "«Қазақстан алюминийі» АҚ",
+   "type": "металлургия",
+   "activity": "Алюминиевое производство (по наименованию; требует подтверждения)",
+   "region": "не подтверждены",
+   "address": "не подтверждены",
+   "phone": "не подтверждены",
+   "email": "не подтверждены",
+   "site": "https://erg.kz",
+   "procUrl": "не подтверждены",
+   "inn": "не подтверждены",
+   "kpp": "не подтверждены",
+   "ogrn": "не подтверждены",
+   "ceo": "не подтверждены",
+   "contact": "",
+   "method": "не подтверждены",
+   "etp": [
+    "KZ"
+   ],
+   "tech": "",
+   "capacity": "",
+   "status": "действует",
+   "conf": "medium",
+   "sources": [
+    "https://erg.kz/"
+   ],
+   "notes": "Указано в перечне предприятий ERG на erg.kz. Реквизиты и официальное русское наименование не подтверждены.",
+   "chiefEngineer": "",
+   "chiefDesigner": "",
+   "procContact": "",
+   "procPhone": "",
+   "procEmail": "",
+   "path": "ERG → «Қазақстан алюминийі»",
+   "holdingId": "H-ERG",
+   "holdingName": "ERG",
+   "depth": 1,
+   "inherited": {
+    "procUrl": "H-ERG"
+   },
+   "lat": null,
+   "lon": null,
+   "city": ""
   },
   {
    "id": "P-EGRES1",
@@ -2927,7 +3330,7 @@ window.KZ_REGISTRY = {
    "address": "не подтверждены",
    "phone": "не подтверждены",
    "email": "не подтверждены",
-   "site": "https://eurasianresources.com",
+   "site": "https://erg.kz",
    "procUrl": "не подтверждены",
    "inn": "не подтверждены",
    "kpp": "не подтверждены",
@@ -3226,8 +3629,8 @@ window.KZ_REGISTRY = {
     "method": "C-ASTANAENERGO",
     "etp": "C-ASTANAENERGO"
    },
-   "lat": 51.1396,
-   "lon": 71.4433,
+   "lat": 51.1887,
+   "lon": 71.4835,
    "city": "Астана"
   },
   {
@@ -3289,8 +3692,8 @@ window.KZ_REGISTRY = {
     "method": "C-ALES",
     "etp": "C-ALES"
    },
-   "lat": 43.1902,
-   "lon": 76.7862,
+   "lat": 43.2624,
+   "lon": 76.7979,
    "city": "Алматы"
   },
   {
@@ -3478,8 +3881,8 @@ window.KZ_REGISTRY = {
     "method": "C-KKS",
     "etp": "C-KKS"
    },
-   "lat": 49.9187,
-   "lon": 82.6135,
+   "lat": 49.9434,
+   "lon": 82.5653,
    "city": "Усть-Каменогорск"
   },
   {
@@ -3557,7 +3960,7 @@ window.KZ_REGISTRY = {
    "address": "не подтверждены",
    "phone": "не подтверждены",
    "email": "не подтверждены",
-   "site": "https://eurasianresources.com",
+   "site": "https://erg.kz",
    "procUrl": "не подтверждены",
    "inn": "не подтверждены",
    "kpp": "не подтверждены",
@@ -3667,8 +4070,8 @@ window.KZ_REGISTRY = {
     "method": "C-ALES",
     "etp": "C-ALES"
    },
-   "lat": 43.2323,
-   "lon": 76.8935,
+   "lat": 43.1948,
+   "lon": 76.8703,
    "city": "Алматы"
   },
   {
@@ -3730,8 +4133,8 @@ window.KZ_REGISTRY = {
     "method": "C-ALES",
     "etp": "C-ALES"
    },
-   "lat": 43.2334,
-   "lon": 76.8096,
+   "lat": 43.2506,
+   "lon": 76.8647,
    "city": "Алматы"
   },
   {
@@ -3856,8 +4259,8 @@ window.KZ_REGISTRY = {
     "method": "C-ASTANAENERGO",
     "etp": "C-ASTANAENERGO"
    },
-   "lat": 51.1887,
-   "lon": 71.4835,
+   "lat": 51.1706,
+   "lon": 71.4041,
    "city": "Астана"
   },
   {
@@ -3992,7 +4395,7 @@ window.KZ_REGISTRY = {
    "kind": "plant",
    "name": "Атырауский нефтеперерабатывающий завод",
    "full": "",
-   "type": "ТЭС",
+   "type": "переработка",
    "activity": "Производство электроэнергии и тепла",
    "region": "Атырауская область",
    "address": "010000, г. Астана, Есильский район, ул. Д. Кунаева, 8, административное здание «Изумрудный квартал», блок «Б»",
@@ -4046,8 +4449,8 @@ window.KZ_REGISTRY = {
     "method": "H-KMG",
     "etp": "H-KMG"
    },
-   "lat": 51.1992,
-   "lon": 71.4176,
+   "lat": 51.1768,
+   "lon": 71.4945,
    "city": "Астана"
   },
   {
@@ -4056,7 +4459,7 @@ window.KZ_REGISTRY = {
    "kind": "plant",
    "name": "Павлодарский нефтехимический завод",
    "full": "",
-   "type": "ТЭС",
+   "type": "переработка",
    "activity": "Производство электроэнергии и тепла",
    "region": "Павлодарская область",
    "address": "010000, г. Астана, Есильский район, ул. Д. Кунаева, 8, административное здание «Изумрудный квартал», блок «Б»",
@@ -4108,8 +4511,8 @@ window.KZ_REGISTRY = {
     "method": "H-KMG",
     "etp": "H-KMG"
    },
-   "lat": 51.1768,
-   "lon": 71.4945,
+   "lat": 51.228,
+   "lon": 71.4605,
    "city": "Астана"
   },
   {
@@ -4118,7 +4521,7 @@ window.KZ_REGISTRY = {
    "kind": "plant",
    "name": "Шымкентский нефтеперерабатывающий завод",
    "full": "",
-   "type": "ТЭС",
+   "type": "переработка",
    "activity": "Производство электроэнергии и тепла",
    "region": "Туркестанская область",
    "address": "010000, г. Астана, Есильский район, ул. Д. Кунаева, 8, административное здание «Изумрудный квартал», блок «Б»",
@@ -4170,9 +4573,219 @@ window.KZ_REGISTRY = {
     "method": "H-KMG",
     "etp": "H-KMG"
    },
-   "lat": 51.228,
-   "lon": 71.4605,
+   "lat": 51.175,
+   "lon": 71.4338,
    "city": "Астана"
+  },
+  {
+   "id": "C-KASA",
+   "parent": "H-ERG",
+   "kind": "plant",
+   "name": "Казахстанский электролизный завод",
+   "full": "",
+   "type": "металлургия",
+   "activity": "Производство электроэнергии и тепла",
+   "region": "Павлодарская область",
+   "address": "не подтверждены",
+   "phone": "не подтверждены",
+   "email": "не подтверждены",
+   "site": "https://erg.kz",
+   "procUrl": "не подтверждены",
+   "inn": "не подтверждены",
+   "kpp": "не подтверждены",
+   "ogrn": "не подтверждены",
+   "ceo": "",
+   "contact": "",
+   "method": "Внутренние закупки группы; коммерческие тендеры",
+   "etp": [
+    "MP",
+    "KZ"
+   ],
+   "capacity": "",
+   "status": "действует",
+   "conf": "high",
+   "sources": [
+    "https://kase.kz/ru/issuers/KASA/"
+   ],
+   "tech": "",
+   "notes": "",
+   "chiefEngineer": "",
+   "chiefDesigner": "",
+   "procContact": "",
+   "procPhone": "",
+   "procEmail": "",
+   "turbines": "",
+   "units": "",
+   "equipment": "",
+   "repairs": "",
+   "wiki": "",
+   "year": "",
+   "path": "ERG → Казахстанский электролизный завод",
+   "holdingId": "H-ERG",
+   "holdingName": "ERG",
+   "depth": 1,
+   "inherited": {
+    "address": "H-ERG",
+    "phone": "H-ERG",
+    "email": "H-ERG",
+    "site": "H-ERG",
+    "procUrl": "H-ERG",
+    "inn": "H-ERG",
+    "kpp": "H-ERG",
+    "ogrn": "H-ERG",
+    "method": "H-ERG",
+    "etp": "H-ERG"
+   },
+   "lat": 52.3163,
+   "lon": 76.9557,
+   "city": "Павлодар"
+  },
+  {
+   "id": "C-UTMK",
+   "parent": "",
+   "kind": "plant",
+   "name": "Усть-Каменогорский титано-магниевый комбинат",
+   "full": "",
+   "type": "металлургия",
+   "activity": "Производство электроэнергии и тепла",
+   "region": "Восточно-Казахстанская область",
+   "address": "",
+   "phone": "",
+   "email": "",
+   "site": "",
+   "procUrl": "",
+   "inn": "",
+   "kpp": "",
+   "ogrn": "",
+   "ceo": "",
+   "contact": "",
+   "method": "",
+   "etp": [],
+   "capacity": "",
+   "status": "действует",
+   "conf": "high",
+   "sources": [
+    "https://kase.kz/ru/issuers/UTMK/"
+   ],
+   "tech": "",
+   "notes": "",
+   "chiefEngineer": "",
+   "chiefDesigner": "",
+   "procContact": "",
+   "procPhone": "",
+   "procEmail": "",
+   "turbines": "",
+   "units": "",
+   "equipment": "",
+   "repairs": "",
+   "wiki": "",
+   "year": "",
+   "path": "Усть-Каменогорский титано-магниевый комбинат",
+   "holdingId": "C-UTMK",
+   "holdingName": "Усть-Каменогорский титано-магниевый комбинат",
+   "depth": 0,
+   "inherited": {},
+   "lat": 49.9689,
+   "lon": 82.5764,
+   "city": "Усть-Каменогорск"
+  },
+  {
+   "id": "C-UZPA",
+   "parent": "",
+   "kind": "plant",
+   "name": "Усть-Каменогорский завод промышленной арматуры",
+   "full": "",
+   "type": "машиностроение",
+   "activity": "Производство электроэнергии и тепла",
+   "region": "Восточно-Казахстанская область",
+   "address": "",
+   "phone": "",
+   "email": "",
+   "site": "",
+   "procUrl": "",
+   "inn": "",
+   "kpp": "",
+   "ogrn": "",
+   "ceo": "",
+   "contact": "",
+   "method": "",
+   "etp": [],
+   "capacity": "",
+   "status": "действует",
+   "conf": "high",
+   "sources": [
+    "https://kase.kz/ru/issuers/UZPA/"
+   ],
+   "tech": "",
+   "notes": "",
+   "chiefEngineer": "",
+   "chiefDesigner": "",
+   "procContact": "",
+   "procPhone": "",
+   "procEmail": "",
+   "turbines": "",
+   "units": "",
+   "equipment": "",
+   "repairs": "",
+   "wiki": "",
+   "year": "",
+   "path": "Усть-Каменогорский завод промышленной арматуры",
+   "holdingId": "C-UZPA",
+   "holdingName": "Усть-Каменогорский завод промышленной арматуры",
+   "depth": 0,
+   "inherited": {},
+   "lat": 49.9187,
+   "lon": 82.6135,
+   "city": "Усть-Каменогорск"
+  },
+  {
+   "id": "C-AZNO",
+   "parent": "",
+   "kind": "plant",
+   "name": "Актюбинский завод нефтяного оборудования",
+   "full": "",
+   "type": "машиностроение",
+   "activity": "Производство электроэнергии и тепла",
+   "region": "Актобе",
+   "address": "",
+   "phone": "",
+   "email": "",
+   "site": "",
+   "procUrl": "",
+   "inn": "",
+   "kpp": "",
+   "ogrn": "",
+   "ceo": "",
+   "contact": "",
+   "method": "",
+   "etp": [],
+   "capacity": "",
+   "status": "действует",
+   "conf": "high",
+   "sources": [
+    "https://kase.kz/ru/issuers/AZNO/"
+   ],
+   "tech": "",
+   "notes": "",
+   "chiefEngineer": "",
+   "chiefDesigner": "",
+   "procContact": "",
+   "procPhone": "",
+   "procEmail": "",
+   "turbines": "",
+   "units": "",
+   "equipment": "",
+   "repairs": "",
+   "wiki": "",
+   "year": "",
+   "path": "Актюбинский завод нефтяного оборудования",
+   "holdingId": "C-AZNO",
+   "holdingName": "Актюбинский завод нефтяного оборудования",
+   "depth": 0,
+   "inherited": {},
+   "lat": 50.3003,
+   "lon": 57.1268,
+   "city": "Актобе"
   }
  ]
 };

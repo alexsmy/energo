@@ -24,7 +24,7 @@ function tsv(file, cols) {
 }
 
 const entities = tsv('data/kz/entities.tsv', 31);
-const plants = tsv('data/kz/plants.tsv', 9);
+const plants = tsv('data/kz/plants.tsv', 9).map(p => ({ ...p, kind: 'plant' }));
 const all = entities.concat(plants);
 const ids = new Set();
 for (const it of all) {
