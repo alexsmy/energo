@@ -1,10 +1,10 @@
 {
-  "lastRun": "2026-12-10T06:08:41.377Z",
+  "lastRun": "2026-12-10T07:48:00.783Z",
   "mode": "live",
-  "total": 574,
-  "unique": 176,
+  "total": 582,
+  "unique": 205,
   "sourceMix": {
-    "gosplan": 169,
+    "gosplan": 177,
     "gentender": 302,
     "fabrikant-direct": 10,
     "tektorg-direct": 32,
@@ -17,14 +17,14 @@
     "ЕИС / HTML": 2,
     "roseltorg": 3
   },
-  "directFirstPct": 15.2,
-  "directCoveragePct": 15.2,
-  "recordsPer100Requests": 195.6,
-  "matchedOrg": 574,
-  "active": 55,
-  "archive": 519,
+  "directFirstPct": 14.9,
+  "directCoveragePct": 14.9,
+  "recordsPer100Requests": 227.8,
+  "matchedOrg": 582,
+  "active": 99,
+  "archive": 483,
   "bySource": {
-    "EIS": 188,
+    "EIS": 196,
     "RAD": 43,
     "ROS": 61,
     "SBER": 61,
@@ -148,7 +148,7 @@
       "available": true,
       "requests": 15,
       "okRequests": 15,
-      "records": 111,
+      "records": 112,
       "errors": 0,
       "errorItems": []
     },
@@ -226,63 +226,23 @@
       "name": "gosplan",
       "available": true,
       "requests": 40,
-      "okRequests": 29,
-      "records": 65,
-      "errors": 11,
+      "okRequests": 37,
+      "records": 93,
+      "errors": 3,
       "errorItems": [
         {
           "source": "gosplan",
-          "query": "вставка (223, завершённые 30д)",
+          "query": "вставка (223, действующие)",
           "error": "HTTP 429"
         },
         {
           "source": "gosplan",
-          "query": "модернизация (223, архив стр.2)",
+          "query": "вставка (44, завершённые 30д)",
           "error": "HTTP 429"
         },
         {
           "source": "gosplan",
-          "query": "напыление (223, действующие)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "напыление (44, завершённые 30д)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "ремонт (223, действующие)",
-          "error": "The operation was aborted due to timeout"
-        },
-        {
-          "source": "gosplan",
-          "query": "ремонт (44, действующие)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "турбина (44, завершённые 30д)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "уплотнение (44, действующие)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "уплотнение (223, завершённые 30д)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "уплотнение (44, завершённые 30д)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "уплотнение (223, архив стр.2)",
+          "query": "модернизация (44, завершённые 30д)",
           "error": "HTTP 429"
         }
       ]
@@ -358,16 +318,16 @@
       ]
     }
   ],
-  "errors": 46,
+  "errors": 38,
   "probeErrors": 12,
   "probeOk": 4,
   "droppedNoKeyword": 0,
   "titlesSuspicious": 0,
-  "localArchived": 59,
-  "newCount": 55,
-  "corroborated": 105,
+  "localArchived": 22,
+  "newCount": 62,
+  "corroborated": 106,
   "corroboratedPct": 18,
-  "relevantPerRequest": 1.96,
+  "relevantPerRequest": 2.28,
   "deepArchive": false,
   "incrementalFrom": "",
   "budget": {
