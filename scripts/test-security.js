@@ -159,8 +159,17 @@ test('CSP, антифрейминг, noindex и новый кэш-бастер',
   for (const f of ['theme-lab.html', 'header-lab.html', 'header-bg-lab.html', 'dark-header-lab.html', 'dark-stats-lab.html']) {
     assert.match(read(f), /name="robots"/, f + ': нет noindex');
   }
-  assert.match(read('index.html'), /\?v=2\.73/);
-  assert.match(read('print.html'), /\?v=2\.73/);
+  // Кэш-бастер должен совпадать с версией манифеста: отдельно для РФ и Казахстана.
+  const cacheOf = (manifest) => {
+    const [major, minor] = JSON.parse(read(manifest)).version.split('.');
+    return new RegExp('\\?v=' + major + '\\.' + minor.split('-')[0]);
+  };
+  const rfCache = cacheOf('version.json');
+  const kzCache = cacheOf('version-kz.json');
+  assert.match(read('index.html'), rfCache);
+  assert.match(read('print.html'), rfCache);
+  assert.match(read('index_kz.html'), kzCache);
+  assert.match(read('print_kz.html'), kzCache);
 });
 
 test('CSV-инъекции нейтрализуются во всех экспортах', () => {
