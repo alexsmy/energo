@@ -221,7 +221,11 @@
     const cutoff = new Date(Date.now() - maxAgeDays * 86400000).toISOString().slice(0, 10);
     let list = records.filter(r => {
       const when = String(r.published || r.deadline || '').slice(0, 10);
-      if (when && when < cutoff) return false;
+      // Планы закупок «Самрук-Казына» — не объявления: их дата — это дата
+      // начала плана, а не публикации. Старые планы остаются в выдаче, пока
+      // портал отдаёт их как актуальные; возрастной фильтр к ним не применяем.
+      const isPlan = r.source === 'samruk-direct' && !r.deadline;
+      if (!isPlan && when && when < cutoff) return false;
       const phase = effectivePhase(r);
       if (state.mode === 'archive' && phase !== 'archive') return false;
       if (state.mode === 'active' && phase !== 'active') return false;
@@ -547,6 +551,10 @@
     const fk = JSON.stringify([state.q, state.enterprise, state.from, state.to, state.source,
       state.keyword, state.mode, state.view, state.sort]);
     if (fk !== state.filterKey) { state.filterKey = fk; state.limit = 40; }
+    // Без фильтров показываем всю выдачу — плашка «Показать ещё» не нужна.
+    const hasFilters = !!(state.q || state.enterprise || state.from || state.to ||
+      state.source || state.keyword);
+    if (!hasFilters) state.limit = list.length;
     const shown = list.slice(0, state.limit);
     $('tCount').textContent = list.length;
     $('tCountWord').textContent = plural(list.length);

@@ -744,14 +744,29 @@
     if (layout) layout.hidden = isTenders;
     if ($('tendersView')) $('tendersView').hidden = !isTenders;
     if (isTenders) {
+      // При входе в «Закупки» скрываем ВСЕ виды реестра, иначе после перехода
+      // из карты остаётся видимой карта, а плашка «Показать ещё» висит над
+      // скрытым layout — пользователь видит пустой экран.
       document.body.classList.remove('is-map');
+      ['mapView', 'mapToolbar', 'cards', 'tableWrap', 'empty'].forEach(id => {
+        const el = $(id);
+        if (el) el.hidden = true;
+      });
+      const moreEl = $('moreCards');
+      if (moreEl) moreEl.hidden = true;
       if (window.EnergoTenders) window.EnergoTenders.onTab('tenders');
       return [];
     }
+    // Показываем весь список, если фильтры не включены: плашка «Показать ещё»
+    // над пустым/частичным экраном сбивает с толку. Порция остаётся только
+    // при реально включённых фильтрах (когда список осмысленно сужается).
     const fk = JSON.stringify([state.q, state.kind, state.holding, state.region, state.type,
       state.method, state.etp, state.onlyOrg, state.sort]);
     if (fk !== state.filterKey) { state.filterKey = fk; state.limit = 80; }
     const list = sortItems(items.filter(matches));
+    const hasFilters = !!(state.q || state.kind || state.holding || state.region ||
+      state.type || state.method || state.etp || state.onlyOrg);
+    if (!hasFilters) state.limit = list.length;
     const isMap = state.tab === 'map';
     $('count').textContent = list.length;
     $('countWord').textContent = plural(list.length, 'запись', 'записи', 'записей');

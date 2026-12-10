@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09T19:43:52.750Z",
-  "count": 41,
+  "updated": "2026-12-10T03:52:56.462Z",
+  "count": 74,
   "records": [
     {
       "id": "MP:272675",
@@ -80,7 +80,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T13:15:23.707Z",
-      "lastSeen": "2026-12-09T19:43:52.750Z",
+      "lastSeen": "2026-12-10T03:52:56.459Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -125,7 +125,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T13:15:23.729Z",
-      "lastSeen": "2026-12-09T19:43:52.750Z",
+      "lastSeen": "2026-12-10T03:52:56.459Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -170,7 +170,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T13:15:23.748Z",
-      "lastSeen": "2026-12-09T19:43:52.750Z",
+      "lastSeen": "2026-12-10T03:52:56.460Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -217,7 +217,7 @@
         "C-QAMQOR"
       ],
       "foundAt": "2026-12-09T19:43:13.349Z",
-      "lastSeen": "2026-12-09T19:43:13.349Z",
+      "lastSeen": "2026-12-10T03:52:56.459Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -262,7 +262,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T19:43:16.784Z",
-      "lastSeen": "2026-12-09T19:43:16.784Z",
+      "lastSeen": "2026-12-10T03:52:56.459Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -307,7 +307,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T19:43:16.797Z",
-      "lastSeen": "2026-12-09T19:43:16.797Z",
+      "lastSeen": "2026-12-10T03:52:56.459Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -352,7 +352,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T19:43:16.798Z",
-      "lastSeen": "2026-12-09T19:43:16.798Z",
+      "lastSeen": "2026-12-10T03:52:56.459Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -397,7 +397,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T19:43:16.798Z",
-      "lastSeen": "2026-12-09T19:43:16.798Z",
+      "lastSeen": "2026-12-10T03:52:56.460Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -442,7 +442,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T19:43:16.799Z",
-      "lastSeen": "2026-12-09T19:43:16.799Z",
+      "lastSeen": "2026-12-10T03:52:56.460Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -487,7 +487,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T19:43:16.802Z",
-      "lastSeen": "2026-12-09T19:43:16.802Z",
+      "lastSeen": "2026-12-10T03:52:56.460Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -532,7 +532,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T19:43:16.803Z",
-      "lastSeen": "2026-12-09T19:43:16.803Z",
+      "lastSeen": "2026-12-10T03:52:56.460Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -577,7 +577,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T19:43:16.803Z",
-      "lastSeen": "2026-12-09T19:43:16.803Z",
+      "lastSeen": "2026-12-10T03:52:56.460Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -622,7 +622,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T19:43:17.793Z",
-      "lastSeen": "2026-12-09T19:43:17.793Z",
+      "lastSeen": "2026-12-10T03:52:56.460Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -667,7 +667,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T19:43:17.793Z",
-      "lastSeen": "2026-12-09T19:43:17.793Z",
+      "lastSeen": "2026-12-10T03:52:56.460Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -712,7 +712,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T19:43:17.794Z",
-      "lastSeen": "2026-12-09T19:43:17.794Z",
+      "lastSeen": "2026-12-10T03:52:56.460Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -757,7 +757,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T19:43:17.794Z",
-      "lastSeen": "2026-12-09T19:43:17.794Z",
+      "lastSeen": "2026-12-10T03:52:56.460Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -802,7 +802,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T19:43:17.795Z",
-      "lastSeen": "2026-12-09T19:43:17.795Z",
+      "lastSeen": "2026-12-10T03:52:56.460Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -847,7 +847,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T19:43:22.845Z",
-      "lastSeen": "2026-12-09T19:43:52.750Z",
+      "lastSeen": "2026-12-10T03:52:56.460Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -892,7 +892,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T19:43:26.998Z",
-      "lastSeen": "2026-12-09T19:43:26.998Z",
+      "lastSeen": "2026-12-10T03:52:56.460Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -937,7 +937,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T19:43:28.184Z",
-      "lastSeen": "2026-12-09T19:43:28.184Z",
+      "lastSeen": "2026-12-10T03:52:56.460Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -982,7 +982,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T19:43:28.185Z",
-      "lastSeen": "2026-12-09T19:43:28.185Z",
+      "lastSeen": "2026-12-10T03:52:56.460Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -1027,7 +1027,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T19:43:28.187Z",
-      "lastSeen": "2026-12-09T19:43:28.187Z",
+      "lastSeen": "2026-12-10T03:52:56.460Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -1072,7 +1072,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T19:43:29.929Z",
-      "lastSeen": "2026-12-09T19:43:29.929Z",
+      "lastSeen": "2026-12-10T03:52:56.460Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -1117,7 +1117,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T19:43:29.930Z",
-      "lastSeen": "2026-12-09T19:43:29.930Z",
+      "lastSeen": "2026-12-10T03:52:56.460Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -1162,7 +1162,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T19:43:29.932Z",
-      "lastSeen": "2026-12-09T19:43:29.932Z",
+      "lastSeen": "2026-12-10T03:52:56.460Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -1207,7 +1207,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T19:43:29.936Z",
-      "lastSeen": "2026-12-09T19:43:29.936Z",
+      "lastSeen": "2026-12-10T03:52:56.460Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -1614,7 +1614,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T19:43:36.614Z",
-      "lastSeen": "2026-12-09T19:43:36.614Z",
+      "lastSeen": "2026-12-10T03:52:56.461Z",
       "sources": [
         {
           "source": "samruk-direct",
@@ -1661,7 +1661,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T19:43:36.622Z",
-      "lastSeen": "2026-12-09T19:43:36.622Z",
+      "lastSeen": "2026-12-10T03:52:56.462Z",
       "sources": [
         {
           "source": "samruk-direct",
@@ -1706,7 +1706,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T19:43:36.854Z",
-      "lastSeen": "2026-12-09T19:43:36.855Z",
+      "lastSeen": "2026-12-10T03:52:56.461Z",
       "sources": [
         {
           "source": "samruk-direct",
@@ -1844,6 +1844,1529 @@
       "enterpriseIds": [],
       "foundAt": "2026-12-09T19:43:39.248Z",
       "lastSeen": "2026-12-09T19:43:39.248Z",
+      "sources": [
+        {
+          "source": "samruk-direct",
+          "sourceName": "Портал закупок «Самрук-Казына»",
+          "platformCode": "SK",
+          "platformName": "Закупки «Самрук-Казына»",
+          "url": "https://zakup.sk.kz/#/ext?tabs=plan"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "MP:271101",
+      "regNumber": "MP-T:193367",
+      "externalId": "MP:271101",
+      "title": "Работы по ремонту/модернизации дефектоскопного и аналогичного оборудования",
+      "customer": "Қамқор Вагон",
+      "customerInn": "030440002799",
+      "customerCode": "030440002799",
+      "matchedOrgId": "",
+      "matchedOrgName": "",
+      "platformCode": "MP",
+      "platformName": "MP.kz",
+      "platformUrl": "https://mp.kz",
+      "source": "mp-direct",
+      "sourceName": "Торговая площадка MP.kz",
+      "law": "mp",
+      "price": "362 068,97 ₸",
+      "priceNum": 362068.97,
+      "published": "2026-11-03",
+      "deadline": "2026-11-06",
+      "updated": "2026-11-03",
+      "status": "Несостоявшийся",
+      "stage": 1,
+      "phase": "archive",
+      "url": "https://mp.kz/tender/271101-%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D1%8B%20%D0%BF%D0%BE%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D1%83%20%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%20%D0%B4%D0%B5%D1%84%D0%B5%D0%BA%D1%82%D0%BE%D1%81%D0%BA%D0%BE%D0%BF%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B8%20%D0%B0%D0%BD%D0%B0%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BE%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F",
+      "keywords": [
+        "Модернизация",
+        "Ремонт"
+      ],
+      "matchedKeywords": [
+        "Модернизация",
+        "Ремонт"
+      ],
+      "enterpriseIds": [],
+      "foundAt": "2026-12-10T03:51:59.126Z",
+      "lastSeen": "2026-12-10T03:51:59.126Z",
+      "sources": [
+        {
+          "source": "mp-direct",
+          "sourceName": "Торговая площадка MP.kz",
+          "platformCode": "MP",
+          "platformName": "MP.kz",
+          "url": "https://mp.kz/tender/271101-%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D1%8B%20%D0%BF%D0%BE%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D1%83%20%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%20%D0%B4%D0%B5%D1%84%D0%B5%D0%BA%D1%82%D0%BE%D1%81%D0%BA%D0%BE%D0%BF%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B8%20%D0%B0%D0%BD%D0%B0%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BE%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "MP:271100",
+      "regNumber": "MP-T:193366",
+      "externalId": "MP:271100",
+      "title": "Работы по ремонту/модернизации дефектоскопного и аналогичного оборудования",
+      "customer": "Қамқор Вагон",
+      "customerInn": "030440002799",
+      "customerCode": "030440002799",
+      "matchedOrgId": "",
+      "matchedOrgName": "",
+      "platformCode": "MP",
+      "platformName": "MP.kz",
+      "platformUrl": "https://mp.kz",
+      "source": "mp-direct",
+      "sourceName": "Торговая площадка MP.kz",
+      "law": "mp",
+      "price": "362 068,97 ₸",
+      "priceNum": 362068.97,
+      "published": "2026-11-03",
+      "deadline": "2026-11-06",
+      "updated": "2026-11-03",
+      "status": "Отменен",
+      "stage": 1,
+      "phase": "archive",
+      "url": "https://mp.kz/tender/271100-%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D1%8B%20%D0%BF%D0%BE%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D1%83%20%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%20%D0%B4%D0%B5%D1%84%D0%B5%D0%BA%D1%82%D0%BE%D1%81%D0%BA%D0%BE%D0%BF%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B8%20%D0%B0%D0%BD%D0%B0%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BE%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F",
+      "keywords": [
+        "Модернизация",
+        "Ремонт"
+      ],
+      "matchedKeywords": [
+        "Модернизация",
+        "Ремонт"
+      ],
+      "enterpriseIds": [],
+      "foundAt": "2026-12-10T03:51:59.127Z",
+      "lastSeen": "2026-12-10T03:51:59.127Z",
+      "sources": [
+        {
+          "source": "mp-direct",
+          "sourceName": "Торговая площадка MP.kz",
+          "platformCode": "MP",
+          "platformName": "MP.kz",
+          "url": "https://mp.kz/tender/271100-%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D1%8B%20%D0%BF%D0%BE%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D1%83%20%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%20%D0%B4%D0%B5%D1%84%D0%B5%D0%BA%D1%82%D0%BE%D1%81%D0%BA%D0%BE%D0%BF%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B8%20%D0%B0%D0%BD%D0%B0%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BE%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "MP:270857",
+      "regNumber": "MP-T:193256",
+      "externalId": "MP:270857",
+      "title": "Оборудование СЦБ для строительства, модернизации, ремонта и эксплуатации устройств сигнализации, централизации и блокировки и связи",
+      "customer": "Қамқор Менеджмент",
+      "customerInn": "060440004255",
+      "customerCode": "060440004255",
+      "matchedOrgId": "",
+      "matchedOrgName": "",
+      "platformCode": "MP",
+      "platformName": "MP.kz",
+      "platformUrl": "https://mp.kz",
+      "source": "mp-direct",
+      "sourceName": "Торговая площадка MP.kz",
+      "law": "mp",
+      "price": "2 035 993 102 ₸",
+      "priceNum": 2035993102,
+      "published": "2026-10-30",
+      "deadline": "2026-11-06",
+      "updated": "2026-10-30",
+      "status": "Несостоявшийся",
+      "stage": 1,
+      "phase": "archive",
+      "url": "https://mp.kz/tender/270857-%D0%9E%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%A1%D0%A6%D0%91%20%D0%B4%D0%BB%D1%8F%20%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D1%82%D0%B2%D0%B0%2C%20%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%2C%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D0%B0%20%D0%B8%20%D1%8D%D0%BA%D1%81%D0%BF%D0%BB%D1%83%D0%B0%D1%82%D0%B0%D1%86%D0%B8%D0%B8%20%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%20%D1%81%D0%B8%D0%B3%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%2C%20%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%20%D0%B8%20%D0%B1%D0%BB%D0%BE%D0%BA%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B8%20%D0%B8%20%D1%81%D0%B2%D1%8F%D0%B7%D0%B8",
+      "keywords": [
+        "Модернизация",
+        "Ремонт"
+      ],
+      "matchedKeywords": [
+        "Модернизация",
+        "Ремонт"
+      ],
+      "enterpriseIds": [],
+      "foundAt": "2026-12-10T03:51:59.129Z",
+      "lastSeen": "2026-12-10T03:51:59.129Z",
+      "sources": [
+        {
+          "source": "mp-direct",
+          "sourceName": "Торговая площадка MP.kz",
+          "platformCode": "MP",
+          "platformName": "MP.kz",
+          "url": "https://mp.kz/tender/270857-%D0%9E%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%A1%D0%A6%D0%91%20%D0%B4%D0%BB%D1%8F%20%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D1%82%D0%B2%D0%B0%2C%20%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%2C%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D0%B0%20%D0%B8%20%D1%8D%D0%BA%D1%81%D0%BF%D0%BB%D1%83%D0%B0%D1%82%D0%B0%D1%86%D0%B8%D0%B8%20%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%20%D1%81%D0%B8%D0%B3%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%2C%20%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%20%D0%B8%20%D0%B1%D0%BB%D0%BE%D0%BA%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B8%20%D0%B8%20%D1%81%D0%B2%D1%8F%D0%B7%D0%B8"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "MP:270332",
+      "regNumber": "MP-T:192980",
+      "externalId": "MP:270332",
+      "title": "Работы по текущему ремонту технологического оборудования",
+      "customer": "Қамқор Вагон",
+      "customerInn": "030440002799",
+      "customerCode": "030440002799",
+      "matchedOrgId": "",
+      "matchedOrgName": "",
+      "platformCode": "MP",
+      "platformName": "MP.kz",
+      "platformUrl": "https://mp.kz",
+      "source": "mp-direct",
+      "sourceName": "Торговая площадка MP.kz",
+      "law": "mp",
+      "price": "1 950 000 ₸",
+      "priceNum": 1950000,
+      "published": "2026-10-23",
+      "deadline": "2026-10-27",
+      "updated": "2026-10-23",
+      "status": "Несостоявшийся",
+      "stage": 1,
+      "phase": "archive",
+      "url": "https://mp.kz/tender/270332-%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D1%8B%20%D0%BF%D0%BE%20%D1%82%D0%B5%D0%BA%D1%83%D1%89%D0%B5%D0%BC%D1%83%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D1%83%20%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BE%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F",
+      "keywords": [
+        "Ремонт"
+      ],
+      "matchedKeywords": [
+        "Ремонт"
+      ],
+      "enterpriseIds": [],
+      "foundAt": "2026-12-10T03:51:59.132Z",
+      "lastSeen": "2026-12-10T03:51:59.132Z",
+      "sources": [
+        {
+          "source": "mp-direct",
+          "sourceName": "Торговая площадка MP.kz",
+          "platformCode": "MP",
+          "platformName": "MP.kz",
+          "url": "https://mp.kz/tender/270332-%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D1%8B%20%D0%BF%D0%BE%20%D1%82%D0%B5%D0%BA%D1%83%D1%89%D0%B5%D0%BC%D1%83%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D1%83%20%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BE%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "MP:270068",
+      "regNumber": "MP-T:192802",
+      "externalId": "MP:270068",
+      "title": "Работы по ремонту/модернизации дефектоскопного и аналогичного оборудования",
+      "customer": "Қамқор Вагон",
+      "customerInn": "030440002799",
+      "customerCode": "030440002799",
+      "matchedOrgId": "",
+      "matchedOrgName": "",
+      "platformCode": "MP",
+      "platformName": "MP.kz",
+      "platformUrl": "https://mp.kz",
+      "source": "mp-direct",
+      "sourceName": "Торговая площадка MP.kz",
+      "law": "mp",
+      "price": "395 906,5 ₸",
+      "priceNum": 395906.5,
+      "published": "2026-10-19",
+      "deadline": "2026-10-22",
+      "updated": "2026-10-19",
+      "status": "Несостоявшийся",
+      "stage": 1,
+      "phase": "archive",
+      "url": "https://mp.kz/tender/270068-%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D1%8B%20%D0%BF%D0%BE%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D1%83%20%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%20%D0%B4%D0%B5%D1%84%D0%B5%D0%BA%D1%82%D0%BE%D1%81%D0%BA%D0%BE%D0%BF%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B8%20%D0%B0%D0%BD%D0%B0%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BE%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F",
+      "keywords": [
+        "Модернизация",
+        "Ремонт"
+      ],
+      "matchedKeywords": [
+        "Модернизация",
+        "Ремонт"
+      ],
+      "enterpriseIds": [],
+      "foundAt": "2026-12-10T03:51:59.133Z",
+      "lastSeen": "2026-12-10T03:51:59.133Z",
+      "sources": [
+        {
+          "source": "mp-direct",
+          "sourceName": "Торговая площадка MP.kz",
+          "platformCode": "MP",
+          "platformName": "MP.kz",
+          "url": "https://mp.kz/tender/270068-%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D1%8B%20%D0%BF%D0%BE%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D1%83%20%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%20%D0%B4%D0%B5%D1%84%D0%B5%D0%BA%D1%82%D0%BE%D1%81%D0%BA%D0%BE%D0%BF%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B8%20%D0%B0%D0%BD%D0%B0%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BE%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "MP:269681",
+      "regNumber": "MP-T:192522",
+      "externalId": "MP:269681",
+      "title": "Закупка услуг по модернизации технических средств безопасности г.Тараз",
+      "customer": "Мобайл Телеком-Сервис",
+      "customerInn": "041140004799",
+      "customerCode": "041140004799",
+      "matchedOrgId": "",
+      "matchedOrgName": "",
+      "platformCode": "MP",
+      "platformName": "MP.kz",
+      "platformUrl": "https://mp.kz",
+      "source": "mp-direct",
+      "sourceName": "Торговая площадка MP.kz",
+      "law": "mp",
+      "price": "",
+      "priceNum": 0,
+      "published": "2026-10-12",
+      "deadline": "2026-10-14",
+      "updated": "2026-10-12",
+      "status": "К утверждению",
+      "stage": 1,
+      "phase": "archive",
+      "url": "https://mp.kz/tender/269681-%D0%97%D0%B0%D0%BA%D1%83%D0%BF%D0%BA%D0%B0%20%D1%83%D1%81%D0%BB%D1%83%D0%B3%20%D0%BF%D0%BE%20%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%20%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85%20%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B2%20%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8%20%D0%B3.%D0%A2%D0%B0%D1%80%D0%B0%D0%B7",
+      "keywords": [
+        "Модернизация"
+      ],
+      "matchedKeywords": [
+        "Модернизация"
+      ],
+      "enterpriseIds": [],
+      "foundAt": "2026-12-10T03:51:59.137Z",
+      "lastSeen": "2026-12-10T03:51:59.137Z",
+      "sources": [
+        {
+          "source": "mp-direct",
+          "sourceName": "Торговая площадка MP.kz",
+          "platformCode": "MP",
+          "platformName": "MP.kz",
+          "url": "https://mp.kz/tender/269681-%D0%97%D0%B0%D0%BA%D1%83%D0%BF%D0%BA%D0%B0%20%D1%83%D1%81%D0%BB%D1%83%D0%B3%20%D0%BF%D0%BE%20%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%20%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85%20%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B2%20%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8%20%D0%B3.%D0%A2%D0%B0%D1%80%D0%B0%D0%B7"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "MP:269677",
+      "regNumber": "MP-T:192520",
+      "externalId": "MP:269677",
+      "title": "Закупка услуг по модернизации технических средств безопасности г.Усть-Каменогорск",
+      "customer": "Мобайл Телеком-Сервис",
+      "customerInn": "041140004799",
+      "customerCode": "041140004799",
+      "matchedOrgId": "",
+      "matchedOrgName": "",
+      "platformCode": "MP",
+      "platformName": "MP.kz",
+      "platformUrl": "https://mp.kz",
+      "source": "mp-direct",
+      "sourceName": "Торговая площадка MP.kz",
+      "law": "mp",
+      "price": "",
+      "priceNum": 0,
+      "published": "2026-10-12",
+      "deadline": "2026-10-14",
+      "updated": "2026-10-12",
+      "status": "К утверждению",
+      "stage": 1,
+      "phase": "archive",
+      "url": "https://mp.kz/tender/269677-%D0%97%D0%B0%D0%BA%D1%83%D0%BF%D0%BA%D0%B0%20%D1%83%D1%81%D0%BB%D1%83%D0%B3%20%D0%BF%D0%BE%20%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%20%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85%20%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B2%20%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8%20%D0%B3.%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA",
+      "keywords": [
+        "Модернизация"
+      ],
+      "matchedKeywords": [
+        "Модернизация"
+      ],
+      "enterpriseIds": [],
+      "foundAt": "2026-12-10T03:51:59.137Z",
+      "lastSeen": "2026-12-10T03:51:59.137Z",
+      "sources": [
+        {
+          "source": "mp-direct",
+          "sourceName": "Торговая площадка MP.kz",
+          "platformCode": "MP",
+          "platformName": "MP.kz",
+          "url": "https://mp.kz/tender/269677-%D0%97%D0%B0%D0%BA%D1%83%D0%BF%D0%BA%D0%B0%20%D1%83%D1%81%D0%BB%D1%83%D0%B3%20%D0%BF%D0%BE%20%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%20%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85%20%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B2%20%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8%20%D0%B3.%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "MP:269676",
+      "regNumber": "MP-T:192519",
+      "externalId": "MP:269676",
+      "title": "Закупка услуг по модернизации технических средств безопасности г.Семей",
+      "customer": "Мобайл Телеком-Сервис",
+      "customerInn": "041140004799",
+      "customerCode": "041140004799",
+      "matchedOrgId": "",
+      "matchedOrgName": "",
+      "platformCode": "MP",
+      "platformName": "MP.kz",
+      "platformUrl": "https://mp.kz",
+      "source": "mp-direct",
+      "sourceName": "Торговая площадка MP.kz",
+      "law": "mp",
+      "price": "",
+      "priceNum": 0,
+      "published": "2026-10-12",
+      "deadline": "2026-10-14",
+      "updated": "2026-10-12",
+      "status": "К утверждению",
+      "stage": 1,
+      "phase": "archive",
+      "url": "https://mp.kz/tender/269676-%D0%97%D0%B0%D0%BA%D1%83%D0%BF%D0%BA%D0%B0%20%D1%83%D1%81%D0%BB%D1%83%D0%B3%20%D0%BF%D0%BE%20%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%20%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85%20%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B2%20%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8%20%D0%B3.%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9",
+      "keywords": [
+        "Модернизация"
+      ],
+      "matchedKeywords": [
+        "Модернизация"
+      ],
+      "enterpriseIds": [],
+      "foundAt": "2026-12-10T03:51:59.138Z",
+      "lastSeen": "2026-12-10T03:51:59.138Z",
+      "sources": [
+        {
+          "source": "mp-direct",
+          "sourceName": "Торговая площадка MP.kz",
+          "platformCode": "MP",
+          "platformName": "MP.kz",
+          "url": "https://mp.kz/tender/269676-%D0%97%D0%B0%D0%BA%D1%83%D0%BF%D0%BA%D0%B0%20%D1%83%D1%81%D0%BB%D1%83%D0%B3%20%D0%BF%D0%BE%20%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%20%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85%20%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B2%20%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8%20%D0%B3.%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "MP:269675",
+      "regNumber": "MP-T:192518",
+      "externalId": "MP:269675",
+      "title": "Закупка услуг по модернизации технических средств безопасности г.Астана",
+      "customer": "Мобайл Телеком-Сервис",
+      "customerInn": "041140004799",
+      "customerCode": "041140004799",
+      "matchedOrgId": "",
+      "matchedOrgName": "",
+      "platformCode": "MP",
+      "platformName": "MP.kz",
+      "platformUrl": "https://mp.kz",
+      "source": "mp-direct",
+      "sourceName": "Торговая площадка MP.kz",
+      "law": "mp",
+      "price": "",
+      "priceNum": 0,
+      "published": "2026-10-12",
+      "deadline": "2026-10-14",
+      "updated": "2026-10-12",
+      "status": "К утверждению",
+      "stage": 1,
+      "phase": "archive",
+      "url": "https://mp.kz/tender/269675-%D0%97%D0%B0%D0%BA%D1%83%D0%BF%D0%BA%D0%B0%20%D1%83%D1%81%D0%BB%D1%83%D0%B3%20%D0%BF%D0%BE%20%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%20%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85%20%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B2%20%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8%20%D0%B3.%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0",
+      "keywords": [
+        "Модернизация"
+      ],
+      "matchedKeywords": [
+        "Модернизация"
+      ],
+      "enterpriseIds": [],
+      "foundAt": "2026-12-10T03:51:59.139Z",
+      "lastSeen": "2026-12-10T03:51:59.139Z",
+      "sources": [
+        {
+          "source": "mp-direct",
+          "sourceName": "Торговая площадка MP.kz",
+          "platformCode": "MP",
+          "platformName": "MP.kz",
+          "url": "https://mp.kz/tender/269675-%D0%97%D0%B0%D0%BA%D1%83%D0%BF%D0%BA%D0%B0%20%D1%83%D1%81%D0%BB%D1%83%D0%B3%20%D0%BF%D0%BE%20%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%20%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85%20%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B2%20%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8%20%D0%B3.%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "MP:269674",
+      "regNumber": "MP-T:192517",
+      "externalId": "MP:269674",
+      "title": "Закупка услуг по модернизации технических средств безопасности г.Павлодар",
+      "customer": "Мобайл Телеком-Сервис",
+      "customerInn": "041140004799",
+      "customerCode": "041140004799",
+      "matchedOrgId": "",
+      "matchedOrgName": "",
+      "platformCode": "MP",
+      "platformName": "MP.kz",
+      "platformUrl": "https://mp.kz",
+      "source": "mp-direct",
+      "sourceName": "Торговая площадка MP.kz",
+      "law": "mp",
+      "price": "",
+      "priceNum": 0,
+      "published": "2026-10-12",
+      "deadline": "2026-10-14",
+      "updated": "2026-10-12",
+      "status": "К утверждению",
+      "stage": 1,
+      "phase": "archive",
+      "url": "https://mp.kz/tender/269674-%D0%97%D0%B0%D0%BA%D1%83%D0%BF%D0%BA%D0%B0%20%D1%83%D1%81%D0%BB%D1%83%D0%B3%20%D0%BF%D0%BE%20%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%20%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85%20%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B2%20%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8%20%D0%B3.%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B4%D0%B0%D1%80",
+      "keywords": [
+        "Модернизация"
+      ],
+      "matchedKeywords": [
+        "Модернизация"
+      ],
+      "enterpriseIds": [],
+      "foundAt": "2026-12-10T03:51:59.140Z",
+      "lastSeen": "2026-12-10T03:51:59.140Z",
+      "sources": [
+        {
+          "source": "mp-direct",
+          "sourceName": "Торговая площадка MP.kz",
+          "platformCode": "MP",
+          "platformName": "MP.kz",
+          "url": "https://mp.kz/tender/269674-%D0%97%D0%B0%D0%BA%D1%83%D0%BF%D0%BA%D0%B0%20%D1%83%D1%81%D0%BB%D1%83%D0%B3%20%D0%BF%D0%BE%20%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%20%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85%20%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B2%20%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8%20%D0%B3.%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B4%D0%B0%D1%80"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "MP:269672",
+      "regNumber": "MP-T:192515",
+      "externalId": "MP:269672",
+      "title": "Закупка услуг по модернизации технических средств безопасности г.Караганда",
+      "customer": "Мобайл Телеком-Сервис",
+      "customerInn": "041140004799",
+      "customerCode": "041140004799",
+      "matchedOrgId": "",
+      "matchedOrgName": "",
+      "platformCode": "MP",
+      "platformName": "MP.kz",
+      "platformUrl": "https://mp.kz",
+      "source": "mp-direct",
+      "sourceName": "Торговая площадка MP.kz",
+      "law": "mp",
+      "price": "",
+      "priceNum": 0,
+      "published": "2026-10-12",
+      "deadline": "2026-10-14",
+      "updated": "2026-10-12",
+      "status": "К утверждению",
+      "stage": 1,
+      "phase": "archive",
+      "url": "https://mp.kz/tender/269672-%D0%97%D0%B0%D0%BA%D1%83%D0%BF%D0%BA%D0%B0%20%D1%83%D1%81%D0%BB%D1%83%D0%B3%20%D0%BF%D0%BE%20%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%20%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85%20%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B2%20%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8%20%D0%B3.%D0%9A%D0%B0%D1%80%D0%B0%D0%B3%D0%B0%D0%BD%D0%B4%D0%B0",
+      "keywords": [
+        "Модернизация"
+      ],
+      "matchedKeywords": [
+        "Модернизация"
+      ],
+      "enterpriseIds": [],
+      "foundAt": "2026-12-10T03:51:59.143Z",
+      "lastSeen": "2026-12-10T03:51:59.143Z",
+      "sources": [
+        {
+          "source": "mp-direct",
+          "sourceName": "Торговая площадка MP.kz",
+          "platformCode": "MP",
+          "platformName": "MP.kz",
+          "url": "https://mp.kz/tender/269672-%D0%97%D0%B0%D0%BA%D1%83%D0%BF%D0%BA%D0%B0%20%D1%83%D1%81%D0%BB%D1%83%D0%B3%20%D0%BF%D0%BE%20%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%20%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85%20%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B2%20%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8%20%D0%B3.%D0%9A%D0%B0%D1%80%D0%B0%D0%B3%D0%B0%D0%BD%D0%B4%D0%B0"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "MP:269671",
+      "regNumber": "MP-T:192514",
+      "externalId": "MP:269671",
+      "title": "Закупка услуг по модернизации технических средств безопасности г.Тобыл",
+      "customer": "Мобайл Телеком-Сервис",
+      "customerInn": "041140004799",
+      "customerCode": "041140004799",
+      "matchedOrgId": "",
+      "matchedOrgName": "",
+      "platformCode": "MP",
+      "platformName": "MP.kz",
+      "platformUrl": "https://mp.kz",
+      "source": "mp-direct",
+      "sourceName": "Торговая площадка MP.kz",
+      "law": "mp",
+      "price": "",
+      "priceNum": 0,
+      "published": "2026-10-12",
+      "deadline": "2026-10-14",
+      "updated": "2026-10-12",
+      "status": "К утверждению",
+      "stage": 1,
+      "phase": "archive",
+      "url": "https://mp.kz/tender/269671-%D0%97%D0%B0%D0%BA%D1%83%D0%BF%D0%BA%D0%B0%20%D1%83%D1%81%D0%BB%D1%83%D0%B3%20%D0%BF%D0%BE%20%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%20%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85%20%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B2%20%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8%20%D0%B3.%D0%A2%D0%BE%D0%B1%D1%8B%D0%BB",
+      "keywords": [
+        "Модернизация"
+      ],
+      "matchedKeywords": [
+        "Модернизация"
+      ],
+      "enterpriseIds": [],
+      "foundAt": "2026-12-10T03:52:00.128Z",
+      "lastSeen": "2026-12-10T03:52:00.128Z",
+      "sources": [
+        {
+          "source": "mp-direct",
+          "sourceName": "Торговая площадка MP.kz",
+          "platformCode": "MP",
+          "platformName": "MP.kz",
+          "url": "https://mp.kz/tender/269671-%D0%97%D0%B0%D0%BA%D1%83%D0%BF%D0%BA%D0%B0%20%D1%83%D1%81%D0%BB%D1%83%D0%B3%20%D0%BF%D0%BE%20%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%20%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85%20%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B2%20%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8%20%D0%B3.%D0%A2%D0%BE%D0%B1%D1%8B%D0%BB"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "MP:269594",
+      "regNumber": "MP-T:192452",
+      "externalId": "MP:269594",
+      "title": "Модернизация средств доступа к стационарным платформам",
+      "customer": "Carlsberg Kazakhstan (Карлсберг Казахстан)",
+      "customerInn": "981040000728",
+      "customerCode": "981040000728",
+      "matchedOrgId": "",
+      "matchedOrgName": "",
+      "platformCode": "MP",
+      "platformName": "MP.kz",
+      "platformUrl": "https://mp.kz",
+      "source": "mp-direct",
+      "sourceName": "Торговая площадка MP.kz",
+      "law": "mp",
+      "price": "15 000 000 ₸",
+      "priceNum": 15000000,
+      "published": "2026-10-09",
+      "deadline": "2026-10-16",
+      "updated": "2026-10-09",
+      "status": "Несостоявшийся",
+      "stage": 1,
+      "phase": "archive",
+      "url": "https://mp.kz/tender/269594-%D0%9C%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B2%20%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%B0%20%D0%BA%20%D1%81%D1%82%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D1%80%D0%BD%D1%8B%D0%BC%20%D0%BF%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D0%BC",
+      "keywords": [
+        "Модернизация"
+      ],
+      "matchedKeywords": [
+        "Модернизация"
+      ],
+      "enterpriseIds": [],
+      "foundAt": "2026-12-10T03:52:00.129Z",
+      "lastSeen": "2026-12-10T03:52:00.129Z",
+      "sources": [
+        {
+          "source": "mp-direct",
+          "sourceName": "Торговая площадка MP.kz",
+          "platformCode": "MP",
+          "platformName": "MP.kz",
+          "url": "https://mp.kz/tender/269594-%D0%9C%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B2%20%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%B0%20%D0%BA%20%D1%81%D1%82%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D1%80%D0%BD%D1%8B%D0%BC%20%D0%BF%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D0%BC"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "MP:269582",
+      "regNumber": "MP-T:192440",
+      "externalId": "MP:269582",
+      "title": "Торг для выбора поставщика на проектирование, поставку, монтаж и пуско-наладку систем охранно-пожарной сигнализации в Филиалах АО «Bereke Bank» (ДБ Lesha Bank LLC (Public)) (модернизация существующих систем охранно-пожарной сигнализации)",
+      "customer": "Bereke Bank (дочерний банк Lesha Bank LLC (Public))",
+      "customerInn": "930740000137",
+      "customerCode": "930740000137",
+      "matchedOrgId": "",
+      "matchedOrgName": "",
+      "platformCode": "MP",
+      "platformName": "MP.kz",
+      "platformUrl": "https://mp.kz",
+      "source": "mp-direct",
+      "sourceName": "Торговая площадка MP.kz",
+      "law": "mp",
+      "price": "43 331 330 ₸",
+      "priceNum": 43331330,
+      "published": "2026-10-09",
+      "deadline": "2026-10-13",
+      "updated": "2026-10-09",
+      "status": "Состоявшийся",
+      "stage": 1,
+      "phase": "archive",
+      "url": "https://mp.kz/tender/269582-%D0%A2%D0%BE%D1%80%D0%B3%20%D0%B4%D0%BB%D1%8F%20%D0%B2%D1%8B%D0%B1%D0%BE%D1%80%D0%B0%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%89%D0%B8%D0%BA%D0%B0%20%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%2C%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D1%83%2C%20%D0%BC%D0%BE%D0%BD%D1%82%D0%B0%D0%B6%20%D0%B8%20%D0%BF%D1%83%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BB%D0%B0%D0%B4%D0%BA%D1%83%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%20%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%BD%D0%BE-%D0%BF%D0%BE%D0%B6%D0%B0%D1%80%D0%BD%D0%BE%D0%B9%20%D1%81%D0%B8%D0%B3%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%20%D0%B2%20%D0%A4%D0%B8%D0%BB%D0%B8%D0%B0%D0%BB%D0%B0%D1%85%20%D0%90%D0%9E%20%C2%ABBereke%20Bank%C2%BB%20%28%D0%94%D0%91%20Lesha%20Bank%20LLC%20%28Public%29%29%20%20%28%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20%D1%81%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D1%83%D1%8E%D1%89%D0%B8%D1%85%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%20%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%BD%D0%BE-%D0%BF%D0%BE%D0%B6%D0%B0%D1%80%D0%BD%D0%BE%D0%B9%20%D1%81%D0%B8%D0%B3%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%29",
+      "keywords": [
+        "Модернизация"
+      ],
+      "matchedKeywords": [
+        "Модернизация"
+      ],
+      "enterpriseIds": [],
+      "foundAt": "2026-12-10T03:52:00.130Z",
+      "lastSeen": "2026-12-10T03:52:00.130Z",
+      "sources": [
+        {
+          "source": "mp-direct",
+          "sourceName": "Торговая площадка MP.kz",
+          "platformCode": "MP",
+          "platformName": "MP.kz",
+          "url": "https://mp.kz/tender/269582-%D0%A2%D0%BE%D1%80%D0%B3%20%D0%B4%D0%BB%D1%8F%20%D0%B2%D1%8B%D0%B1%D0%BE%D1%80%D0%B0%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%89%D0%B8%D0%BA%D0%B0%20%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%2C%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D1%83%2C%20%D0%BC%D0%BE%D0%BD%D1%82%D0%B0%D0%B6%20%D0%B8%20%D0%BF%D1%83%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BB%D0%B0%D0%B4%D0%BA%D1%83%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%20%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%BD%D0%BE-%D0%BF%D0%BE%D0%B6%D0%B0%D1%80%D0%BD%D0%BE%D0%B9%20%D1%81%D0%B8%D0%B3%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%20%D0%B2%20%D0%A4%D0%B8%D0%BB%D0%B8%D0%B0%D0%BB%D0%B0%D1%85%20%D0%90%D0%9E%20%C2%ABBereke%20Bank%C2%BB%20%28%D0%94%D0%91%20Lesha%20Bank%20LLC%20%28Public%29%29%20%20%28%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20%D1%81%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D1%83%D1%8E%D1%89%D0%B8%D1%85%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%20%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%BD%D0%BE-%D0%BF%D0%BE%D0%B6%D0%B0%D1%80%D0%BD%D0%BE%D0%B9%20%D1%81%D0%B8%D0%B3%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%29"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "SKPI:6166582366",
+      "regNumber": "SK-A:1278821",
+      "externalId": "SKPI:6166582366",
+      "title": "Работы по ремонту/модернизации контрольно-измерительных приборов и автоматики и аналогичных измерительных средств и оборудования",
+      "customer": "Акционерное общество \"Интергаз Центральная Азия\"",
+      "customerInn": "",
+      "customerCode": "",
+      "matchedOrgId": "",
+      "matchedOrgName": "",
+      "platformCode": "SK",
+      "platformName": "Закупки «Самрук-Казына»",
+      "platformUrl": "https://zakup.sk.kz",
+      "source": "samruk-direct",
+      "sourceName": "Портал закупок «Самрук-Казына»",
+      "law": "sk",
+      "price": "29 800 000 ₸",
+      "priceNum": 29800000,
+      "published": "2026-12-01",
+      "deadline": "",
+      "updated": "2026-12-01",
+      "status": "План закупок · INITIAL",
+      "stage": 1,
+      "phase": "active",
+      "url": "https://zakup.sk.kz/#/ext?tabs=plan",
+      "keywords": [
+        "Модернизация",
+        "Ремонт"
+      ],
+      "matchedKeywords": [
+        "Модернизация",
+        "Ремонт"
+      ],
+      "enterpriseIds": [],
+      "foundAt": "2026-12-10T03:52:17.513Z",
+      "lastSeen": "2026-12-10T03:52:17.513Z",
+      "sources": [
+        {
+          "source": "samruk-direct",
+          "sourceName": "Портал закупок «Самрук-Казына»",
+          "platformCode": "SK",
+          "platformName": "Закупки «Самрук-Казына»",
+          "url": "https://zakup.sk.kz/#/ext?tabs=plan"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "SKPI:6166641287",
+      "regNumber": "SK-A:1278817",
+      "externalId": "SKPI:6166641287",
+      "title": "Работы по капитальному ремонту/реконструкции линий электропередач и аналогичного линейного оборудования/объектов",
+      "customer": "Акционерное общество \"Интергаз Центральная Азия\"",
+      "customerInn": "",
+      "customerCode": "",
+      "matchedOrgId": "",
+      "matchedOrgName": "",
+      "platformCode": "SK",
+      "platformName": "Закупки «Самрук-Казына»",
+      "platformUrl": "https://zakup.sk.kz",
+      "source": "samruk-direct",
+      "sourceName": "Портал закупок «Самрук-Казына»",
+      "law": "sk",
+      "price": "80 000 000 ₸",
+      "priceNum": 80000000,
+      "published": "2026-12-01",
+      "deadline": "",
+      "updated": "2026-12-01",
+      "status": "План закупок · INITIAL",
+      "stage": 1,
+      "phase": "active",
+      "url": "https://zakup.sk.kz/#/ext?tabs=plan",
+      "keywords": [
+        "Ремонт"
+      ],
+      "matchedKeywords": [
+        "Ремонт"
+      ],
+      "enterpriseIds": [],
+      "foundAt": "2026-12-10T03:52:17.532Z",
+      "lastSeen": "2026-12-10T03:52:17.532Z",
+      "sources": [
+        {
+          "source": "samruk-direct",
+          "sourceName": "Портал закупок «Самрук-Казына»",
+          "platformCode": "SK",
+          "platformName": "Закупки «Самрук-Казына»",
+          "url": "https://zakup.sk.kz/#/ext?tabs=plan"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "SKPI:6166641286",
+      "regNumber": "SK-A:1278817",
+      "externalId": "SKPI:6166641286",
+      "title": "Работы по капитальному ремонту/реконструкции линий электропередач и аналогичного линейного оборудования/объектов",
+      "customer": "Акционерное общество \"Интергаз Центральная Азия\"",
+      "customerInn": "",
+      "customerCode": "",
+      "matchedOrgId": "",
+      "matchedOrgName": "",
+      "platformCode": "SK",
+      "platformName": "Закупки «Самрук-Казына»",
+      "platformUrl": "https://zakup.sk.kz",
+      "source": "samruk-direct",
+      "sourceName": "Портал закупок «Самрук-Казына»",
+      "law": "sk",
+      "price": "147 514 235 ₸",
+      "priceNum": 147514235,
+      "published": "2026-12-01",
+      "deadline": "",
+      "updated": "2026-12-01",
+      "status": "План закупок · INITIAL",
+      "stage": 1,
+      "phase": "active",
+      "url": "https://zakup.sk.kz/#/ext?tabs=plan",
+      "keywords": [
+        "Ремонт"
+      ],
+      "matchedKeywords": [
+        "Ремонт"
+      ],
+      "enterpriseIds": [],
+      "foundAt": "2026-12-10T03:52:17.916Z",
+      "lastSeen": "2026-12-10T03:52:17.916Z",
+      "sources": [
+        {
+          "source": "samruk-direct",
+          "sourceName": "Портал закупок «Самрук-Казына»",
+          "platformCode": "SK",
+          "platformName": "Закупки «Самрук-Казына»",
+          "url": "https://zakup.sk.kz/#/ext?tabs=plan"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "SKPI:6166582365",
+      "regNumber": "SK-A:1278817",
+      "externalId": "SKPI:6166582365",
+      "title": "Работы по капитальному ремонту/реконструкции линий электропередач и аналогичного линейного оборудования/объектов",
+      "customer": "Акционерное общество \"Интергаз Центральная Азия\"",
+      "customerInn": "",
+      "customerCode": "",
+      "matchedOrgId": "",
+      "matchedOrgName": "",
+      "platformCode": "SK",
+      "platformName": "Закупки «Самрук-Казына»",
+      "platformUrl": "https://zakup.sk.kz",
+      "source": "samruk-direct",
+      "sourceName": "Портал закупок «Самрук-Казына»",
+      "law": "sk",
+      "price": "57 815 000 ₸",
+      "priceNum": 57815000,
+      "published": "2026-12-01",
+      "deadline": "",
+      "updated": "2026-12-01",
+      "status": "План закупок · INITIAL",
+      "stage": 1,
+      "phase": "active",
+      "url": "https://zakup.sk.kz/#/ext?tabs=plan",
+      "keywords": [
+        "Ремонт"
+      ],
+      "matchedKeywords": [
+        "Ремонт"
+      ],
+      "enterpriseIds": [],
+      "foundAt": "2026-12-10T03:52:17.918Z",
+      "lastSeen": "2026-12-10T03:52:17.919Z",
+      "sources": [
+        {
+          "source": "samruk-direct",
+          "sourceName": "Портал закупок «Самрук-Казына»",
+          "platformCode": "SK",
+          "platformName": "Закупки «Самрук-Казына»",
+          "url": "https://zakup.sk.kz/#/ext?tabs=plan"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "SKPI:6151292951",
+      "regNumber": "SK-A:1278812",
+      "externalId": "SKPI:6151292951",
+      "title": "Работы по ремонту/модернизации радиоаппаратуры и оборудования",
+      "customer": "Акционерное общество \"Национальная компания \"Қазақстан темір жолы\"",
+      "customerInn": "",
+      "customerCode": "",
+      "matchedOrgId": "",
+      "matchedOrgName": "",
+      "platformCode": "SK",
+      "platformName": "Закупки «Самрук-Казына»",
+      "platformUrl": "https://zakup.sk.kz",
+      "source": "samruk-direct",
+      "sourceName": "Портал закупок «Самрук-Казына»",
+      "law": "sk",
+      "price": "450 000 ₸",
+      "priceNum": 450000,
+      "published": "2026-12-01",
+      "deadline": "",
+      "updated": "2026-12-01",
+      "status": "План закупок · INITIAL",
+      "stage": 1,
+      "phase": "active",
+      "url": "https://zakup.sk.kz/#/ext?tabs=plan",
+      "keywords": [
+        "Модернизация",
+        "Ремонт"
+      ],
+      "matchedKeywords": [
+        "Модернизация",
+        "Ремонт"
+      ],
+      "enterpriseIds": [],
+      "foundAt": "2026-12-10T03:52:17.929Z",
+      "lastSeen": "2026-12-10T03:52:17.929Z",
+      "sources": [
+        {
+          "source": "samruk-direct",
+          "sourceName": "Портал закупок «Самрук-Казына»",
+          "platformCode": "SK",
+          "platformName": "Закупки «Самрук-Казына»",
+          "url": "https://zakup.sk.kz/#/ext?tabs=plan"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "SKPI:6083668488",
+      "regNumber": "SK-A:1268645",
+      "externalId": "SKPI:6083668488",
+      "title": "Работы по ремонту автотранспортных средств/систем/узлов/агрегатов, кроме автотранспортных средств для лиц с инвалидностью",
+      "customer": "Акционерное общество \"Вагонсервис\"",
+      "customerInn": "",
+      "customerCode": "",
+      "matchedOrgId": "",
+      "matchedOrgName": "",
+      "platformCode": "SK",
+      "platformName": "Закупки «Самрук-Казына»",
+      "platformUrl": "https://zakup.sk.kz",
+      "source": "samruk-direct",
+      "sourceName": "Портал закупок «Самрук-Казына»",
+      "law": "sk",
+      "price": "1 200 000 ₸",
+      "priceNum": 1200000,
+      "published": "2026-11-01",
+      "deadline": "",
+      "updated": "2026-11-01",
+      "status": "План закупок · EXECUTED",
+      "stage": 1,
+      "phase": "active",
+      "url": "https://zakup.sk.kz/#/ext?tabs=plan",
+      "keywords": [
+        "Ремонт"
+      ],
+      "matchedKeywords": [
+        "Ремонт"
+      ],
+      "enterpriseIds": [],
+      "foundAt": "2026-12-10T03:52:19.965Z",
+      "lastSeen": "2026-12-10T03:52:19.965Z",
+      "sources": [
+        {
+          "source": "samruk-direct",
+          "sourceName": "Портал закупок «Самрук-Казына»",
+          "platformCode": "SK",
+          "platformName": "Закупки «Самрук-Казына»",
+          "url": "https://zakup.sk.kz/#/ext?tabs=plan"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "SKPI:5306160601",
+      "regNumber": "SK-A:1201227",
+      "externalId": "SKPI:5306160601",
+      "title": "Работы по ремонту/модернизации компьютерной/периферийной оргтехники/оборудования и их частей",
+      "customer": "Акционерное общество \"Национальная компания \"Қазақстан темір жолы\"",
+      "customerInn": "",
+      "customerCode": "",
+      "matchedOrgId": "",
+      "matchedOrgName": "",
+      "platformCode": "SK",
+      "platformName": "Закупки «Самрук-Казына»",
+      "platformUrl": "https://zakup.sk.kz",
+      "source": "samruk-direct",
+      "sourceName": "Портал закупок «Самрук-Казына»",
+      "law": "sk",
+      "price": "39 000 ₸",
+      "priceNum": 39000,
+      "published": "2026-03-01",
+      "deadline": "",
+      "updated": "2026-03-01",
+      "status": "План закупок · EXECUTED",
+      "stage": 1,
+      "phase": "active",
+      "url": "https://zakup.sk.kz/#/ext?tabs=plan",
+      "keywords": [
+        "Модернизация",
+        "Ремонт"
+      ],
+      "matchedKeywords": [
+        "Модернизация",
+        "Ремонт"
+      ],
+      "enterpriseIds": [],
+      "foundAt": "2026-12-10T03:52:19.966Z",
+      "lastSeen": "2026-12-10T03:52:19.966Z",
+      "sources": [
+        {
+          "source": "samruk-direct",
+          "sourceName": "Портал закупок «Самрук-Казына»",
+          "platformCode": "SK",
+          "platformName": "Закупки «Самрук-Казына»",
+          "url": "https://zakup.sk.kz/#/ext?tabs=plan"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "SKPI:5306160602",
+      "regNumber": "SK-A:1201227",
+      "externalId": "SKPI:5306160602",
+      "title": "Работы по ремонту/модернизации компьютерной/периферийной оргтехники/оборудования и их частей",
+      "customer": "Акционерное общество \"Национальная компания \"Қазақстан темір жолы\"",
+      "customerInn": "",
+      "customerCode": "",
+      "matchedOrgId": "",
+      "matchedOrgName": "",
+      "platformCode": "SK",
+      "platformName": "Закупки «Самрук-Казына»",
+      "platformUrl": "https://zakup.sk.kz",
+      "source": "samruk-direct",
+      "sourceName": "Портал закупок «Самрук-Казына»",
+      "law": "sk",
+      "price": "36 000 ₸",
+      "priceNum": 36000,
+      "published": "2026-03-01",
+      "deadline": "",
+      "updated": "2026-03-01",
+      "status": "План закупок · EXECUTED",
+      "stage": 1,
+      "phase": "active",
+      "url": "https://zakup.sk.kz/#/ext?tabs=plan",
+      "keywords": [
+        "Модернизация",
+        "Ремонт"
+      ],
+      "matchedKeywords": [
+        "Модернизация",
+        "Ремонт"
+      ],
+      "enterpriseIds": [],
+      "foundAt": "2026-12-10T03:52:19.969Z",
+      "lastSeen": "2026-12-10T03:52:19.969Z",
+      "sources": [
+        {
+          "source": "samruk-direct",
+          "sourceName": "Портал закупок «Самрук-Казына»",
+          "platformCode": "SK",
+          "platformName": "Закупки «Самрук-Казына»",
+          "url": "https://zakup.sk.kz/#/ext?tabs=plan"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "SKPI:5306160249",
+      "regNumber": "SK-A:1201227",
+      "externalId": "SKPI:5306160249",
+      "title": "Работы по ремонту/модернизации компьютерной/периферийной оргтехники/оборудования и их частей",
+      "customer": "Акционерное общество \"Национальная компания \"Қазақстан темір жолы\"",
+      "customerInn": "",
+      "customerCode": "",
+      "matchedOrgId": "",
+      "matchedOrgName": "",
+      "platformCode": "SK",
+      "platformName": "Закупки «Самрук-Казына»",
+      "platformUrl": "https://zakup.sk.kz",
+      "source": "samruk-direct",
+      "sourceName": "Портал закупок «Самрук-Казына»",
+      "law": "sk",
+      "price": "210 000 ₸",
+      "priceNum": 210000,
+      "published": "2026-03-01",
+      "deadline": "",
+      "updated": "2026-03-01",
+      "status": "План закупок · EXECUTED",
+      "stage": 1,
+      "phase": "active",
+      "url": "https://zakup.sk.kz/#/ext?tabs=plan",
+      "keywords": [
+        "Модернизация",
+        "Ремонт"
+      ],
+      "matchedKeywords": [
+        "Модернизация",
+        "Ремонт"
+      ],
+      "enterpriseIds": [],
+      "foundAt": "2026-12-10T03:52:19.970Z",
+      "lastSeen": "2026-12-10T03:52:19.970Z",
+      "sources": [
+        {
+          "source": "samruk-direct",
+          "sourceName": "Портал закупок «Самрук-Казына»",
+          "platformCode": "SK",
+          "platformName": "Закупки «Самрук-Казына»",
+          "url": "https://zakup.sk.kz/#/ext?tabs=plan"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "SKPI:5306160250",
+      "regNumber": "SK-A:1201227",
+      "externalId": "SKPI:5306160250",
+      "title": "Работы по ремонту/модернизации компьютерной/периферийной оргтехники/оборудования и их частей",
+      "customer": "Акционерное общество \"Национальная компания \"Қазақстан темір жолы\"",
+      "customerInn": "",
+      "customerCode": "",
+      "matchedOrgId": "",
+      "matchedOrgName": "",
+      "platformCode": "SK",
+      "platformName": "Закупки «Самрук-Казына»",
+      "platformUrl": "https://zakup.sk.kz",
+      "source": "samruk-direct",
+      "sourceName": "Портал закупок «Самрук-Казына»",
+      "law": "sk",
+      "price": "39 000 ₸",
+      "priceNum": 39000,
+      "published": "2026-03-01",
+      "deadline": "",
+      "updated": "2026-03-01",
+      "status": "План закупок · EXECUTED",
+      "stage": 1,
+      "phase": "active",
+      "url": "https://zakup.sk.kz/#/ext?tabs=plan",
+      "keywords": [
+        "Модернизация",
+        "Ремонт"
+      ],
+      "matchedKeywords": [
+        "Модернизация",
+        "Ремонт"
+      ],
+      "enterpriseIds": [],
+      "foundAt": "2026-12-10T03:52:19.972Z",
+      "lastSeen": "2026-12-10T03:52:19.972Z",
+      "sources": [
+        {
+          "source": "samruk-direct",
+          "sourceName": "Портал закупок «Самрук-Казына»",
+          "platformCode": "SK",
+          "platformName": "Закупки «Самрук-Казына»",
+          "url": "https://zakup.sk.kz/#/ext?tabs=plan"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "SKPI:5306160605",
+      "regNumber": "SK-A:1201227",
+      "externalId": "SKPI:5306160605",
+      "title": "Работы по ремонту/модернизации компьютерной/периферийной оргтехники/оборудования и их частей",
+      "customer": "Акционерное общество \"Национальная компания \"Қазақстан темір жолы\"",
+      "customerInn": "",
+      "customerCode": "",
+      "matchedOrgId": "",
+      "matchedOrgName": "",
+      "platformCode": "SK",
+      "platformName": "Закупки «Самрук-Казына»",
+      "platformUrl": "https://zakup.sk.kz",
+      "source": "samruk-direct",
+      "sourceName": "Портал закупок «Самрук-Казына»",
+      "law": "sk",
+      "price": "36 000 ₸",
+      "priceNum": 36000,
+      "published": "2026-03-01",
+      "deadline": "",
+      "updated": "2026-03-01",
+      "status": "План закупок · EXECUTED",
+      "stage": 1,
+      "phase": "active",
+      "url": "https://zakup.sk.kz/#/ext?tabs=plan",
+      "keywords": [
+        "Модернизация",
+        "Ремонт"
+      ],
+      "matchedKeywords": [
+        "Модернизация",
+        "Ремонт"
+      ],
+      "enterpriseIds": [],
+      "foundAt": "2026-12-10T03:52:19.974Z",
+      "lastSeen": "2026-12-10T03:52:19.974Z",
+      "sources": [
+        {
+          "source": "samruk-direct",
+          "sourceName": "Портал закупок «Самрук-Казына»",
+          "platformCode": "SK",
+          "platformName": "Закупки «Самрук-Казына»",
+          "url": "https://zakup.sk.kz/#/ext?tabs=plan"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "SKPI:5306160606",
+      "regNumber": "SK-A:1201227",
+      "externalId": "SKPI:5306160606",
+      "title": "Работы по ремонту/модернизации компьютерной/периферийной оргтехники/оборудования и их частей",
+      "customer": "Акционерное общество \"Национальная компания \"Қазақстан темір жолы\"",
+      "customerInn": "",
+      "customerCode": "",
+      "matchedOrgId": "",
+      "matchedOrgName": "",
+      "platformCode": "SK",
+      "platformName": "Закупки «Самрук-Казына»",
+      "platformUrl": "https://zakup.sk.kz",
+      "source": "samruk-direct",
+      "sourceName": "Портал закупок «Самрук-Казына»",
+      "law": "sk",
+      "price": "36 000 ₸",
+      "priceNum": 36000,
+      "published": "2026-03-01",
+      "deadline": "",
+      "updated": "2026-03-01",
+      "status": "План закупок · EXECUTED",
+      "stage": 1,
+      "phase": "active",
+      "url": "https://zakup.sk.kz/#/ext?tabs=plan",
+      "keywords": [
+        "Модернизация",
+        "Ремонт"
+      ],
+      "matchedKeywords": [
+        "Модернизация",
+        "Ремонт"
+      ],
+      "enterpriseIds": [],
+      "foundAt": "2026-12-10T03:52:19.975Z",
+      "lastSeen": "2026-12-10T03:52:19.975Z",
+      "sources": [
+        {
+          "source": "samruk-direct",
+          "sourceName": "Портал закупок «Самрук-Казына»",
+          "platformCode": "SK",
+          "platformName": "Закупки «Самрук-Казына»",
+          "url": "https://zakup.sk.kz/#/ext?tabs=plan"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "SKPI:5306160603",
+      "regNumber": "SK-A:1201227",
+      "externalId": "SKPI:5306160603",
+      "title": "Работы по ремонту/модернизации компьютерной/периферийной оргтехники/оборудования и их частей",
+      "customer": "Акционерное общество \"Национальная компания \"Қазақстан темір жолы\"",
+      "customerInn": "",
+      "customerCode": "",
+      "matchedOrgId": "",
+      "matchedOrgName": "",
+      "platformCode": "SK",
+      "platformName": "Закупки «Самрук-Казына»",
+      "platformUrl": "https://zakup.sk.kz",
+      "source": "samruk-direct",
+      "sourceName": "Портал закупок «Самрук-Казына»",
+      "law": "sk",
+      "price": "36 000 ₸",
+      "priceNum": 36000,
+      "published": "2026-03-01",
+      "deadline": "",
+      "updated": "2026-03-01",
+      "status": "План закупок · EXECUTED",
+      "stage": 1,
+      "phase": "active",
+      "url": "https://zakup.sk.kz/#/ext?tabs=plan",
+      "keywords": [
+        "Модернизация",
+        "Ремонт"
+      ],
+      "matchedKeywords": [
+        "Модернизация",
+        "Ремонт"
+      ],
+      "enterpriseIds": [],
+      "foundAt": "2026-12-10T03:52:19.976Z",
+      "lastSeen": "2026-12-10T03:52:19.976Z",
+      "sources": [
+        {
+          "source": "samruk-direct",
+          "sourceName": "Портал закупок «Самрук-Казына»",
+          "platformCode": "SK",
+          "platformName": "Закупки «Самрук-Казына»",
+          "url": "https://zakup.sk.kz/#/ext?tabs=plan"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "SKPI:5306160604",
+      "regNumber": "SK-A:1201227",
+      "externalId": "SKPI:5306160604",
+      "title": "Работы по ремонту/модернизации компьютерной/периферийной оргтехники/оборудования и их частей",
+      "customer": "Акционерное общество \"Национальная компания \"Қазақстан темір жолы\"",
+      "customerInn": "",
+      "customerCode": "",
+      "matchedOrgId": "",
+      "matchedOrgName": "",
+      "platformCode": "SK",
+      "platformName": "Закупки «Самрук-Казына»",
+      "platformUrl": "https://zakup.sk.kz",
+      "source": "samruk-direct",
+      "sourceName": "Портал закупок «Самрук-Казына»",
+      "law": "sk",
+      "price": "36 000 ₸",
+      "priceNum": 36000,
+      "published": "2026-03-01",
+      "deadline": "",
+      "updated": "2026-03-01",
+      "status": "План закупок · EXECUTED",
+      "stage": 1,
+      "phase": "active",
+      "url": "https://zakup.sk.kz/#/ext?tabs=plan",
+      "keywords": [
+        "Модернизация",
+        "Ремонт"
+      ],
+      "matchedKeywords": [
+        "Модернизация",
+        "Ремонт"
+      ],
+      "enterpriseIds": [],
+      "foundAt": "2026-12-10T03:52:19.977Z",
+      "lastSeen": "2026-12-10T03:52:19.977Z",
+      "sources": [
+        {
+          "source": "samruk-direct",
+          "sourceName": "Портал закупок «Самрук-Казына»",
+          "platformCode": "SK",
+          "platformName": "Закупки «Самрук-Казына»",
+          "url": "https://zakup.sk.kz/#/ext?tabs=plan"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "SKPI:5306160609",
+      "regNumber": "SK-A:1201227",
+      "externalId": "SKPI:5306160609",
+      "title": "Работы по ремонту/модернизации компьютерной/периферийной оргтехники/оборудования и их частей",
+      "customer": "Акционерное общество \"Национальная компания \"Қазақстан темір жолы\"",
+      "customerInn": "",
+      "customerCode": "",
+      "matchedOrgId": "",
+      "matchedOrgName": "",
+      "platformCode": "SK",
+      "platformName": "Закупки «Самрук-Казына»",
+      "platformUrl": "https://zakup.sk.kz",
+      "source": "samruk-direct",
+      "sourceName": "Портал закупок «Самрук-Казына»",
+      "law": "sk",
+      "price": "36 000 ₸",
+      "priceNum": 36000,
+      "published": "2026-03-01",
+      "deadline": "",
+      "updated": "2026-03-01",
+      "status": "План закупок · EXECUTED",
+      "stage": 1,
+      "phase": "active",
+      "url": "https://zakup.sk.kz/#/ext?tabs=plan",
+      "keywords": [
+        "Модернизация",
+        "Ремонт"
+      ],
+      "matchedKeywords": [
+        "Модернизация",
+        "Ремонт"
+      ],
+      "enterpriseIds": [],
+      "foundAt": "2026-12-10T03:52:19.978Z",
+      "lastSeen": "2026-12-10T03:52:19.978Z",
+      "sources": [
+        {
+          "source": "samruk-direct",
+          "sourceName": "Портал закупок «Самрук-Казына»",
+          "platformCode": "SK",
+          "platformName": "Закупки «Самрук-Казына»",
+          "url": "https://zakup.sk.kz/#/ext?tabs=plan"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "SKPI:5306160607",
+      "regNumber": "SK-A:1201227",
+      "externalId": "SKPI:5306160607",
+      "title": "Работы по ремонту/модернизации компьютерной/периферийной оргтехники/оборудования и их частей",
+      "customer": "Акционерное общество \"Национальная компания \"Қазақстан темір жолы\"",
+      "customerInn": "",
+      "customerCode": "",
+      "matchedOrgId": "",
+      "matchedOrgName": "",
+      "platformCode": "SK",
+      "platformName": "Закупки «Самрук-Казына»",
+      "platformUrl": "https://zakup.sk.kz",
+      "source": "samruk-direct",
+      "sourceName": "Портал закупок «Самрук-Казына»",
+      "law": "sk",
+      "price": "36 000 ₸",
+      "priceNum": 36000,
+      "published": "2026-03-01",
+      "deadline": "",
+      "updated": "2026-03-01",
+      "status": "План закупок · EXECUTED",
+      "stage": 1,
+      "phase": "active",
+      "url": "https://zakup.sk.kz/#/ext?tabs=plan",
+      "keywords": [
+        "Модернизация",
+        "Ремонт"
+      ],
+      "matchedKeywords": [
+        "Модернизация",
+        "Ремонт"
+      ],
+      "enterpriseIds": [],
+      "foundAt": "2026-12-10T03:52:19.978Z",
+      "lastSeen": "2026-12-10T03:52:19.978Z",
+      "sources": [
+        {
+          "source": "samruk-direct",
+          "sourceName": "Портал закупок «Самрук-Казына»",
+          "platformCode": "SK",
+          "platformName": "Закупки «Самрук-Казына»",
+          "url": "https://zakup.sk.kz/#/ext?tabs=plan"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "SKPI:5306160608",
+      "regNumber": "SK-A:1201227",
+      "externalId": "SKPI:5306160608",
+      "title": "Работы по ремонту/модернизации компьютерной/периферийной оргтехники/оборудования и их частей",
+      "customer": "Акционерное общество \"Национальная компания \"Қазақстан темір жолы\"",
+      "customerInn": "",
+      "customerCode": "",
+      "matchedOrgId": "",
+      "matchedOrgName": "",
+      "platformCode": "SK",
+      "platformName": "Закупки «Самрук-Казына»",
+      "platformUrl": "https://zakup.sk.kz",
+      "source": "samruk-direct",
+      "sourceName": "Портал закупок «Самрук-Казына»",
+      "law": "sk",
+      "price": "36 000 ₸",
+      "priceNum": 36000,
+      "published": "2026-03-01",
+      "deadline": "",
+      "updated": "2026-03-01",
+      "status": "План закупок · EXECUTED",
+      "stage": 1,
+      "phase": "active",
+      "url": "https://zakup.sk.kz/#/ext?tabs=plan",
+      "keywords": [
+        "Модернизация",
+        "Ремонт"
+      ],
+      "matchedKeywords": [
+        "Модернизация",
+        "Ремонт"
+      ],
+      "enterpriseIds": [],
+      "foundAt": "2026-12-10T03:52:19.979Z",
+      "lastSeen": "2026-12-10T03:52:19.979Z",
+      "sources": [
+        {
+          "source": "samruk-direct",
+          "sourceName": "Портал закупок «Самрук-Казына»",
+          "platformCode": "SK",
+          "platformName": "Закупки «Самрук-Казына»",
+          "url": "https://zakup.sk.kz/#/ext?tabs=plan"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "SKPI:5664186300",
+      "regNumber": "SK-A:1231029",
+      "externalId": "SKPI:5664186300",
+      "title": "Работы по ремонту/модернизации станков и аналогичного оборудования и приспособлений",
+      "customer": "Акционерное общество \"Национальная компания \"Қазақстан темір жолы\"",
+      "customerInn": "",
+      "customerCode": "",
+      "matchedOrgId": "",
+      "matchedOrgName": "",
+      "platformCode": "SK",
+      "platformName": "Закупки «Самрук-Казына»",
+      "platformUrl": "https://zakup.sk.kz",
+      "source": "samruk-direct",
+      "sourceName": "Портал закупок «Самрук-Казына»",
+      "law": "sk",
+      "price": "2 018 668,85 ₸",
+      "priceNum": 2018668.85,
+      "published": "2026-06-01",
+      "deadline": "",
+      "updated": "2026-06-01",
+      "status": "План закупок · EXECUTED",
+      "stage": 1,
+      "phase": "active",
+      "url": "https://zakup.sk.kz/#/ext?tabs=plan",
+      "keywords": [
+        "Модернизация",
+        "Ремонт"
+      ],
+      "matchedKeywords": [
+        "Модернизация",
+        "Ремонт"
+      ],
+      "enterpriseIds": [],
+      "foundAt": "2026-12-10T03:52:19.982Z",
+      "lastSeen": "2026-12-10T03:52:19.982Z",
+      "sources": [
+        {
+          "source": "samruk-direct",
+          "sourceName": "Портал закупок «Самрук-Казына»",
+          "platformCode": "SK",
+          "platformName": "Закупки «Самрук-Казына»",
+          "url": "https://zakup.sk.kz/#/ext?tabs=plan"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "SKPI:6088062901",
+      "regNumber": "SK-A:1245085",
+      "externalId": "SKPI:6088062901",
+      "title": "Работы по среднему ремонту автомобильной дороги",
+      "customer": "Акционерное общество \"Казахстанская компания по управлению электрическими сетями\" (Кazakhstan Electricity Grid Operating Company) \"KEGOC\"",
+      "customerInn": "",
+      "customerCode": "",
+      "matchedOrgId": "H-KEGOC",
+      "matchedOrgName": "Казахстанская компания по управлению электрическими сетями",
+      "platformCode": "SK",
+      "platformName": "Закупки «Самрук-Казына»",
+      "platformUrl": "https://zakup.sk.kz",
+      "source": "samruk-direct",
+      "sourceName": "Портал закупок «Самрук-Казына»",
+      "law": "sk",
+      "price": "9 877 777 ₸",
+      "priceNum": 9877777,
+      "published": "2026-04-01",
+      "deadline": "",
+      "updated": "2026-04-01",
+      "status": "План закупок · EXECUTED",
+      "stage": 1,
+      "phase": "active",
+      "url": "https://zakup.sk.kz/#/ext?tabs=plan",
+      "keywords": [
+        "Ремонт"
+      ],
+      "matchedKeywords": [
+        "Ремонт"
+      ],
+      "enterpriseIds": [
+        "H-KEGOC"
+      ],
+      "foundAt": "2026-12-10T03:52:19.994Z",
+      "lastSeen": "2026-12-10T03:52:19.994Z",
       "sources": [
         {
           "source": "samruk-direct",

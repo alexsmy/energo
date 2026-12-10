@@ -1,0 +1,13 @@
+{
+ "C-SHULBA": {"inn":"970940002871","ceo":"Кундаков Серик Кумаккалиевич (Генеральный директор)","phone":"+7 (72353) 6-20-02","email":"reception@shges.kz","site":"https://shges.kz"},
+ "C-BGES": {"inn":"961240000147","ceo":"Дробышев Сергей Владимирович (Директор)","phone":"+7 (72337) 2-51-64","email":"info@bges.kz","site":"https://bges.kz"},
+ "C-UKGES": {"inn":"970940000082","ceo":"Әділбекұлы Мерей (Генеральный директор)","phone":"+7 (7232) 56-10-56","email":"ukges@ukges.kz","site":"https://ukges.kz"},
+ "C-MOYNAK": {"inn":"050540000581","ceo":"Исмухамбетов Газий Жумабаевич (Директор / Председатель Правления)","phone":"+7 (727) 258-83-16","email":"info@moynak.kz","site":"https://moynak.kz"},
+ "C-SHARGES": {"inn":"980940000552","ceo":"Есхожин Рашид Кайратович (Председатель Правления)","phone":"+7 (72535) 2-11-45","email":"sharges@mail.ru","site":"https://sharges.kz"},
+ "C-ESC": {"inn":"111140017558","ceo":"Кыстаубаев Айдарбек Тансыкович (Генеральный директор)","phone":"+7 (7187) 28-06-05","email":"info@ekibastec.kz","site":"https://ekibastec.kz"},
+ "C-BOGATYR": {"inn":"970340000843","ceo":"Мастернак Евгений Анатольевич (Генеральный директор)","phone":"+7 (7187) 22-33-40","email":"odo@bogatyr.kz","site":"https://bogatyr.kz"},
+ "C-AZHK": {"inn":"960840000483","ceo":"Асылов Абай Ногаевич (Председатель Правления)","phone":"+7 (727) 356-99-99","email":"info@azhk.kz","site":"https://azhk.kz","address":"г. Алматы"},
+ "C-MREK": {"inn":"920440000302","ceo":"Сыздыков Касымхан Галымжанович (Председатель Правления)","phone":"+7 (7292) 20-02-01","email":"info@mrek.kz","site":"http://mrek.kz"},
+ "C-OESK": {"inn":"990340002992","ceo":"Глибина Ирина Геннадьевна (Председатель Правления)","phone":"+7 (7232) 70-05-55","email":"headoffice@besk.kz","site":"https://besk.kz"},
+ "C-ATKE": {"inn":"931240001318","ceo":"Жунусов Мухтар Саинович (Генеральный директор)","phone":"+7 (727) 292-40-06","email":"energy@atke.kz","site":"https://atke.kz"}
+}

@@ -1,11 +1,11 @@
 {
-  "lastRun": "2026-12-09T19:43:52.750Z",
+  "lastRun": "2026-12-10T03:52:56.462Z",
   "mode": "live",
-  "total": 41,
-  "unique": 41,
-  "count": 41,
-  "active": 23,
-  "archive": 18,
+  "total": 74,
+  "unique": 74,
+  "count": 74,
+  "active": 42,
+  "archive": 32,
   "partial": false,
   "reason": "",
   "sources": [
@@ -15,7 +15,7 @@
       "status": "ok",
       "requests": 24,
       "found": 463,
-      "taken": 28,
+      "taken": 41,
       "error": "",
       "log": 24
     },
@@ -25,14 +25,14 @@
       "status": "ok",
       "requests": 4,
       "found": 200,
-      "taken": 13,
+      "taken": 22,
       "error": "",
       "log": 4
     },
     {
       "id": "goszakup-direct",
       "name": "goszakup-direct",
-      "status": "empty",
+      "status": "error",
       "requests": 1,
       "found": 0,
       "taken": 0,
@@ -49,7 +49,7 @@
     {
       "phase": "archive",
       "label": "Завершённые",
-      "depthDays": 30
+      "depthDays": 60
     }
   ]
 }

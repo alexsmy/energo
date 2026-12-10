@@ -3,7 +3,7 @@
   "defaultMode": "active",
   "requireKeyword": true,
   "activeDepthDays": 0,
-  "archiveDepthDays": 30,
+  "archiveDepthDays": 60,
   "archiveOverlapDays": 2,
   "sourcePriority": ["mp-direct", "samruk-direct", "goszakup-direct"],
   "requestBudget": { "mp-direct": 40, "samruk-direct": 6, "goszakup-direct": 4 },
@@ -15,7 +15,7 @@
   "goszakupMaxPages": 1,
   "modes": [
     { "phase": "active", "label": "Действующие", "depthDays": 0 },
-    { "phase": "archive", "label": "Завершённые", "depthDays": 30 }
+    { "phase": "archive", "label": "Завершённые", "depthDays": 60 }
   ],
   "sources": [
     { "id": "mp-direct", "name": "Торговая площадка MP.kz", "url": "https://mp.kz/tenders/" },
