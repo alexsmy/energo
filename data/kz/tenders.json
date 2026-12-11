@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10T03:52:56.462Z",
-  "count": 74,
+  "updated": "2026-12-11T19:59:22.014Z",
+  "count": 86,
   "records": [
     {
       "id": "MP:272675",
@@ -80,7 +80,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T13:15:23.707Z",
-      "lastSeen": "2026-12-10T03:52:56.459Z",
+      "lastSeen": "2026-12-11T19:59:22.014Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -125,7 +125,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T13:15:23.729Z",
-      "lastSeen": "2026-12-10T03:52:56.459Z",
+      "lastSeen": "2026-12-11T19:59:22.014Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -170,7 +170,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T13:15:23.748Z",
-      "lastSeen": "2026-12-10T03:52:56.460Z",
+      "lastSeen": "2026-12-11T19:59:22.014Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -262,7 +262,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T19:43:16.784Z",
-      "lastSeen": "2026-12-10T03:52:56.459Z",
+      "lastSeen": "2026-12-11T19:59:22.014Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -307,7 +307,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T19:43:16.797Z",
-      "lastSeen": "2026-12-10T03:52:56.459Z",
+      "lastSeen": "2026-12-11T19:59:22.014Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -352,7 +352,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T19:43:16.798Z",
-      "lastSeen": "2026-12-10T03:52:56.459Z",
+      "lastSeen": "2026-12-11T19:59:22.014Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -397,7 +397,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T19:43:16.798Z",
-      "lastSeen": "2026-12-10T03:52:56.460Z",
+      "lastSeen": "2026-12-11T19:59:22.014Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -442,7 +442,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T19:43:16.799Z",
-      "lastSeen": "2026-12-10T03:52:56.460Z",
+      "lastSeen": "2026-12-11T19:59:22.014Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -487,7 +487,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T19:43:16.802Z",
-      "lastSeen": "2026-12-10T03:52:56.460Z",
+      "lastSeen": "2026-12-11T19:59:22.014Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -532,7 +532,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T19:43:16.803Z",
-      "lastSeen": "2026-12-10T03:52:56.460Z",
+      "lastSeen": "2026-12-11T19:59:22.014Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -577,7 +577,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T19:43:16.803Z",
-      "lastSeen": "2026-12-10T03:52:56.460Z",
+      "lastSeen": "2026-12-11T19:59:22.014Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -622,7 +622,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T19:43:17.793Z",
-      "lastSeen": "2026-12-10T03:52:56.460Z",
+      "lastSeen": "2026-12-11T19:59:22.014Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -667,7 +667,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T19:43:17.793Z",
-      "lastSeen": "2026-12-10T03:52:56.460Z",
+      "lastSeen": "2026-12-11T19:59:22.014Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -712,7 +712,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T19:43:17.794Z",
-      "lastSeen": "2026-12-10T03:52:56.460Z",
+      "lastSeen": "2026-12-11T19:59:22.014Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -757,7 +757,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T19:43:17.794Z",
-      "lastSeen": "2026-12-10T03:52:56.460Z",
+      "lastSeen": "2026-12-11T19:59:22.014Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -802,7 +802,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T19:43:17.795Z",
-      "lastSeen": "2026-12-10T03:52:56.460Z",
+      "lastSeen": "2026-12-11T19:59:22.014Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -847,7 +847,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-09T19:43:22.845Z",
-      "lastSeen": "2026-12-10T03:52:56.460Z",
+      "lastSeen": "2026-12-11T19:59:22.014Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -1890,7 +1890,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-10T03:51:59.126Z",
-      "lastSeen": "2026-12-10T03:51:59.126Z",
+      "lastSeen": "2026-12-11T19:59:22.014Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -1937,7 +1937,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-10T03:51:59.127Z",
-      "lastSeen": "2026-12-10T03:51:59.127Z",
+      "lastSeen": "2026-12-11T19:59:22.014Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -1984,7 +1984,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-10T03:51:59.129Z",
-      "lastSeen": "2026-12-10T03:51:59.129Z",
+      "lastSeen": "2026-12-11T19:59:22.014Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -2029,7 +2029,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-10T03:51:59.132Z",
-      "lastSeen": "2026-12-10T03:51:59.132Z",
+      "lastSeen": "2026-12-11T19:59:22.014Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -2076,7 +2076,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-10T03:51:59.133Z",
-      "lastSeen": "2026-12-10T03:51:59.133Z",
+      "lastSeen": "2026-12-11T19:59:22.014Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -2121,7 +2121,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-10T03:51:59.137Z",
-      "lastSeen": "2026-12-10T03:51:59.137Z",
+      "lastSeen": "2026-12-11T19:59:22.014Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -2166,7 +2166,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-10T03:51:59.137Z",
-      "lastSeen": "2026-12-10T03:51:59.137Z",
+      "lastSeen": "2026-12-11T19:59:22.014Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -2211,7 +2211,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-10T03:51:59.138Z",
-      "lastSeen": "2026-12-10T03:51:59.138Z",
+      "lastSeen": "2026-12-11T19:59:22.014Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -2256,7 +2256,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-10T03:51:59.139Z",
-      "lastSeen": "2026-12-10T03:51:59.139Z",
+      "lastSeen": "2026-12-11T19:59:22.014Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -2301,7 +2301,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-10T03:51:59.140Z",
-      "lastSeen": "2026-12-10T03:51:59.140Z",
+      "lastSeen": "2026-12-11T19:59:22.014Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -2346,7 +2346,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-10T03:51:59.143Z",
-      "lastSeen": "2026-12-10T03:51:59.143Z",
+      "lastSeen": "2026-12-11T19:59:22.014Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -2391,7 +2391,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-10T03:52:00.128Z",
-      "lastSeen": "2026-12-10T03:52:00.128Z",
+      "lastSeen": "2026-12-11T19:59:22.014Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -2436,7 +2436,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-10T03:52:00.129Z",
-      "lastSeen": "2026-12-10T03:52:00.129Z",
+      "lastSeen": "2026-12-11T19:59:22.014Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -2481,7 +2481,7 @@
       ],
       "enterpriseIds": [],
       "foundAt": "2026-12-10T03:52:00.130Z",
-      "lastSeen": "2026-12-10T03:52:00.130Z",
+      "lastSeen": "2026-12-11T19:59:22.014Z",
       "sources": [
         {
           "source": "mp-direct",
@@ -3374,6 +3374,556 @@
           "platformCode": "SK",
           "platformName": "Закупки «Самрук-Казына»",
           "url": "https://zakup.sk.kz/#/ext?tabs=plan"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "MP:274482",
+      "regNumber": "MP-T:195311",
+      "externalId": "MP:274482",
+      "title": "Оборудование для оснащения рабочего места слесаря по ремонту радиоэлектронной аппаратуры УСТА",
+      "customer": "Қамқор Локомотив",
+      "customerInn": "030440000940",
+      "customerCode": "030440000940",
+      "matchedOrgId": "C-QAMQOR",
+      "matchedOrgName": "Қамқор Локомотив",
+      "platformCode": "MP",
+      "platformName": "MP.kz",
+      "platformUrl": "https://mp.kz",
+      "source": "mp-direct",
+      "sourceName": "Торговая площадка MP.kz",
+      "law": "mp",
+      "price": "1 033 978,37 ₸",
+      "priceNum": 1033978.37,
+      "published": "2026-12-11",
+      "deadline": "2026-12-15",
+      "updated": "2026-12-11",
+      "status": "Открытый",
+      "stage": 1,
+      "phase": "active",
+      "url": "https://mp.kz/tender/274482-%D0%9E%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%B4%D0%BB%D1%8F%20%D0%BE%D1%81%D0%BD%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D1%8F%20%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B5%D0%B3%D0%BE%20%D0%BC%D0%B5%D1%81%D1%82%D0%B0%20%D1%81%D0%BB%D0%B5%D1%81%D0%B0%D1%80%D1%8F%20%D0%BF%D0%BE%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D1%83%20%D1%80%D0%B0%D0%B4%D0%B8%D0%BE%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D0%BE%D0%B9%20%D0%B0%D0%BF%D0%BF%D0%B0%D1%80%D0%B0%D1%82%D1%83%D1%80%D1%8B%20%D0%A3%D0%A1%D0%A2%D0%90",
+      "keywords": [
+        "Ремонт"
+      ],
+      "matchedKeywords": [
+        "Ремонт"
+      ],
+      "enterpriseIds": [
+        "C-QAMQOR"
+      ],
+      "foundAt": "2026-12-11T19:58:17.037Z",
+      "lastSeen": "2026-12-11T19:59:22.014Z",
+      "sources": [
+        {
+          "source": "mp-direct",
+          "sourceName": "Торговая площадка MP.kz",
+          "platformCode": "MP",
+          "platformName": "MP.kz",
+          "url": "https://mp.kz/tender/274482-%D0%9E%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%B4%D0%BB%D1%8F%20%D0%BE%D1%81%D0%BD%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D1%8F%20%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B5%D0%B3%D0%BE%20%D0%BC%D0%B5%D1%81%D1%82%D0%B0%20%D1%81%D0%BB%D0%B5%D1%81%D0%B0%D1%80%D1%8F%20%D0%BF%D0%BE%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D1%83%20%D1%80%D0%B0%D0%B4%D0%B8%D0%BE%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D0%BE%D0%B9%20%D0%B0%D0%BF%D0%BF%D0%B0%D1%80%D0%B0%D1%82%D1%83%D1%80%D1%8B%20%D0%A3%D0%A1%D0%A2%D0%90"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "MP:274472",
+      "regNumber": "MP-T:195304",
+      "externalId": "MP:274472",
+      "title": "Техническое обслуживание, ремонт легковых авто_Carlsberg",
+      "customer": "Carlsberg Kazakhstan (Карлсберг Казахстан)",
+      "customerInn": "981040000728",
+      "customerCode": "981040000728",
+      "matchedOrgId": "",
+      "matchedOrgName": "",
+      "platformCode": "MP",
+      "platformName": "MP.kz",
+      "platformUrl": "https://mp.kz",
+      "source": "mp-direct",
+      "sourceName": "Торговая площадка MP.kz",
+      "law": "mp",
+      "price": "25 592 000 ₸",
+      "priceNum": 25592000,
+      "published": "2026-12-11",
+      "deadline": "2026-12-17",
+      "updated": "2026-12-11",
+      "status": "Открытый",
+      "stage": 1,
+      "phase": "active",
+      "url": "https://mp.kz/tender/274472-%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5%20%D0%BE%D0%B1%D1%81%D0%BB%D1%83%D0%B6%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%2C%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%20%D0%BB%D0%B5%D0%B3%D0%BA%D0%BE%D0%B2%D1%8B%D1%85%20%D0%B0%D0%B2%D1%82%D0%BE_Carlsberg",
+      "keywords": [
+        "Ремонт"
+      ],
+      "matchedKeywords": [
+        "Ремонт"
+      ],
+      "enterpriseIds": [],
+      "foundAt": "2026-12-11T19:58:17.038Z",
+      "lastSeen": "2026-12-11T19:59:22.014Z",
+      "sources": [
+        {
+          "source": "mp-direct",
+          "sourceName": "Торговая площадка MP.kz",
+          "platformCode": "MP",
+          "platformName": "MP.kz",
+          "url": "https://mp.kz/tender/274472-%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5%20%D0%BE%D0%B1%D1%81%D0%BB%D1%83%D0%B6%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%2C%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%20%D0%BB%D0%B5%D0%B3%D0%BA%D0%BE%D0%B2%D1%8B%D1%85%20%D0%B0%D0%B2%D1%82%D0%BE_Carlsberg"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "MP:274469",
+      "regNumber": "MP-T:195301",
+      "externalId": "MP:274469",
+      "title": "Техническое обслуживание, ремонт автопогрузчиков_Carlsberg",
+      "customer": "Carlsberg Kazakhstan (Карлсберг Казахстан)",
+      "customerInn": "981040000728",
+      "customerCode": "981040000728",
+      "matchedOrgId": "",
+      "matchedOrgName": "",
+      "platformCode": "MP",
+      "platformName": "MP.kz",
+      "platformUrl": "https://mp.kz",
+      "source": "mp-direct",
+      "sourceName": "Торговая площадка MP.kz",
+      "law": "mp",
+      "price": "33 629 600 ₸",
+      "priceNum": 33629600,
+      "published": "2026-12-11",
+      "deadline": "2026-12-18",
+      "updated": "2026-12-11",
+      "status": "Открытый",
+      "stage": 1,
+      "phase": "active",
+      "url": "https://mp.kz/tender/274469-%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5%20%D0%BE%D0%B1%D1%81%D0%BB%D1%83%D0%B6%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%2C%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%20%D0%B0%D0%B2%D1%82%D0%BE%D0%BF%D0%BE%D0%B3%D1%80%D1%83%D0%B7%D1%87%D0%B8%D0%BA%D0%BE%D0%B2_Carlsberg",
+      "keywords": [
+        "Ремонт"
+      ],
+      "matchedKeywords": [
+        "Ремонт"
+      ],
+      "enterpriseIds": [],
+      "foundAt": "2026-12-11T19:58:17.038Z",
+      "lastSeen": "2026-12-11T19:59:22.014Z",
+      "sources": [
+        {
+          "source": "mp-direct",
+          "sourceName": "Торговая площадка MP.kz",
+          "platformCode": "MP",
+          "platformName": "MP.kz",
+          "url": "https://mp.kz/tender/274469-%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5%20%D0%BE%D0%B1%D1%81%D0%BB%D1%83%D0%B6%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%2C%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%20%D0%B0%D0%B2%D1%82%D0%BE%D0%BF%D0%BE%D0%B3%D1%80%D1%83%D0%B7%D1%87%D0%B8%D0%BA%D0%BE%D0%B2_Carlsberg"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "MP:274468",
+      "regNumber": "MP-T:195300",
+      "externalId": "MP:274468",
+      "title": "Техническое обслуживание, ремонт грузового автотранспорта, полуприцепов_Carlsberg",
+      "customer": "Carlsberg Kazakhstan (Карлсберг Казахстан)",
+      "customerInn": "981040000728",
+      "customerCode": "981040000728",
+      "matchedOrgId": "",
+      "matchedOrgName": "",
+      "platformCode": "MP",
+      "platformName": "MP.kz",
+      "platformUrl": "https://mp.kz",
+      "source": "mp-direct",
+      "sourceName": "Торговая площадка MP.kz",
+      "law": "mp",
+      "price": "35 139 000 ₸",
+      "priceNum": 35139000,
+      "published": "2026-12-11",
+      "deadline": "2026-12-18",
+      "updated": "2026-12-11",
+      "status": "Открытый",
+      "stage": 1,
+      "phase": "active",
+      "url": "https://mp.kz/tender/274468-%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5%20%D0%BE%D0%B1%D1%81%D0%BB%D1%83%D0%B6%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%2C%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%20%D0%B3%D1%80%D1%83%D0%B7%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%20%D0%B0%D0%B2%D1%82%D0%BE%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BF%D0%BE%D1%80%D1%82%D0%B0%2C%20%D0%BF%D0%BE%D0%BB%D1%83%D0%BF%D1%80%D0%B8%D1%86%D0%B5%D0%BF%D0%BE%D0%B2_Carlsberg",
+      "keywords": [
+        "Ремонт"
+      ],
+      "matchedKeywords": [
+        "Ремонт"
+      ],
+      "enterpriseIds": [],
+      "foundAt": "2026-12-11T19:58:17.039Z",
+      "lastSeen": "2026-12-11T19:59:22.014Z",
+      "sources": [
+        {
+          "source": "mp-direct",
+          "sourceName": "Торговая площадка MP.kz",
+          "platformCode": "MP",
+          "platformName": "MP.kz",
+          "url": "https://mp.kz/tender/274468-%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5%20%D0%BE%D0%B1%D1%81%D0%BB%D1%83%D0%B6%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%2C%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%20%D0%B3%D1%80%D1%83%D0%B7%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%20%D0%B0%D0%B2%D1%82%D0%BE%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BF%D0%BE%D1%80%D1%82%D0%B0%2C%20%D0%BF%D0%BE%D0%BB%D1%83%D0%BF%D1%80%D0%B8%D1%86%D0%B5%D0%BF%D0%BE%D0%B2_Carlsberg"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "MP:274399",
+      "regNumber": "MP-T:195268",
+      "externalId": "MP:274399",
+      "title": "Модернизации управления мостового крана с установкой частотных преобразователей",
+      "customer": "Қамқор Локомотив",
+      "customerInn": "030440000940",
+      "customerCode": "030440000940",
+      "matchedOrgId": "C-QAMQOR",
+      "matchedOrgName": "Қамқор Локомотив",
+      "platformCode": "MP",
+      "platformName": "MP.kz",
+      "platformUrl": "https://mp.kz",
+      "source": "mp-direct",
+      "sourceName": "Торговая площадка MP.kz",
+      "law": "mp",
+      "price": "5 172 413,79 ₸",
+      "priceNum": 5172413.79,
+      "published": "2026-12-11",
+      "deadline": "2026-12-15",
+      "updated": "2026-12-11",
+      "status": "Открытый",
+      "stage": 1,
+      "phase": "active",
+      "url": "https://mp.kz/tender/274399-%D0%9C%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%20%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%BC%D0%BE%D1%81%D1%82%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%20%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%20%D1%81%20%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%BE%D1%82%D0%BD%D1%8B%D1%85%20%D0%BF%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%B9",
+      "keywords": [
+        "Модернизация"
+      ],
+      "matchedKeywords": [
+        "Модернизация"
+      ],
+      "enterpriseIds": [
+        "C-QAMQOR"
+      ],
+      "foundAt": "2026-12-11T19:58:17.040Z",
+      "lastSeen": "2026-12-11T19:59:22.013Z",
+      "sources": [
+        {
+          "source": "mp-direct",
+          "sourceName": "Торговая площадка MP.kz",
+          "platformCode": "MP",
+          "platformName": "MP.kz",
+          "url": "https://mp.kz/tender/274399-%D0%9C%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%20%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%BC%D0%BE%D1%81%D1%82%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%20%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%20%D1%81%20%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%BE%D1%82%D0%BD%D1%8B%D1%85%20%D0%BF%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%B9"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "MP:274284",
+      "regNumber": "MP-T:195174",
+      "externalId": "MP:274284",
+      "title": "Предоставления услуг по модернизации оборудования связи АО «FORTEBANK» на объекте РТД «Алматытелеком» по адресу: г. Алматы, ул. Панфилова, 72/74",
+      "customer": "ForteBank",
+      "customerInn": "990740000683",
+      "customerCode": "990740000683",
+      "matchedOrgId": "",
+      "matchedOrgName": "",
+      "platformCode": "MP",
+      "platformName": "MP.kz",
+      "platformUrl": "https://mp.kz",
+      "source": "mp-direct",
+      "sourceName": "Торговая площадка MP.kz",
+      "law": "mp",
+      "price": "2 500 000 ₸",
+      "priceNum": 2500000,
+      "published": "2026-12-10",
+      "deadline": "2026-12-17",
+      "updated": "2026-12-10",
+      "status": "Открытый",
+      "stage": 1,
+      "phase": "active",
+      "url": "https://mp.kz/tender/274284-%D0%9F%D1%80%D0%B5%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F%20%D1%83%D1%81%D0%BB%D1%83%D0%B3%20%D0%BF%D0%BE%20%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%20%D0%BE%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D1%81%D0%B2%D1%8F%D0%B7%D0%B8%20%D0%90%D0%9E%20%C2%ABFORTEBANK%C2%BB%20%D0%BD%D0%B0%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%B5%20%D0%A0%D0%A2%D0%94%20%C2%AB%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%BE%D0%BC%C2%BB%20%D0%BF%D0%BE%20%D0%B0%D0%B4%D1%80%D0%B5%D1%81%D1%83%3A%20%D0%B3.%20%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B%2C%20%D1%83%D0%BB.%20%D0%9F%D0%B0%D0%BD%D1%84%D0%B8%D0%BB%D0%BE%D0%B2%D0%B0%2C%2072%2074",
+      "keywords": [
+        "Модернизация"
+      ],
+      "matchedKeywords": [
+        "Модернизация"
+      ],
+      "enterpriseIds": [],
+      "foundAt": "2026-12-11T19:58:24.129Z",
+      "lastSeen": "2026-12-11T19:58:24.129Z",
+      "sources": [
+        {
+          "source": "mp-direct",
+          "sourceName": "Торговая площадка MP.kz",
+          "platformCode": "MP",
+          "platformName": "MP.kz",
+          "url": "https://mp.kz/tender/274284-%D0%9F%D1%80%D0%B5%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F%20%D1%83%D1%81%D0%BB%D1%83%D0%B3%20%D0%BF%D0%BE%20%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%20%D0%BE%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D1%81%D0%B2%D1%8F%D0%B7%D0%B8%20%D0%90%D0%9E%20%C2%ABFORTEBANK%C2%BB%20%D0%BD%D0%B0%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%B5%20%D0%A0%D0%A2%D0%94%20%C2%AB%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%BE%D0%BC%C2%BB%20%D0%BF%D0%BE%20%D0%B0%D0%B4%D1%80%D0%B5%D1%81%D1%83%3A%20%D0%B3.%20%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B%2C%20%D1%83%D0%BB.%20%D0%9F%D0%B0%D0%BD%D1%84%D0%B8%D0%BB%D0%BE%D0%B2%D0%B0%2C%2072%2074"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "MP:274473",
+      "regNumber": "MP-T:195305",
+      "externalId": "MP:274473",
+      "title": "Работы по текущему ремонту технологического оборудования",
+      "customer": "Қамқор Вагон",
+      "customerInn": "030440002799",
+      "customerCode": "030440002799",
+      "matchedOrgId": "",
+      "matchedOrgName": "",
+      "platformCode": "MP",
+      "platformName": "MP.kz",
+      "platformUrl": "https://mp.kz",
+      "source": "mp-direct",
+      "sourceName": "Торговая площадка MP.kz",
+      "law": "mp",
+      "price": "2 802 000 ₸",
+      "priceNum": 2802000,
+      "published": "2026-12-11",
+      "deadline": "2026-12-14",
+      "updated": "2026-12-11",
+      "status": "Открытый",
+      "stage": 1,
+      "phase": "active",
+      "url": "https://mp.kz/tender/274473-%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D1%8B%20%D0%BF%D0%BE%20%D1%82%D0%B5%D0%BA%D1%83%D1%89%D0%B5%D0%BC%D1%83%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D1%83%20%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BE%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F",
+      "keywords": [
+        "Ремонт"
+      ],
+      "matchedKeywords": [
+        "Ремонт"
+      ],
+      "enterpriseIds": [],
+      "foundAt": "2026-12-11T19:58:30.290Z",
+      "lastSeen": "2026-12-11T19:59:22.014Z",
+      "sources": [
+        {
+          "source": "mp-direct",
+          "sourceName": "Торговая площадка MP.kz",
+          "platformCode": "MP",
+          "platformName": "MP.kz",
+          "url": "https://mp.kz/tender/274473-%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D1%8B%20%D0%BF%D0%BE%20%D1%82%D0%B5%D0%BA%D1%83%D1%89%D0%B5%D0%BC%D1%83%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D1%83%20%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BE%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "MP:274462",
+      "regNumber": "MP-T:195294",
+      "externalId": "MP:274462",
+      "title": "Текущий ремонт зданий, сооружений и помещений",
+      "customer": "Қамқор Вагон",
+      "customerInn": "030440002799",
+      "customerCode": "030440002799",
+      "matchedOrgId": "",
+      "matchedOrgName": "",
+      "platformCode": "MP",
+      "platformName": "MP.kz",
+      "platformUrl": "https://mp.kz",
+      "source": "mp-direct",
+      "sourceName": "Торговая площадка MP.kz",
+      "law": "mp",
+      "price": "3 946 500 ₸",
+      "priceNum": 3946500,
+      "published": "2026-12-11",
+      "deadline": "2026-12-14",
+      "updated": "2026-12-11",
+      "status": "Открытый",
+      "stage": 1,
+      "phase": "active",
+      "url": "https://mp.kz/tender/274462-%D0%A2%D0%B5%D0%BA%D1%83%D1%89%D0%B8%D0%B9%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%20%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B9%2C%20%D1%81%D0%BE%D0%BE%D1%80%D1%83%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9%20%D0%B8%20%D0%BF%D0%BE%D0%BC%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D0%B9",
+      "keywords": [
+        "Ремонт"
+      ],
+      "matchedKeywords": [
+        "Ремонт"
+      ],
+      "enterpriseIds": [],
+      "foundAt": "2026-12-11T19:58:34.264Z",
+      "lastSeen": "2026-12-11T19:58:34.264Z",
+      "sources": [
+        {
+          "source": "mp-direct",
+          "sourceName": "Торговая площадка MP.kz",
+          "platformCode": "MP",
+          "platformName": "MP.kz",
+          "url": "https://mp.kz/tender/274462-%D0%A2%D0%B5%D0%BA%D1%83%D1%89%D0%B8%D0%B9%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%20%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B9%2C%20%D1%81%D0%BE%D0%BE%D1%80%D1%83%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9%20%D0%B8%20%D0%BF%D0%BE%D0%BC%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D0%B9"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "MP:274413",
+      "regNumber": "MP-T:195279",
+      "externalId": "MP:274413",
+      "title": "Работы по ремонту, перемотке электродвигателей, катушек и прочего электрооборудования для нужд ТОО «Astana Railway Services»",
+      "customer": "Astana Railway Services",
+      "customerInn": "060640020323",
+      "customerCode": "060640020323",
+      "matchedOrgId": "C-ARS",
+      "matchedOrgName": "Astana Railway Services",
+      "platformCode": "MP",
+      "platformName": "MP.kz",
+      "platformUrl": "https://mp.kz",
+      "source": "mp-direct",
+      "sourceName": "Торговая площадка MP.kz",
+      "law": "mp",
+      "price": "3 072 000 ₸",
+      "priceNum": 3072000,
+      "published": "2026-12-11",
+      "deadline": "2026-12-17",
+      "updated": "2026-12-11",
+      "status": "Открытый",
+      "stage": 1,
+      "phase": "active",
+      "url": "https://mp.kz/tender/274413-%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D1%8B%20%20%D0%BF%D0%BE%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D1%83%2C%20%D0%BF%D0%B5%D1%80%D0%B5%D0%BC%D0%BE%D1%82%D0%BA%D0%B5%20%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%B4%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%B9%2C%20%D0%BA%D0%B0%D1%82%D1%83%D1%88%D0%B5%D0%BA%20%D0%B8%20%D0%BF%D1%80%D0%BE%D1%87%D0%B5%D0%B3%D0%BE%20%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BE%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D1%83%D0%B6%D0%B4%20%D0%A2%D0%9E%D0%9E%20%C2%ABAstana%20Railway%20Services%C2%BB",
+      "keywords": [
+        "Ремонт"
+      ],
+      "matchedKeywords": [
+        "Ремонт"
+      ],
+      "enterpriseIds": [
+        "C-ARS"
+      ],
+      "foundAt": "2026-12-11T19:58:35.715Z",
+      "lastSeen": "2026-12-11T19:58:35.715Z",
+      "sources": [
+        {
+          "source": "mp-direct",
+          "sourceName": "Торговая площадка MP.kz",
+          "platformCode": "MP",
+          "platformName": "MP.kz",
+          "url": "https://mp.kz/tender/274413-%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D1%8B%20%20%D0%BF%D0%BE%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D1%83%2C%20%D0%BF%D0%B5%D1%80%D0%B5%D0%BC%D0%BE%D1%82%D0%BA%D0%B5%20%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%B4%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%B9%2C%20%D0%BA%D0%B0%D1%82%D1%83%D1%88%D0%B5%D0%BA%20%D0%B8%20%D0%BF%D1%80%D0%BE%D1%87%D0%B5%D0%B3%D0%BE%20%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BE%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D1%83%D0%B6%D0%B4%20%D0%A2%D0%9E%D0%9E%20%C2%ABAstana%20Railway%20Services%C2%BB"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "MP:274405",
+      "regNumber": "MP-T:195274",
+      "externalId": "MP:274405",
+      "title": "Укомплектованный закуп тмц для ремонта техники ЭД-9",
+      "customer": "\"Шуский локомотиворемонтный завод\" товарищества с ограниченной ответственностью \" Қамқор Локомотив\"",
+      "customerInn": "091041004244",
+      "customerCode": "091041004244",
+      "matchedOrgId": "C-QAMQOR",
+      "matchedOrgName": "Қамқор Локомотив",
+      "platformCode": "MP",
+      "platformName": "MP.kz",
+      "platformUrl": "https://mp.kz",
+      "source": "mp-direct",
+      "sourceName": "Торговая площадка MP.kz",
+      "law": "mp",
+      "price": "904 500 ₸",
+      "priceNum": 904500,
+      "published": "2026-12-11",
+      "deadline": "2026-12-15",
+      "updated": "2026-12-11",
+      "status": "Открытый",
+      "stage": 1,
+      "phase": "active",
+      "url": "https://mp.kz/tender/274405-%D0%A3%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9%20%D0%B7%D0%B0%D0%BA%D1%83%D0%BF%20%20%D1%82%D0%BC%D1%86%20%D0%B4%D0%BB%D1%8F%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D0%B0%20%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D0%BA%D0%B8%20%D0%AD%D0%94-9",
+      "keywords": [
+        "Ремонт"
+      ],
+      "matchedKeywords": [
+        "Ремонт"
+      ],
+      "enterpriseIds": [
+        "C-QAMQOR"
+      ],
+      "foundAt": "2026-12-11T19:58:35.715Z",
+      "lastSeen": "2026-12-11T19:58:35.715Z",
+      "sources": [
+        {
+          "source": "mp-direct",
+          "sourceName": "Торговая площадка MP.kz",
+          "platformCode": "MP",
+          "platformName": "MP.kz",
+          "url": "https://mp.kz/tender/274405-%D0%A3%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9%20%D0%B7%D0%B0%D0%BA%D1%83%D0%BF%20%20%D1%82%D0%BC%D1%86%20%D0%B4%D0%BB%D1%8F%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D0%B0%20%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D0%BA%D0%B8%20%D0%AD%D0%94-9"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "MP:274386",
+      "regNumber": "MP-T:195260",
+      "externalId": "MP:274386",
+      "title": "Техническое обслуживание и ремонт служебного автотранспорта Toyota, Hyundai, ГАЗ, Алматинского городского филиала АО «Народный Банк Казахстана».",
+      "customer": "Народный Банк Казахстана",
+      "customerInn": "940140000385",
+      "customerCode": "940140000385",
+      "matchedOrgId": "",
+      "matchedOrgName": "",
+      "platformCode": "MP",
+      "platformName": "MP.kz",
+      "platformUrl": "https://mp.kz",
+      "source": "mp-direct",
+      "sourceName": "Торговая площадка MP.kz",
+      "law": "mp",
+      "price": "2 600 000 ₸",
+      "priceNum": 2600000,
+      "published": "2026-12-11",
+      "deadline": "2026-12-15",
+      "updated": "2026-12-11",
+      "status": "Открытый",
+      "stage": 1,
+      "phase": "active",
+      "url": "https://mp.kz/tender/274386-%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5%20%D0%BE%D0%B1%D1%81%D0%BB%D1%83%D0%B6%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%B8%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%20%D1%81%D0%BB%D1%83%D0%B6%D0%B5%D0%B1%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B0%D0%B2%D1%82%D0%BE%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BF%D0%BE%D1%80%D1%82%D0%B0%20Toyota%2C%20Hyundai%2C%20%D0%93%D0%90%D0%97%2C%20%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%84%D0%B8%D0%BB%D0%B8%D0%B0%D0%BB%D0%B0%20%D0%90%D0%9E%20%C2%AB%D0%9D%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9%20%D0%91%D0%B0%D0%BD%D0%BA%20%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D1%82%D0%B0%D0%BD%D0%B0%C2%BB.",
+      "keywords": [
+        "Ремонт"
+      ],
+      "matchedKeywords": [
+        "Ремонт"
+      ],
+      "enterpriseIds": [],
+      "foundAt": "2026-12-11T19:58:35.716Z",
+      "lastSeen": "2026-12-11T19:58:35.716Z",
+      "sources": [
+        {
+          "source": "mp-direct",
+          "sourceName": "Торговая площадка MP.kz",
+          "platformCode": "MP",
+          "platformName": "MP.kz",
+          "url": "https://mp.kz/tender/274386-%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5%20%D0%BE%D0%B1%D1%81%D0%BB%D1%83%D0%B6%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%B8%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%20%D1%81%D0%BB%D1%83%D0%B6%D0%B5%D0%B1%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B0%D0%B2%D1%82%D0%BE%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BF%D0%BE%D1%80%D1%82%D0%B0%20Toyota%2C%20Hyundai%2C%20%D0%93%D0%90%D0%97%2C%20%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%84%D0%B8%D0%BB%D0%B8%D0%B0%D0%BB%D0%B0%20%D0%90%D0%9E%20%C2%AB%D0%9D%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9%20%D0%91%D0%B0%D0%BD%D0%BA%20%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D1%82%D0%B0%D0%BD%D0%B0%C2%BB."
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "MP:274359",
+      "regNumber": "MP-T:195235",
+      "externalId": "MP:274359",
+      "title": "Услуги стирки, ремонта спецодежды.",
+      "customer": "\"Карагандинское локомотиворемонтное депо\" Товарищества с ограниченной ответственностью \"Қамқор Локомотив\"",
+      "customerInn": "091041004472",
+      "customerCode": "091041004472",
+      "matchedOrgId": "C-QAMQOR",
+      "matchedOrgName": "Қамқор Локомотив",
+      "platformCode": "MP",
+      "platformName": "MP.kz",
+      "platformUrl": "https://mp.kz",
+      "source": "mp-direct",
+      "sourceName": "Торговая площадка MP.kz",
+      "law": "mp",
+      "price": "2 000 000 ₸",
+      "priceNum": 2000000,
+      "published": "2026-12-10",
+      "deadline": "2026-12-14",
+      "updated": "2026-12-10",
+      "status": "Открытый",
+      "stage": 1,
+      "phase": "active",
+      "url": "https://mp.kz/tender/274359-%D0%A3%D1%81%D0%BB%D1%83%D0%B3%D0%B8%20%D1%81%D1%82%D0%B8%D1%80%D0%BA%D0%B8%2C%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D0%B0%20%D1%81%D0%BF%D0%B5%D1%86%D0%BE%D0%B4%D0%B5%D0%B6%D0%B4%D1%8B.",
+      "keywords": [
+        "Ремонт"
+      ],
+      "matchedKeywords": [
+        "Ремонт"
+      ],
+      "enterpriseIds": [
+        "C-QAMQOR"
+      ],
+      "foundAt": "2026-12-11T19:58:35.717Z",
+      "lastSeen": "2026-12-11T19:58:35.717Z",
+      "sources": [
+        {
+          "source": "mp-direct",
+          "sourceName": "Торговая площадка MP.kz",
+          "platformCode": "MP",
+          "platformName": "MP.kz",
+          "url": "https://mp.kz/tender/274359-%D0%A3%D1%81%D0%BB%D1%83%D0%B3%D0%B8%20%D1%81%D1%82%D0%B8%D1%80%D0%BA%D0%B8%2C%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D0%B0%20%D1%81%D0%BF%D0%B5%D1%86%D0%BE%D0%B4%D0%B5%D0%B6%D0%B4%D1%8B."
         }
       ],
       "isNew": false
