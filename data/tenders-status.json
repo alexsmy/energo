@@ -1,38 +1,38 @@
 {
-  "lastRun": "2026-12-10T07:48:00.783Z",
+  "lastRun": "2026-12-10T23:18:36.921Z",
   "mode": "live",
-  "total": 582,
-  "unique": 205,
+  "total": 580,
+  "unique": 200,
   "sourceMix": {
-    "gosplan": 177,
-    "gentender": 302,
+    "gosplan": 185,
+    "gentender": 298,
     "fabrikant-direct": 10,
-    "tektorg-direct": 32,
+    "tektorg-direct": 28,
     "etpgpb-direct": 20,
     "rad-direct": 3,
     "roseltorg-direct": 21,
-    "ЕИС / ГосПлан API": 10,
+    "ЕИС / ГосПлан API": 8,
     "ЕИС zakupki.gov.ru": 1,
     "zakazrf-direct": 1,
     "ЕИС / HTML": 2,
     "roseltorg": 3
   },
-  "directFirstPct": 14.9,
-  "directCoveragePct": 14.9,
-  "recordsPer100Requests": 227.8,
-  "matchedOrg": 582,
-  "active": 99,
-  "archive": 483,
+  "directFirstPct": 14.3,
+  "directCoveragePct": 14.3,
+  "recordsPer100Requests": 222.2,
+  "matchedOrg": 580,
+  "active": 58,
+  "archive": 522,
   "bySource": {
-    "EIS": 196,
+    "EIS": 201,
     "RAD": 43,
-    "ROS": 61,
-    "SBER": 61,
-    "TEK": 99,
-    "B2B": 16,
+    "SBER": 60,
+    "TEK": 94,
     "FAB": 11,
+    "ROS": 61,
     "SBER_B2B": 21,
     "GPB": 52,
+    "B2B": 15,
     "ZAKAZ": 20,
     "PORTAL_POST": 1,
     "BIDZAAR": 1
@@ -148,7 +148,7 @@
       "available": true,
       "requests": 15,
       "okRequests": 15,
-      "records": 112,
+      "records": 111,
       "errors": 0,
       "errorItems": []
     },
@@ -226,9 +226,9 @@
       "name": "gosplan",
       "available": true,
       "requests": 40,
-      "okRequests": 37,
-      "records": 93,
-      "errors": 3,
+      "okRequests": 33,
+      "records": 89,
+      "errors": 7,
       "errorItems": [
         {
           "source": "gosplan",
@@ -237,12 +237,32 @@
         },
         {
           "source": "gosplan",
-          "query": "вставка (44, завершённые 30д)",
+          "query": "вставка (44, действующие)",
           "error": "HTTP 429"
         },
         {
           "source": "gosplan",
-          "query": "модернизация (44, завершённые 30д)",
+          "query": "модернизация (223, завершённые 30д)",
+          "error": "HTTP 429"
+        },
+        {
+          "source": "gosplan",
+          "query": "напыление (223, завершённые 30д)",
+          "error": "HTTP 429"
+        },
+        {
+          "source": "gosplan",
+          "query": "турбина (223, архив стр.2)",
+          "error": "HTTP 429"
+        },
+        {
+          "source": "gosplan",
+          "query": "уплотнение (44, завершённые 30д)",
+          "error": "HTTP 429"
+        },
+        {
+          "source": "gosplan",
+          "query": "уплотнение (223, архив стр.2)",
           "error": "HTTP 429"
         }
       ]
@@ -318,16 +338,16 @@
       ]
     }
   ],
-  "errors": 38,
+  "errors": 42,
   "probeErrors": 12,
   "probeOk": 4,
   "droppedNoKeyword": 0,
   "titlesSuspicious": 0,
-  "localArchived": 22,
-  "newCount": 62,
-  "corroborated": 106,
-  "corroboratedPct": 18,
-  "relevantPerRequest": 2.28,
+  "localArchived": 47,
+  "newCount": 29,
+  "corroborated": 100,
+  "corroboratedPct": 17,
+  "relevantPerRequest": 2.22,
   "deepArchive": false,
   "incrementalFrom": "",
   "budget": {

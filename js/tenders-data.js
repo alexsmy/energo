@@ -8470,7 +8470,7 @@ window.TENDER_DATA = {
   ]
  },
  "etps": {
-  "checked": "2026-12-10T07:50:07.469Z",
+  "checked": "2026-12-10T23:20:43.194Z",
   "note": "Результат аудита публичного доступа к ЭТП. Поля http/ms/ok обновляются скриптом scripts/collect-tenders.js ПОСЛЕ проверки доступности; приоритетный статус для UI — объект browser (проверка в браузере).",
   "platforms": [
    {
@@ -8485,9 +8485,9 @@ window.TENDER_DATA = {
     "reliability": "high",
     "notes": "Официальный реестр 44-ФЗ/223-ФЗ. Расширенный поиск доступен без регистрации, параметр searchString; карточка процедуры и документы — тоже публично. Основной источник для сбора.",
     "http": 0,
-    "ms": 10535,
+    "ms": 10552,
     "ok": false,
-    "checked": "2026-12-10T07:48:11.319Z",
+    "checked": "2026-12-10T23:18:47.475Z",
     "browser": {
      "status": "open",
      "http": null,
@@ -8508,9 +8508,9 @@ window.TENDER_DATA = {
     "reliability": "medium",
     "notes": "Главная и реестр процедур открыты без входа. Поиск по названию/.KEYWORD и фильтр по заказчикам (procedure[customers][id]) работают на странице /procedures/. Часть документов требует аккредитации.",
     "http": 0,
-    "ms": 10493,
+    "ms": 10495,
     "ok": false,
-    "checked": "2026-12-10T07:48:21.812Z",
+    "checked": "2026-12-10T23:18:57.970Z",
     "browser": {
      "status": "open",
      "http": 200,
@@ -8530,9 +8530,9 @@ window.TENDER_DATA = {
     "reliability": "high",
     "notes": "Публичный реестр процедур /procedures с полями name, datePublished, dateEndRegistration, sumPrice_start/end. Есть отдельные секции Rosneft, Inter RAO, 223-FZ, 44-FZ — удобно для закупок энергетики.",
     "http": 200,
-    "ms": 2641,
+    "ms": 2324,
     "ok": true,
-    "checked": "2026-12-10T07:48:24.453Z",
+    "checked": "2026-12-10T23:19:00.294Z",
     "browser": {
      "status": "open",
      "http": 200,
@@ -8553,9 +8553,9 @@ window.TENDER_DATA = {
     "reliability": "medium",
     "notes": "Форма поиска /procedures/search отправляет GET с query_field на /procedures/search_ajax; есть фильтры source[], status[], даты. Секции РусГидро, Росатома, СГК, Т Плюс.",
     "http": 0,
-    "ms": 10492,
+    "ms": 10490,
     "ok": false,
-    "checked": "2026-12-10T07:48:34.945Z",
+    "checked": "2026-12-10T23:19:10.784Z",
     "browser": {
      "status": "open",
      "http": 200,
@@ -8575,9 +8575,9 @@ window.TENDER_DATA = {
     "reliability": "medium",
     "notes": "Публичный каталог /procedure/search с полем query; отдельные разделы 44-ФЗ, закупки и продажи. Часть процедур видна только после регистрации.",
     "http": 0,
-    "ms": 12001,
+    "ms": 12002,
     "ok": false,
-    "checked": "2026-12-10T07:48:46.946Z",
+    "checked": "2026-12-10T23:19:22.786Z",
     "browser": {
      "status": "open",
      "http": 200,
@@ -8597,9 +8597,9 @@ window.TENDER_DATA = {
     "reliability": "medium",
     "notes": "Форма /NotificationEx? с полем FastFilter (ключевое слово, номер или ИНН) и фильтрами Filter.Customer/Filter.Placer. Основная площадка Татарстана.",
     "http": 0,
-    "ms": 10485,
+    "ms": 10482,
     "ok": false,
-    "checked": "2026-12-10T07:48:57.431Z",
+    "checked": "2026-12-10T23:19:33.268Z",
     "browser": {
      "status": "open",
      "http": 200,
@@ -8621,7 +8621,7 @@ window.TENDER_DATA = {
     "http": 0,
     "ms": 10494,
     "ok": false,
-    "checked": "2026-12-10T07:49:07.925Z",
+    "checked": "2026-12-10T23:19:43.762Z",
     "browser": {
      "status": "open",
      "http": 200,
@@ -8641,9 +8641,9 @@ window.TENDER_DATA = {
     "reliability": "low",
     "notes": "Главная и каталог закупок открываются в браузере; простой HTTP-запрос получает 403 (Antibot/TLS). Детальные карточки и участие — после регистрации. Прямой публичный поиск как источник сбора ненадёжен.",
     "http": 200,
-    "ms": 1094,
+    "ms": 957,
     "ok": true,
-    "checked": "2026-12-10T07:49:09.019Z",
+    "checked": "2026-12-10T23:19:44.719Z",
     "browser": {
      "status": "open",
      "http": 200,
@@ -8664,9 +8664,9 @@ window.TENDER_DATA = {
     "reliability": "low",
     "notes": "Информационный сайт доступен, но раздел закрытых процедур КИИ/ГОЗ требует авторизации и допусков. Для публичного аудита пригоден только факт наличия секции.",
     "http": 0,
-    "ms": 10490,
+    "ms": 10036,
     "ok": false,
-    "checked": "2026-12-10T07:49:19.509Z",
+    "checked": "2026-12-10T23:19:54.755Z",
     "browser": {
      "status": "partial",
      "http": null,
@@ -8687,9 +8687,9 @@ window.TENDER_DATA = {
     "reliability": "low",
     "notes": "Большинство закупок по 223-ФЗ дублируются в ЕИС, поэтому надёжнее искать их через ЕИС. Прямой публичный поиск на площадке требует уточнения.",
     "http": 0,
-    "ms": 10493,
+    "ms": 10494,
     "ok": false,
-    "checked": "2026-12-10T07:49:30.002Z",
+    "checked": "2026-12-10T23:20:05.249Z",
     "browser": {
      "status": "open",
      "http": 200,
@@ -8710,9 +8710,9 @@ window.TENDER_DATA = {
     "reliability": "low",
     "notes": "Встроенный браузер получает Anti-DDoS/503. Закупки по 223-ФЗ дублируются в ЕИС — использовать ЕИС как основной канал. Ссылка «Открыть поиск» ведёт на главную площадку.",
     "http": 0,
-    "ms": 4722,
+    "ms": 4601,
     "ok": false,
-    "checked": "2026-12-10T07:49:34.724Z",
+    "checked": "2026-12-10T23:20:09.850Z",
     "browser": {
      "status": "blocked",
      "http": 503,
@@ -8733,9 +8733,9 @@ window.TENDER_DATA = {
     "reliability": "low",
     "notes": "КИМ Росатома (малые закупки) переехал в раздел Roseltorg: https://www.roseltorg.ru/kim/atom. Старый домен kim.rosatom.ru не работает. Регистрация в системе требуется для участия, обзор разделов публичен.",
     "http": 0,
-    "ms": 10268,
+    "ms": 10388,
     "ok": false,
-    "checked": "2026-12-10T07:49:44.992Z",
+    "checked": "2026-12-10T23:20:20.238Z",
     "browser": {
      "status": "open",
      "http": 200,
@@ -8756,9 +8756,9 @@ window.TENDER_DATA = {
     "reliability": "medium",
     "notes": "Отраслевой JS-портал открывается в обычном браузере; интегрирован с ЕИС и ЭТП. Для поиска закупок Росатома использовать ЕИС и секцию Росэлторга.",
     "http": 200,
-    "ms": 991,
+    "ms": 1208,
     "ok": true,
-    "checked": "2026-12-10T07:49:45.983Z",
+    "checked": "2026-12-10T23:20:21.446Z",
     "browser": {
      "status": "open",
      "http": 200,
@@ -8779,9 +8779,9 @@ window.TENDER_DATA = {
     "reliability": "low",
     "notes": "Публичный реестр закупок Интер РАО: https://interrao-zakupki.ru/purchases/. ЭТП: https://etp.interrao-zakupki.ru. Старый домен etp.interrao.ru не работает; дубли procedures есть на ТЭК-Торг (/inter_rao/procedures).",
     "http": 0,
-    "ms": 10000,
+    "ms": 10492,
     "ok": false,
-    "checked": "2026-12-10T07:49:55.983Z",
+    "checked": "2026-12-10T23:20:31.938Z",
     "browser": {
      "status": "open",
      "http": 200,
@@ -8802,9 +8802,9 @@ window.TENDER_DATA = {
     "reliability": "low",
     "notes": "Доступ зависит от клиента: curl получил 403, fetch — 200. Закупки дублируются на ЕИС и Росэлторге — искать там.",
     "http": 0,
-    "ms": 10493,
+    "ms": 10492,
     "ok": false,
-    "checked": "2026-12-10T07:50:06.476Z",
+    "checked": "2026-12-10T23:20:42.430Z",
     "browser": {
      "status": "open",
      "http": 200,
@@ -8824,9 +8824,9 @@ window.TENDER_DATA = {
     "reliability": "medium",
     "notes": "Сайт открывается, публичный каталог процедур доступен частично; коммерческие закупки Эн+ и других групп часто требуют входа. Уточнить параметры поиска в браузере.",
     "http": 200,
-    "ms": 992,
+    "ms": 763,
     "ok": true,
-    "checked": "2026-12-10T07:50:07.469Z",
+    "checked": "2026-12-10T23:20:43.194Z",
     "browser": {
      "status": "open",
      "http": 200,
@@ -9094,9 +9094,457 @@ window.TENDER_DATA = {
   }
  ],
  "tenders": {
-  "updated": "2026-12-10T07:48:00.783Z",
-  "count": 582,
+  "updated": "2026-12-10T23:18:36.921Z",
+  "count": 580,
   "records": [
+   {
+    "id": "32616691294",
+    "regNumber": "32616691294",
+    "externalId": "32616691294",
+    "title": "Выполнение работ \"СМР. Модернизация зданий базы КТС ул. Шохина,1 к.2 в части установки системы АПС и СОУЭ в зданиях АБК и КПП\" для нужд Кстовских тепловых сетей филиала \"Нижегородский\" ПАО \"Т Плюс\" (4716944)",
+    "customer": "ПАО «Т Плюс»",
+    "customerInn": "6315376946",
+    "customerCode": "6315376946",
+    "matchedOrgId": "H-TPLUS",
+    "matchedOrgName": "Т Плюс",
+    "platformCode": "EIS",
+    "platformName": "ЕИС",
+    "platformUrl": "https://zakupki.gov.ru/",
+    "source": "gosplan",
+    "sourceName": "ГосПлан API",
+    "law": "223",
+    "price": "1 239 210,72 ₽",
+    "priceNum": 1239210.72,
+    "published": "2026-12-10",
+    "deadline": "2026-12-15",
+    "updated": "2026-12-10",
+    "status": "Подача заявок",
+    "stage": 1,
+    "phase": "active",
+    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616691294",
+    "keywords": [
+     "Модернизация"
+    ],
+    "matchedKeywords": [
+     "Модернизация"
+    ],
+    "enterpriseIds": [
+     "H-TPLUS"
+    ],
+    "foundAt": "2026-12-10T23:28:53.654Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
+    "sources": [
+     {
+      "source": "gosplan",
+      "sourceName": "ГосПлан API",
+      "platformCode": "EIS",
+      "platformName": "ЕИС",
+      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616691294",
+      "foundAt": "2026-12-10T23:28:53.654Z"
+     }
+    ],
+    "isNew": true,
+    "firstSeen": "2026-12-10T23:18:36.921Z"
+   },
+   {
+    "id": "32616695847",
+    "regNumber": "32616695847",
+    "externalId": "32616695847",
+    "title": "227476 Номенклатурные работы при проведении ремонтов основного и вспомогательного оборудования котельного цеха СП \"ТЭЦ-5\" АО \"ТГК-11\"",
+    "customer": "АО «Территориальная генерирующая компания № 11»",
+    "customerInn": "5406323202",
+    "customerCode": "5406323202",
+    "matchedOrgId": "C-TGK11",
+    "matchedOrgName": "ТГК-11",
+    "platformCode": "EIS",
+    "platformName": "ЕИС",
+    "platformUrl": "https://zakupki.gov.ru/",
+    "source": "gosplan",
+    "sourceName": "ГосПлан API",
+    "law": "223",
+    "price": "490 555 883,81 ₽",
+    "priceNum": 490555883.81,
+    "published": "2026-12-10",
+    "deadline": "2026-12-28",
+    "updated": "2026-12-10",
+    "status": "Подача заявок",
+    "stage": 1,
+    "phase": "active",
+    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616695847",
+    "keywords": [
+     "Ремонт"
+    ],
+    "matchedKeywords": [
+     "Ремонт"
+    ],
+    "enterpriseIds": [
+     "C-TGK11",
+     "C-TGK1"
+    ],
+    "foundAt": "2026-12-10T23:28:53.654Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
+    "sources": [
+     {
+      "source": "gosplan",
+      "sourceName": "ГосПлан API",
+      "platformCode": "EIS",
+      "platformName": "ЕИС",
+      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616695847",
+      "foundAt": "2026-12-10T23:28:53.654Z"
+     }
+    ],
+    "isNew": true,
+    "firstSeen": "2026-12-10T23:18:36.921Z"
+   },
+   {
+    "id": "32616695859",
+    "regNumber": "32616695859",
+    "externalId": "32616695859",
+    "title": "Выполнение работ по благоустройству территорий на участках тепловых сетей после проведения ремонтов для нужд филиала АО «РИР Энерго» - «Смоленская генерация»",
+    "customer": "АО «РИР Энерго» (ранее ПАО «Квадра»)",
+    "customerInn": "6829012680",
+    "customerCode": "6829012680",
+    "matchedOrgId": "H-RIR",
+    "matchedOrgName": "РИР Энерго",
+    "platformCode": "EIS",
+    "platformName": "ЕИС",
+    "platformUrl": "https://zakupki.gov.ru/",
+    "source": "gosplan",
+    "sourceName": "ГосПлан API",
+    "law": "223",
+    "price": "15 306 104,12 ₽",
+    "priceNum": 15306104.12,
+    "published": "2026-12-10",
+    "deadline": "2026-12-18",
+    "updated": "2026-12-10",
+    "status": "Подача заявок",
+    "stage": 1,
+    "phase": "active",
+    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616695859",
+    "keywords": [
+     "Ремонт"
+    ],
+    "matchedKeywords": [
+     "Ремонт"
+    ],
+    "enterpriseIds": [
+     "H-RIR"
+    ],
+    "foundAt": "2026-12-10T23:28:53.654Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
+    "sources": [
+     {
+      "source": "gosplan",
+      "sourceName": "ГосПлан API",
+      "platformCode": "EIS",
+      "platformName": "ЕИС",
+      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616695859",
+      "foundAt": "2026-12-10T23:28:53.654Z"
+     }
+    ],
+    "isNew": true,
+    "firstSeen": "2026-12-10T23:18:36.921Z"
+   },
+   {
+    "id": "32616695816",
+    "regNumber": "32616695816",
+    "externalId": "32616695816",
+    "title": "Поставка электротехнических материалов для выполнения работ по ремонту автоматики управления пожарной сигнализации на объектах МЭС Востока",
+    "customer": "АО «Россети Электросетьсервис»",
+    "customerInn": "7705825187",
+    "customerCode": "7705825187",
+    "matchedOrgId": "R-ESK",
+    "matchedOrgName": "Россети Электросетьсервис",
+    "platformCode": "EIS",
+    "platformName": "ЕИС",
+    "platformUrl": "https://zakupki.gov.ru/",
+    "source": "gosplan",
+    "sourceName": "ГосПлан API",
+    "law": "223",
+    "price": "21 144 487,34 ₽",
+    "priceNum": 21144487.34,
+    "published": "2026-12-10",
+    "deadline": "2026-12-18",
+    "updated": "2026-12-10",
+    "status": "Подача заявок",
+    "stage": 1,
+    "phase": "active",
+    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616695816",
+    "keywords": [
+     "Ремонт"
+    ],
+    "matchedKeywords": [
+     "Ремонт"
+    ],
+    "enterpriseIds": [
+     "R-ESK"
+    ],
+    "foundAt": "2026-12-10T23:28:53.654Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
+    "sources": [
+     {
+      "source": "gosplan",
+      "sourceName": "ГосПлан API",
+      "platformCode": "EIS",
+      "platformName": "ЕИС",
+      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616695816",
+      "foundAt": "2026-12-10T23:28:53.654Z"
+     }
+    ],
+    "isNew": true,
+    "firstSeen": "2026-12-10T23:18:36.921Z"
+   },
+   {
+    "id": "32616695562",
+    "regNumber": "32616695562",
+    "externalId": "32616695562",
+    "title": "227596 Капитальный ремонт трансформатора 1Т для филиала Харанорская ГРЭС",
+    "customer": "АО «Интер РАО — Электрогенерация»",
+    "customerInn": "7704784450",
+    "customerCode": "7704784450",
+    "matchedOrgId": "C-IRAO-GEN",
+    "matchedOrgName": "Интер РАО — Электрогенерация",
+    "platformCode": "EIS",
+    "platformName": "ЕИС",
+    "platformUrl": "https://zakupki.gov.ru/",
+    "source": "gosplan",
+    "sourceName": "ГосПлан API",
+    "law": "223",
+    "price": "6 473 770 ₽",
+    "priceNum": 6473770,
+    "published": "2026-12-10",
+    "deadline": "2026-12-22",
+    "updated": "2026-12-10",
+    "status": "Подача заявок",
+    "stage": 1,
+    "phase": "active",
+    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616695562",
+    "keywords": [
+     "Ремонт"
+    ],
+    "matchedKeywords": [
+     "Ремонт"
+    ],
+    "enterpriseIds": [
+     "C-IRAO-GEN",
+     "H-IRAO"
+    ],
+    "foundAt": "2026-12-10T23:28:53.654Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
+    "sources": [
+     {
+      "source": "gosplan",
+      "sourceName": "ГосПлан API",
+      "platformCode": "EIS",
+      "platformName": "ЕИС",
+      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616695562",
+      "foundAt": "2026-12-10T23:28:53.654Z"
+     }
+    ],
+    "isNew": true,
+    "firstSeen": "2026-12-10T23:18:36.921Z"
+   },
+   {
+    "id": "32616692307",
+    "regNumber": "32616692307",
+    "externalId": "32616692307",
+    "title": "Выполнение внеплановых работ по ремонту антикоррозионной защиты оборудования на филиале ТЭЦ-9 в г. Ангарске",
+    "customer": "ООО «Байкальская энергетическая компания»",
+    "customerInn": "3808229774",
+    "customerCode": "3808229774",
+    "matchedOrgId": "C-BEK",
+    "matchedOrgName": "Байкальская энергетическая компания",
+    "platformCode": "EIS",
+    "platformName": "ЕИС",
+    "platformUrl": "https://zakupki.gov.ru/",
+    "source": "gosplan",
+    "sourceName": "ГосПлан API",
+    "law": "223",
+    "price": "20 000 000 ₽",
+    "priceNum": 20000000,
+    "published": "2026-12-10",
+    "deadline": "2026-12-25",
+    "updated": "2026-12-10",
+    "status": "Подача заявок",
+    "stage": 1,
+    "phase": "active",
+    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616692307",
+    "keywords": [
+     "Ремонт"
+    ],
+    "matchedKeywords": [
+     "Ремонт"
+    ],
+    "enterpriseIds": [
+     "C-BEK"
+    ],
+    "foundAt": "2026-12-10T23:28:53.654Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
+    "sources": [
+     {
+      "source": "gosplan",
+      "sourceName": "ГосПлан API",
+      "platformCode": "EIS",
+      "platformName": "ЕИС",
+      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616692307",
+      "foundAt": "2026-12-10T23:28:53.654Z"
+     }
+    ],
+    "isNew": true,
+    "firstSeen": "2026-12-10T23:18:36.921Z"
+   },
+   {
+    "id": "32616695154",
+    "regNumber": "32616695154",
+    "externalId": "32616695154",
+    "title": "Поставка проката черных металлов (для ремонта хозяйственным способом) для нужд филиала АО «Татэнерго» - Набережночелнинская ТЭЦ",
+    "customer": "АО «Татэнерго»",
+    "customerInn": "1657036630",
+    "customerCode": "1657036630",
+    "matchedOrgId": "H-TAT",
+    "matchedOrgName": "Татэнерго",
+    "platformCode": "EIS",
+    "platformName": "ЕИС",
+    "platformUrl": "https://zakupki.gov.ru/",
+    "source": "gosplan",
+    "sourceName": "ГосПлан API",
+    "law": "223",
+    "price": "1 034 360,5 ₽",
+    "priceNum": 1034360.5,
+    "published": "2026-12-10",
+    "deadline": "2026-12-17",
+    "updated": "2026-12-10",
+    "status": "Подача заявок",
+    "stage": 1,
+    "phase": "active",
+    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616695154",
+    "keywords": [
+     "Ремонт"
+    ],
+    "matchedKeywords": [
+     "Ремонт"
+    ],
+    "enterpriseIds": [
+     "H-TAT"
+    ],
+    "foundAt": "2026-12-10T23:28:53.654Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
+    "sources": [
+     {
+      "source": "gosplan",
+      "sourceName": "ГосПлан API",
+      "platformCode": "EIS",
+      "platformName": "ЕИС",
+      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616695154",
+      "foundAt": "2026-12-10T23:28:53.654Z"
+     }
+    ],
+    "isNew": true,
+    "firstSeen": "2026-12-10T23:18:36.921Z"
+   },
+   {
+    "id": "32616690514",
+    "regNumber": "32616690514",
+    "externalId": "32616690514",
+    "title": "ОКПД2 33.12.11.000 Выполнение работ по капитальному ремонту питательного электронасоса турбинного цеха Благовещенской ТЭЦ, г. Благовещенск (ПП: 7.24-Рем-2025-БлТЭЦ) (Лот № 11035003-РЕМ ПРОД-2027-ДГК-БлТЭЦ)",
+    "customer": "АО «Дальневосточная генерирующая компания»",
+    "customerInn": "1434031363",
+    "customerCode": "1434031363",
+    "matchedOrgId": "C-DGK",
+    "matchedOrgName": "ДГК",
+    "platformCode": "EIS",
+    "platformName": "ЕИС",
+    "platformUrl": "https://zakupki.gov.ru/",
+    "source": "gosplan",
+    "sourceName": "ГосПлан API",
+    "law": "223",
+    "price": "19 586 000 ₽",
+    "priceNum": 19586000,
+    "published": "2026-12-10",
+    "deadline": "2026-12-22",
+    "updated": "2026-12-10",
+    "status": "Подача заявок",
+    "stage": 1,
+    "phase": "active",
+    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616690514",
+    "keywords": [
+     "Ремонт",
+     "Турбина",
+     "Ремонт турбины"
+    ],
+    "matchedKeywords": [
+     "Ремонт",
+     "Турбина",
+     "Ремонт турбины"
+    ],
+    "enterpriseIds": [
+     "C-DGK"
+    ],
+    "foundAt": "2026-12-10T23:28:53.654Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
+    "sources": [
+     {
+      "source": "gosplan",
+      "sourceName": "ГосПлан API",
+      "platformCode": "EIS",
+      "platformName": "ЕИС",
+      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616690514",
+      "foundAt": "2026-12-10T23:28:53.654Z"
+     }
+    ],
+    "isNew": true,
+    "firstSeen": "2026-12-10T23:18:36.921Z"
+   },
+   {
+    "id": "32616691244",
+    "regNumber": "32616691244",
+    "externalId": "32616691244",
+    "title": "227732/ОЗП Части запасные и принадлежности турбин - ОР-12П для филиала \"Ириклинская ГРЭС\"",
+    "customer": "АО «Интер РАО — Электрогенерация»",
+    "customerInn": "7704784450",
+    "customerCode": "7704784450",
+    "matchedOrgId": "C-IRAO-GEN",
+    "matchedOrgName": "Интер РАО — Электрогенерация",
+    "platformCode": "EIS",
+    "platformName": "ЕИС",
+    "platformUrl": "https://zakupki.gov.ru/",
+    "source": "gosplan",
+    "sourceName": "ГосПлан API",
+    "law": "223",
+    "price": "16 403 929,69 ₽",
+    "priceNum": 16403929.69,
+    "published": "2026-12-10",
+    "deadline": "2026-12-22",
+    "updated": "2026-12-10",
+    "status": "Подача заявок",
+    "stage": 1,
+    "phase": "active",
+    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616691244",
+    "keywords": [
+     "Турбина"
+    ],
+    "matchedKeywords": [
+     "Турбина"
+    ],
+    "enterpriseIds": [
+     "C-IRAO-GEN",
+     "H-IRAO"
+    ],
+    "foundAt": "2026-12-10T23:28:53.654Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
+    "sources": [
+     {
+      "source": "gosplan",
+      "sourceName": "ГосПлан API",
+      "platformCode": "EIS",
+      "platformName": "ЕИС",
+      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616691244",
+      "foundAt": "2026-12-10T23:28:53.654Z"
+     }
+    ],
+    "isNew": true,
+    "firstSeen": "2026-12-10T23:18:36.921Z"
+   },
    {
     "id": "32616686881",
     "regNumber": "32616686881",
@@ -9134,7 +9582,7 @@ window.TENDER_DATA = {
      "C-BEK"
     ],
     "foundAt": "2026-12-10T06:19:00.980Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -9145,8 +9593,7 @@ window.TENDER_DATA = {
       "foundAt": "2026-12-10T06:19:00.980Z"
      }
     ],
-    "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z"
+    "isNew": false
    },
    {
     "id": "32616687107",
@@ -9183,7 +9630,7 @@ window.TENDER_DATA = {
      "C-TOMGEN"
     ],
     "foundAt": "2026-12-10T06:19:00.980Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -9194,8 +9641,7 @@ window.TENDER_DATA = {
       "foundAt": "2026-12-10T06:19:00.980Z"
      }
     ],
-    "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z"
+    "isNew": false
    },
    {
     "id": "32616686588",
@@ -9237,7 +9683,7 @@ window.TENDER_DATA = {
      "C-TGK1"
     ],
     "foundAt": "2026-12-10T06:19:00.980Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -9248,8 +9694,7 @@ window.TENDER_DATA = {
       "foundAt": "2026-12-10T06:19:00.980Z"
      }
     ],
-    "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z"
+    "isNew": false
    },
    {
     "id": "32616685859",
@@ -9291,7 +9736,7 @@ window.TENDER_DATA = {
      "H-IRAO"
     ],
     "foundAt": "2026-12-10T06:19:00.980Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -9302,8 +9747,7 @@ window.TENDER_DATA = {
       "foundAt": "2026-12-10T06:19:00.980Z"
      }
     ],
-    "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z"
+    "isNew": false
    },
    {
     "id": "32616685992",
@@ -9341,7 +9785,7 @@ window.TENDER_DATA = {
      "H-IRAO"
     ],
     "foundAt": "2026-12-10T06:19:00.980Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -9352,8 +9796,7 @@ window.TENDER_DATA = {
       "foundAt": "2026-12-10T06:19:00.980Z"
      }
     ],
-    "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z"
+    "isNew": false
    },
    {
     "id": "32616689568",
@@ -9378,7 +9821,7 @@ window.TENDER_DATA = {
     "updated": "2026-12-09",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "active",
+    "phase": "archive",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616689568",
     "keywords": [
      "Ремонт"
@@ -9402,8 +9845,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-12-10T07:58:20.245Z"
      }
     ],
-    "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z"
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "32616686362",
@@ -9428,7 +9871,7 @@ window.TENDER_DATA = {
     "updated": "2026-12-09",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "active",
+    "phase": "archive",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616686362",
     "keywords": [
      "Ремонт"
@@ -9451,8 +9894,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-12-10T07:58:20.245Z"
      }
     ],
-    "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z"
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "32616688544",
@@ -9477,7 +9920,7 @@ window.TENDER_DATA = {
     "updated": "2026-12-09",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "active",
+    "phase": "archive",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616688544",
     "keywords": [
      "Ремонт"
@@ -9500,8 +9943,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-12-10T07:58:20.245Z"
      }
     ],
-    "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z"
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "32616686095",
@@ -9526,7 +9969,7 @@ window.TENDER_DATA = {
     "updated": "2026-12-09",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "active",
+    "phase": "archive",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616686095",
     "keywords": [
      "Ремонт"
@@ -9549,8 +9992,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-12-10T07:58:20.245Z"
      }
     ],
-    "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z"
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "32616686539",
@@ -9575,7 +10018,7 @@ window.TENDER_DATA = {
     "updated": "2026-12-09",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "active",
+    "phase": "archive",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616686539",
     "keywords": [
      "Ремонт"
@@ -9598,8 +10041,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-12-10T07:58:20.245Z"
      }
     ],
-    "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z"
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "32616686974",
@@ -9624,7 +10067,7 @@ window.TENDER_DATA = {
     "updated": "2026-12-09",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "active",
+    "phase": "archive",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616686974",
     "keywords": [
      "Ремонт"
@@ -9647,8 +10090,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-12-10T07:58:20.245Z"
      }
     ],
-    "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z"
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "32616686303",
@@ -9673,7 +10116,7 @@ window.TENDER_DATA = {
     "updated": "2026-12-09",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "active",
+    "phase": "archive",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616686303",
     "keywords": [
      "Ремонт"
@@ -9696,8 +10139,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-12-10T07:58:20.245Z"
      }
     ],
-    "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z"
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "32616683464",
@@ -9734,7 +10177,7 @@ window.TENDER_DATA = {
      "H-TEKSPB"
     ],
     "foundAt": "2026-12-10T06:19:00.980Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -9745,8 +10188,7 @@ window.TENDER_DATA = {
       "foundAt": "2026-12-10T06:19:00.980Z"
      }
     ],
-    "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z"
+    "isNew": false
    },
    {
     "id": "32616677694",
@@ -9783,7 +10225,7 @@ window.TENDER_DATA = {
      "H-TPLUS"
     ],
     "foundAt": "2026-12-10T06:19:00.980Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -9794,8 +10236,7 @@ window.TENDER_DATA = {
       "foundAt": "2026-12-10T06:19:00.980Z"
      }
     ],
-    "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z"
+    "isNew": false
    },
    {
     "id": "32616680269",
@@ -9833,7 +10274,7 @@ window.TENDER_DATA = {
      "H-IRAO"
     ],
     "foundAt": "2026-12-10T06:19:00.980Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -9844,57 +10285,7 @@ window.TENDER_DATA = {
       "foundAt": "2026-12-10T06:19:00.980Z"
      }
     ],
-    "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z"
-   },
-   {
-    "id": "32616673717",
-    "regNumber": "32616673717",
-    "externalId": "32616673717",
-    "title": "Выполнение работ по разработке проектной документации в части свайных фундаментов опор ВЛ 220 кВ в рамках 2 этапа – Строительство ВЛ 220 кВ Таксимо – Медная с реконструкцией ПС 220 Таксимо и 3 этапа – Строительство ВЛ 220 кВ Чара – Медная с реконструкцией ПС 220 кВ Чара по титулу: «Реконструкция ПС 500 кВ Усть-Кут в части установки третьего АТ 500/220 кВ мощностью 501 МВА, реконструкция ПС 220 кВ Таксимо в части расширения ОРУ 220 кВ на одну линейную ячейку для присоединения ВЛ 220 кВ Таксимо – Медная, реконструкция ПС 220 кВ Чара в части расширения ОРУ 220 кВ на две ячейки для присоединения ВЛ 220 кВ Чара – Медная и СВ 220 кВ, строительство ВЛ 220 кВ Таксимо – Медная ориентировочной протяженностью 260 км, строительство ВЛ 220 кВ Чара – Медная ориентировочной протяженностью 25 км, реконструкция ВЛ 220 кВ Нижнеангарская – Новый Уоян I, II цепи (протяженностью 5,175 км), ВЛ 220 кВ Усть-Кут – Звездная с отпайкой на ПС Чудничный (протяженностью 42,59 км), ВЛ 220 кВ Звездная – Киренга с отпайкой на ПС Небель (протяженностью 96,3 км), ВЛ 220 кВ Якурим – Ния с отпайкой на ПС Чудничный (протяженностью 71,4 км) в части замены провода на провод с большей пропускной способностью, реконструкция ПС 220 кВ Киренга для установки двух БСК 220 кВ мощностью не менее 75 Мвар каждый и двух УШР 220 кВ мощностью не менее 100 Мвар каждый, реконструкцию ПС 220 кВ Северобайкальск для установки двух БСК 220 кВ мощностью не менее 80 Мвар каждый, двух УШР 220 кВ мощностью 100 Мвар, модернизация устройств ПА и каналов связи в прилегающей сети для реализации управляющих воздействий на отключение нагрузки ПС 220 кВ Медная (для ТП энергопринимающих устройств ООО «Удоканская медь»)».",
-    "customer": "АКЦИОНЕРНОЕ ОБЩЕСТВО «РОССЕТИ НАУЧНО-ТЕХНИЧЕСКИЙ ЦЕНТР» (АО «Россети НТЦ», ранее — АО «НТЦ ФСК ЕЭС»)",
-    "customerInn": "7728589190",
-    "customerCode": "7728589190",
-    "matchedOrgId": "O-ROSSETINTTS",
-    "matchedOrgName": "Россети НТЦ",
-    "platformCode": "EIS",
-    "platformName": "ЕИС",
-    "platformUrl": "https://zakupki.gov.ru/",
-    "source": "gosplan",
-    "sourceName": "ГосПлан API",
-    "law": "223",
-    "price": "3 446 984,13 ₽",
-    "priceNum": 3446984.13,
-    "published": "2026-12-07",
-    "deadline": "2026-12-10",
-    "updated": "2026-12-07",
-    "status": "Подача заявок",
-    "stage": 1,
-    "phase": "active",
-    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616673717",
-    "keywords": [
-     "Модернизация"
-    ],
-    "matchedKeywords": [
-     "Модернизация"
-    ],
-    "enterpriseIds": [
-     "O-ROSSETINTTS"
-    ],
-    "foundAt": "2026-12-07T20:12:09.285Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
-    "sources": [
-     {
-      "source": "gosplan",
-      "sourceName": "ГосПлан API",
-      "platformCode": "EIS",
-      "platformName": "ЕИС",
-      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616673717",
-      "foundAt": "2026-12-07T20:12:09.285Z"
-     }
-    ],
-    "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z"
+    "isNew": false
    },
    {
     "id": "32616677190",
@@ -9919,7 +10310,7 @@ window.TENDER_DATA = {
     "updated": "2026-12-07",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "archive",
+    "phase": "active",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616677190",
     "keywords": [
      "Ремонт"
@@ -9943,8 +10334,7 @@ window.TENDER_DATA = {
      }
     ],
     "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z",
-    "phaseSource": "local"
+    "firstSeen": "2026-12-10T23:18:36.921Z"
    },
    {
     "id": "32616677036",
@@ -9969,7 +10359,7 @@ window.TENDER_DATA = {
     "updated": "2026-12-07",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "archive",
+    "phase": "active",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616677036",
     "keywords": [
      "Ремонт"
@@ -9993,8 +10383,7 @@ window.TENDER_DATA = {
      }
     ],
     "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z",
-    "phaseSource": "local"
+    "firstSeen": "2026-12-10T23:18:36.921Z"
    },
    {
     "id": "32616674650",
@@ -10019,7 +10408,7 @@ window.TENDER_DATA = {
     "updated": "2026-12-07",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "archive",
+    "phase": "active",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616674650",
     "keywords": [
      "Ремонт"
@@ -10043,8 +10432,7 @@ window.TENDER_DATA = {
      }
     ],
     "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z",
-    "phaseSource": "local"
+    "firstSeen": "2026-12-10T23:18:36.921Z"
    },
    {
     "id": "32616676702",
@@ -10069,7 +10457,7 @@ window.TENDER_DATA = {
     "updated": "2026-12-07",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "archive",
+    "phase": "active",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616676702",
     "keywords": [
      "Ремонт"
@@ -10093,8 +10481,7 @@ window.TENDER_DATA = {
      }
     ],
     "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z",
-    "phaseSource": "local"
+    "firstSeen": "2026-12-10T23:18:36.921Z"
    },
    {
     "id": "32616676363",
@@ -10119,7 +10506,7 @@ window.TENDER_DATA = {
     "updated": "2026-12-07",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "archive",
+    "phase": "active",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616676363",
     "keywords": [
      "Ремонт"
@@ -10143,8 +10530,7 @@ window.TENDER_DATA = {
      }
     ],
     "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z",
-    "phaseSource": "local"
+    "firstSeen": "2026-12-10T23:18:36.921Z"
    },
    {
     "id": "32616673299",
@@ -10169,7 +10555,7 @@ window.TENDER_DATA = {
     "updated": "2026-12-07",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "archive",
+    "phase": "active",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616673299",
     "keywords": [
      "Ремонт"
@@ -10193,8 +10579,7 @@ window.TENDER_DATA = {
      }
     ],
     "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z",
-    "phaseSource": "local"
+    "firstSeen": "2026-12-10T23:18:36.921Z"
    },
    {
     "id": "32616673296",
@@ -10231,7 +10616,7 @@ window.TENDER_DATA = {
      "O-GIDROPROEKT"
     ],
     "foundAt": "2026-12-07T20:12:09.285Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -10242,8 +10627,7 @@ window.TENDER_DATA = {
       "foundAt": "2026-12-07T20:12:09.285Z"
      }
     ],
-    "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z"
+    "isNew": false
    },
    {
     "id": "32616675360",
@@ -10284,7 +10668,7 @@ window.TENDER_DATA = {
      "H-TPLUS"
     ],
     "foundAt": "2026-12-08T03:51:48.535Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -10295,8 +10679,7 @@ window.TENDER_DATA = {
       "foundAt": "2026-12-08T03:51:48.535Z"
      }
     ],
-    "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z"
+    "isNew": false
    },
    {
     "id": "32616674585",
@@ -10333,7 +10716,7 @@ window.TENDER_DATA = {
      "H-TPLUS"
     ],
     "foundAt": "2026-12-08T03:51:48.535Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -10344,8 +10727,7 @@ window.TENDER_DATA = {
       "foundAt": "2026-12-08T03:51:48.535Z"
      }
     ],
-    "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z"
+    "isNew": false
    },
    {
     "id": "32616665094",
@@ -10382,7 +10764,7 @@ window.TENDER_DATA = {
      "C-BEK"
     ],
     "foundAt": "2026-12-04T13:56:14.558Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -10393,8 +10775,7 @@ window.TENDER_DATA = {
       "foundAt": "2026-12-04T13:56:14.558Z"
      }
     ],
-    "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z"
+    "isNew": false
    },
    {
     "id": "32616667070",
@@ -10432,7 +10813,7 @@ window.TENDER_DATA = {
      "C-TGK1"
     ],
     "foundAt": "2026-12-07T20:12:09.285Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -10443,8 +10824,7 @@ window.TENDER_DATA = {
       "foundAt": "2026-12-07T20:12:09.285Z"
      }
     ],
-    "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z"
+    "isNew": false
    },
    {
     "id": "32616670093",
@@ -10481,7 +10861,7 @@ window.TENDER_DATA = {
      "H-FORWARD"
     ],
     "foundAt": "2026-12-08T03:51:48.535Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -10492,8 +10872,7 @@ window.TENDER_DATA = {
       "foundAt": "2026-12-08T03:51:48.535Z"
      }
     ],
-    "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z"
+    "isNew": false
    },
    {
     "id": "32616666723",
@@ -10534,7 +10913,7 @@ window.TENDER_DATA = {
      "H-FORWARD"
     ],
     "foundAt": "2026-12-08T03:51:48.535Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -10545,57 +10924,7 @@ window.TENDER_DATA = {
       "foundAt": "2026-12-08T03:51:48.535Z"
      }
     ],
-    "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z"
-   },
-   {
-    "id": "32616666534",
-    "regNumber": "32616666534",
-    "externalId": "32616666534",
-    "title": "9371379_«Масло турбинное» для нужд филиала «Кировский» ПАО «Т Плюс» в 2027 году (4709458)",
-    "customer": "ПАО «Т Плюс»",
-    "customerInn": "6315376946",
-    "customerCode": "6315376946",
-    "matchedOrgId": "H-TPLUS",
-    "matchedOrgName": "Т Плюс",
-    "platformCode": "EIS",
-    "platformName": "ЕИС",
-    "platformUrl": "https://zakupki.gov.ru/",
-    "source": "gosplan",
-    "sourceName": "ГосПлан API",
-    "law": "223",
-    "price": "3 120 000 ₽",
-    "priceNum": 3120000,
-    "published": "2026-12-04",
-    "deadline": "2026-12-10",
-    "updated": "2026-12-04",
-    "status": "Подача заявок",
-    "stage": 1,
-    "phase": "active",
-    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616666534",
-    "keywords": [
-     "Турбина"
-    ],
-    "matchedKeywords": [
-     "Турбина"
-    ],
-    "enterpriseIds": [
-     "H-TPLUS"
-    ],
-    "foundAt": "2026-12-08T03:51:48.535Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
-    "sources": [
-     {
-      "source": "gosplan",
-      "sourceName": "ГосПлан API",
-      "platformCode": "EIS",
-      "platformName": "ЕИС",
-      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616666534",
-      "foundAt": "2026-12-08T03:51:48.535Z"
-     }
-    ],
-    "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z"
+    "isNew": false
    },
    {
     "id": "32616666174",
@@ -10633,7 +10962,7 @@ window.TENDER_DATA = {
      "H-IRAO"
     ],
     "foundAt": "2026-12-08T03:51:48.535Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -10644,8 +10973,7 @@ window.TENDER_DATA = {
       "foundAt": "2026-12-08T03:51:48.535Z"
      }
     ],
-    "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z"
+    "isNew": false
    },
    {
     "id": "32616660324",
@@ -10670,7 +10998,7 @@ window.TENDER_DATA = {
     "updated": "2026-12-03",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "archive",
+    "phase": "active",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616660324",
     "keywords": [
      "Модернизация"
@@ -10694,8 +11022,7 @@ window.TENDER_DATA = {
      }
     ],
     "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z",
-    "phaseSource": "local"
+    "firstSeen": "2026-12-10T23:18:36.921Z"
    },
    {
     "id": "32616664338",
@@ -10720,7 +11047,7 @@ window.TENDER_DATA = {
     "updated": "2026-12-03",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "archive",
+    "phase": "active",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616664338",
     "keywords": [
      "Ремонт"
@@ -10745,8 +11072,7 @@ window.TENDER_DATA = {
      }
     ],
     "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z",
-    "phaseSource": "local"
+    "firstSeen": "2026-12-10T23:18:36.921Z"
    },
    {
     "id": "32616664283",
@@ -10771,7 +11097,7 @@ window.TENDER_DATA = {
     "updated": "2026-12-03",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "archive",
+    "phase": "active",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616664283",
     "keywords": [
      "Ремонт"
@@ -10795,8 +11121,7 @@ window.TENDER_DATA = {
      }
     ],
     "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z",
-    "phaseSource": "local"
+    "firstSeen": "2026-12-10T23:18:36.921Z"
    },
    {
     "id": "32616663507",
@@ -10821,7 +11146,7 @@ window.TENDER_DATA = {
     "updated": "2026-12-03",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "archive",
+    "phase": "active",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616663507",
     "keywords": [
      "Ремонт"
@@ -10846,8 +11171,7 @@ window.TENDER_DATA = {
      }
     ],
     "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z",
-    "phaseSource": "local"
+    "firstSeen": "2026-12-10T23:18:36.921Z"
    },
    {
     "id": "32616662949",
@@ -10884,7 +11208,7 @@ window.TENDER_DATA = {
      "C-GES"
     ],
     "foundAt": "2026-12-04T13:56:14.558Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -10895,57 +11219,7 @@ window.TENDER_DATA = {
       "foundAt": "2026-12-04T13:56:14.558Z"
      }
     ],
-    "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z"
-   },
-   {
-    "id": "32616657388",
-    "regNumber": "32616657388",
-    "externalId": "32616657388",
-    "title": "ОКПД2 26.51.62.120. Выполнение работ по модернизации испытательной машины Р-100М-автодля нужд АО «ВНИИГим. Б.Е. Веденеева»",
-    "customer": "АКЦИОНЕРНОЕ ОБЩЕСТВО «ВСЕРОССИЙСКИЙ НАУЧНО-ИССЛЕДОВАТЕЛЬСКИЙ ИНСТИТУТ ГИДРОТЕХНИКИ ИМЕНИ Б.Е. ВЕДЕНЕЕВА» (АО «ВНИИГ им. Б.Е. Веденеева»)",
-    "customerInn": "7804004400",
-    "customerCode": "7804004400",
-    "matchedOrgId": "O-VNIIG",
-    "matchedOrgName": "ВНИИГ им. Б.Е. Веденеева",
-    "platformCode": "EIS",
-    "platformName": "ЕИС",
-    "platformUrl": "https://zakupki.gov.ru/",
-    "source": "gosplan",
-    "sourceName": "ГосПлан API",
-    "law": "223",
-    "price": "2 084 166,67 ₽",
-    "priceNum": 2084166.67,
-    "published": "2026-12-02",
-    "deadline": "2026-12-10",
-    "updated": "2026-12-02",
-    "status": "Подача заявок",
-    "stage": 1,
-    "phase": "active",
-    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616657388",
-    "keywords": [
-     "Модернизация"
-    ],
-    "matchedKeywords": [
-     "Модернизация"
-    ],
-    "enterpriseIds": [
-     "O-VNIIG"
-    ],
-    "foundAt": "2026-12-03T00:10:50.702Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
-    "sources": [
-     {
-      "source": "gosplan",
-      "sourceName": "ГосПлан API",
-      "platformCode": "EIS",
-      "platformName": "ЕИС",
-      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616657388",
-      "foundAt": "2026-12-03T00:10:50.702Z"
-     }
-    ],
-    "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z"
+    "isNew": false
    },
    {
     "id": "32616654235",
@@ -10982,7 +11256,7 @@ window.TENDER_DATA = {
      "H-TPLUS"
     ],
     "foundAt": "2026-12-03T00:10:50.702Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -10993,8 +11267,7 @@ window.TENDER_DATA = {
       "foundAt": "2026-12-03T00:10:50.702Z"
      }
     ],
-    "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z"
+    "isNew": false
    },
    {
     "id": "32616653424",
@@ -11033,7 +11306,7 @@ window.TENDER_DATA = {
      "C-BEK"
     ],
     "foundAt": "2026-12-03T00:10:50.702Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -11044,8 +11317,7 @@ window.TENDER_DATA = {
       "foundAt": "2026-12-03T00:10:50.702Z"
      }
     ],
-    "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z"
+    "isNew": false
    },
    {
     "id": "32616658821",
@@ -11070,7 +11342,7 @@ window.TENDER_DATA = {
     "updated": "2026-12-02",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "active",
+    "phase": "archive",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616658821",
     "keywords": [
      "Ремонт"
@@ -11093,7 +11365,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-12-03T08:10:28.690Z"
      }
     ],
-    "isNew": false
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "32616656122",
@@ -11118,7 +11391,7 @@ window.TENDER_DATA = {
     "updated": "2026-12-02",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "active",
+    "phase": "archive",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616656122",
     "keywords": [
      "Ремонт"
@@ -11141,7 +11414,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-12-03T08:10:28.690Z"
      }
     ],
-    "isNew": false
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "32616656117",
@@ -11166,7 +11440,7 @@ window.TENDER_DATA = {
     "updated": "2026-12-02",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "active",
+    "phase": "archive",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616656117",
     "keywords": [
      "Ремонт"
@@ -11189,104 +11463,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-12-03T08:10:28.690Z"
      }
     ],
-    "isNew": false
-   },
-   {
-    "id": "32616657941",
-    "regNumber": "32616657941",
-    "externalId": "32616657941",
-    "title": "227549 Ремонт дымовой трубы №6 для Черепетской ГРЭС имени Д.Г. Жимерина АО «Интер РАО – Электрогенерация»",
-    "customer": "АО «Интер РАО — Электрогенерация»",
-    "customerInn": "7704784450",
-    "customerCode": "7704784450",
-    "matchedOrgId": "C-IRAO-GEN",
-    "matchedOrgName": "Интер РАО — Электрогенерация",
-    "platformCode": "EIS",
-    "platformName": "ЕИС",
-    "platformUrl": "https://zakupki.gov.ru/",
-    "source": "gosplan",
-    "sourceName": "ГосПлан API",
-    "law": "223",
-    "price": "26 648 864,16 ₽",
-    "priceNum": 26648864.16,
-    "published": "2026-12-02",
-    "deadline": "2026-12-10",
-    "updated": "2026-12-02",
-    "status": "Подача заявок",
-    "stage": 1,
-    "phase": "active",
-    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616657941",
-    "keywords": [
-     "Ремонт"
-    ],
-    "matchedKeywords": [
-     "Ремонт"
-    ],
-    "enterpriseIds": [
-     "C-IRAO-GEN",
-     "H-IRAO"
-    ],
-    "foundAt": "2026-12-03T08:10:28.690Z",
-    "lastSeen": "2026-12-03T08:10:28.690Z",
-    "sources": [
-     {
-      "source": "gosplan",
-      "sourceName": "ГосПлан API",
-      "platformCode": "EIS",
-      "platformName": "ЕИС",
-      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616657941",
-      "foundAt": "2026-12-03T08:10:28.690Z"
-     }
-    ],
-    "isNew": false
-   },
-   {
-    "id": "32616653374",
-    "regNumber": "32616653374",
-    "externalId": "32616653374",
-    "title": "(Лот № 9400-РЕМ ПРОД-2027-КамчЭн) ОКПД2 33.1. Выполнение работ по обеспечению ремонтов насосов, проточной части ТА и подшипниковых узлов, запорной и предохранительной арматуры с производством токарных и фрезеровочных работ в заводских условиях для нужд филиала Возобновляемая энергетика",
-    "customer": "ПАО «Камчатскэнерго»",
-    "customerInn": "4100000668",
-    "customerCode": "4100000668",
-    "matchedOrgId": "C-KAMCHAT",
-    "matchedOrgName": "Камчатскэнерго",
-    "platformCode": "EIS",
-    "platformName": "ЕИС",
-    "platformUrl": "https://zakupki.gov.ru/",
-    "source": "gosplan",
-    "sourceName": "ГосПлан API",
-    "law": "223",
-    "price": "10 389 870 ₽",
-    "priceNum": 10389870,
-    "published": "2026-12-02",
-    "deadline": "2026-12-10",
-    "updated": "2026-12-02",
-    "status": "Подача заявок",
-    "stage": 1,
-    "phase": "active",
-    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616653374",
-    "keywords": [
-     "Ремонт"
-    ],
-    "matchedKeywords": [
-     "Ремонт"
-    ],
-    "enterpriseIds": [
-     "C-KAMCHAT"
-    ],
-    "foundAt": "2026-12-03T08:10:28.690Z",
-    "lastSeen": "2026-12-03T08:10:28.690Z",
-    "sources": [
-     {
-      "source": "gosplan",
-      "sourceName": "ГосПлан API",
-      "platformCode": "EIS",
-      "platformName": "ЕИС",
-      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616653374",
-      "foundAt": "2026-12-03T08:10:28.690Z"
-     }
-    ],
-    "isNew": false
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "32616651261",
@@ -11325,7 +11503,7 @@ window.TENDER_DATA = {
      "C-BGK"
     ],
     "foundAt": "2026-12-02T03:29:07.022Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -11336,8 +11514,7 @@ window.TENDER_DATA = {
       "foundAt": "2026-12-02T03:29:07.022Z"
      }
     ],
-    "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z"
+    "isNew": false
    },
    {
     "id": "32616650373",
@@ -11362,7 +11539,7 @@ window.TENDER_DATA = {
     "updated": "2026-12-01",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "archive",
+    "phase": "active",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616650373",
     "keywords": [
      "Модернизация"
@@ -11386,8 +11563,7 @@ window.TENDER_DATA = {
      }
     ],
     "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z",
-    "phaseSource": "local"
+    "firstSeen": "2026-12-10T23:18:36.921Z"
    },
    {
     "id": "32616652528",
@@ -11412,7 +11588,7 @@ window.TENDER_DATA = {
     "updated": "2026-12-01",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "active",
+    "phase": "archive",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616652528",
     "keywords": [
      "Ремонт"
@@ -11435,7 +11611,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-12-02T03:29:07.022Z"
      }
     ],
-    "isNew": false
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "32616652284",
@@ -11460,7 +11637,7 @@ window.TENDER_DATA = {
     "updated": "2026-12-01",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "active",
+    "phase": "archive",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616652284",
     "keywords": [
      "Ремонт"
@@ -11483,7 +11660,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-12-02T03:29:07.022Z"
      }
     ],
-    "isNew": false
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "32616652663",
@@ -11508,7 +11686,7 @@ window.TENDER_DATA = {
     "updated": "2026-12-01",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "active",
+    "phase": "archive",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616652663",
     "keywords": [
      "Ремонт"
@@ -11531,7 +11709,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-12-02T03:29:07.022Z"
      }
     ],
-    "isNew": false
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "32616650287",
@@ -11556,7 +11735,7 @@ window.TENDER_DATA = {
     "updated": "2026-12-01",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "active",
+    "phase": "archive",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616650287",
     "keywords": [
      "Ремонт"
@@ -11579,7 +11758,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-12-02T03:29:07.022Z"
      }
     ],
-    "isNew": false
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "32616650545",
@@ -11617,7 +11797,7 @@ window.TENDER_DATA = {
      "C-TGK1"
     ],
     "foundAt": "2026-12-02T03:29:07.022Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -11628,8 +11808,7 @@ window.TENDER_DATA = {
       "foundAt": "2026-12-02T03:29:07.022Z"
      }
     ],
-    "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z"
+    "isNew": false
    },
    {
     "id": "32616650358",
@@ -11666,7 +11845,7 @@ window.TENDER_DATA = {
      "H-TPLUS"
     ],
     "foundAt": "2026-12-02T03:29:07.022Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -11677,8 +11856,7 @@ window.TENDER_DATA = {
       "foundAt": "2026-12-02T03:29:07.022Z"
      }
     ],
-    "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z"
+    "isNew": false
    },
    {
     "id": "32616648481",
@@ -11716,7 +11894,7 @@ window.TENDER_DATA = {
      "H-IRAO"
     ],
     "foundAt": "2026-12-02T03:29:07.022Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -11727,58 +11905,7 @@ window.TENDER_DATA = {
       "foundAt": "2026-12-02T03:29:07.022Z"
      }
     ],
-    "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z"
-   },
-   {
-    "id": "32616647980",
-    "regNumber": "32616647980",
-    "externalId": "32616647980",
-    "title": "Поставка масла турбинного для нужд филиала «Ульяновский» ПАО «Т Плюс» (4700347)",
-    "customer": "ПАО «Т Плюс»",
-    "customerInn": "6315376946",
-    "customerCode": "6315376946",
-    "matchedOrgId": "H-TPLUS",
-    "matchedOrgName": "Т Плюс",
-    "platformCode": "EIS",
-    "platformName": "ЕИС",
-    "platformUrl": "https://zakupki.gov.ru/",
-    "source": "gosplan",
-    "sourceName": "ГосПлан API",
-    "law": "223",
-    "price": "3 819 151,27 ₽",
-    "priceNum": 3819151.27,
-    "published": "2026-12-01",
-    "deadline": "2026-12-10",
-    "updated": "2026-12-01",
-    "status": "Подача заявок",
-    "stage": 1,
-    "phase": "archive",
-    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616647980",
-    "keywords": [
-     "Турбина"
-    ],
-    "matchedKeywords": [
-     "Турбина"
-    ],
-    "enterpriseIds": [
-     "H-TPLUS"
-    ],
-    "foundAt": "2026-12-02T03:29:07.022Z",
-    "lastSeen": "2026-12-08T03:51:48.535Z",
-    "sources": [
-     {
-      "source": "gosplan",
-      "sourceName": "ГосПлан API",
-      "platformCode": "EIS",
-      "platformName": "ЕИС",
-      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616647980",
-      "foundAt": "2026-12-02T03:29:07.022Z"
-     }
-    ],
-    "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z",
-    "phaseSource": "local"
+    "isNew": false
    },
    {
     "id": "32616641308",
@@ -11803,7 +11930,7 @@ window.TENDER_DATA = {
     "updated": "2026-11-30",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "archive",
+    "phase": "active",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616641308",
     "keywords": [
      "Модернизация",
@@ -11829,8 +11956,7 @@ window.TENDER_DATA = {
      }
     ],
     "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z",
-    "phaseSource": "local"
+    "firstSeen": "2026-12-10T23:18:36.921Z"
    },
    {
     "id": "32616640502",
@@ -11855,7 +11981,7 @@ window.TENDER_DATA = {
     "updated": "2026-11-30",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "archive",
+    "phase": "active",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616640502",
     "keywords": [
      "Модернизация"
@@ -11879,8 +12005,7 @@ window.TENDER_DATA = {
      }
     ],
     "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z",
-    "phaseSource": "local"
+    "firstSeen": "2026-12-10T23:18:36.921Z"
    },
    {
     "id": "32616639586",
@@ -11905,7 +12030,7 @@ window.TENDER_DATA = {
     "updated": "2026-11-30",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "archive",
+    "phase": "active",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616639586",
     "keywords": [
      "Ремонт"
@@ -11929,8 +12054,7 @@ window.TENDER_DATA = {
      }
     ],
     "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z",
-    "phaseSource": "local"
+    "firstSeen": "2026-12-10T23:18:36.921Z"
    },
    {
     "id": "32616639337",
@@ -11955,7 +12079,7 @@ window.TENDER_DATA = {
     "updated": "2026-11-30",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "archive",
+    "phase": "active",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616639337",
     "keywords": [
      "Ремонт"
@@ -11979,58 +12103,7 @@ window.TENDER_DATA = {
      }
     ],
     "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z",
-    "phaseSource": "local"
-   },
-   {
-    "id": "32616639292",
-    "regNumber": "32616639292",
-    "externalId": "32616639292",
-    "title": "Выполнение работ по ремонту газовоздухопроводов котлоагрегатов ст. № 1 БКЗ-160-100 ФБ, № 3 БКЗ-210-140 Ф, № 4 БКЗ-210-140 Ф, № 6 ТП-85, № 9 ТП-81 на филиале ТЭЦ -11 в г. Усолье-Сибирское",
-    "customer": "ООО «Байкальская энергетическая компания»",
-    "customerInn": "3808229774",
-    "customerCode": "3808229774",
-    "matchedOrgId": "C-BEK",
-    "matchedOrgName": "Байкальская энергетическая компания",
-    "platformCode": "EIS",
-    "platformName": "ЕИС",
-    "platformUrl": "https://zakupki.gov.ru/",
-    "source": "gosplan",
-    "sourceName": "ГосПлан API",
-    "law": "223",
-    "price": "7 056 178 ₽",
-    "priceNum": 7056178,
-    "published": "2026-11-30",
-    "deadline": "2026-12-10",
-    "updated": "2026-11-30",
-    "status": "Подача заявок",
-    "stage": 1,
-    "phase": "archive",
-    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616639292",
-    "keywords": [
-     "Ремонт"
-    ],
-    "matchedKeywords": [
-     "Ремонт"
-    ],
-    "enterpriseIds": [
-     "C-BEK"
-    ],
-    "foundAt": "2026-11-30T11:25:16.559Z",
-    "lastSeen": "2026-11-30T11:25:16.559Z",
-    "sources": [
-     {
-      "source": "gosplan",
-      "sourceName": "ГосПлан API",
-      "platformCode": "EIS",
-      "platformName": "ЕИС",
-      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616639292",
-      "foundAt": "2026-11-30T11:25:16.559Z"
-     }
-    ],
-    "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z",
-    "phaseSource": "local"
+    "firstSeen": "2026-12-10T23:18:36.921Z"
    },
    {
     "id": "32616639274",
@@ -12055,7 +12128,7 @@ window.TENDER_DATA = {
     "updated": "2026-11-30",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "archive",
+    "phase": "active",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616639274",
     "keywords": [
      "Ремонт"
@@ -12079,8 +12152,7 @@ window.TENDER_DATA = {
      }
     ],
     "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z",
-    "phaseSource": "local"
+    "firstSeen": "2026-12-10T23:18:36.921Z"
    },
    {
     "id": "32616639377",
@@ -12105,7 +12177,7 @@ window.TENDER_DATA = {
     "updated": "2026-11-30",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "archive",
+    "phase": "active",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616639377",
     "keywords": [
      "Ремонт"
@@ -12129,8 +12201,7 @@ window.TENDER_DATA = {
      }
     ],
     "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z",
-    "phaseSource": "local"
+    "firstSeen": "2026-12-10T23:18:36.921Z"
    },
    {
     "id": "32616639182",
@@ -12155,7 +12226,7 @@ window.TENDER_DATA = {
     "updated": "2026-11-30",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "archive",
+    "phase": "active",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616639182",
     "keywords": [
      "Ремонт"
@@ -12179,57 +12250,7 @@ window.TENDER_DATA = {
      }
     ],
     "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z",
-    "phaseSource": "local"
-   },
-   {
-    "id": "32616640477",
-    "regNumber": "32616640477",
-    "externalId": "32616640477",
-    "title": "Поставка запасных частей к турбине ПТ-60-130/13 для нужд филиала АО «РИР Энерго» - «Смоленская генерация» (4701682)",
-    "customer": "АО «РИР Энерго» (ранее ПАО «Квадра»)",
-    "customerInn": "6829012680",
-    "customerCode": "6829012680",
-    "matchedOrgId": "H-RIR",
-    "matchedOrgName": "РИР Энерго",
-    "platformCode": "EIS",
-    "platformName": "ЕИС",
-    "platformUrl": "https://zakupki.gov.ru/",
-    "source": "gosplan",
-    "sourceName": "ГосПлан API",
-    "law": "223",
-    "price": "22 111 964,01 ₽",
-    "priceNum": 22111964.01,
-    "published": "2026-11-30",
-    "deadline": "2026-12-10",
-    "updated": "2026-11-30",
-    "status": "Подача заявок",
-    "stage": 1,
-    "phase": "active",
-    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616640477",
-    "keywords": [
-     "Турбина"
-    ],
-    "matchedKeywords": [
-     "Турбина"
-    ],
-    "enterpriseIds": [
-     "H-RIR"
-    ],
-    "foundAt": "2026-11-30T11:25:16.559Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
-    "sources": [
-     {
-      "source": "gosplan",
-      "sourceName": "ГосПлан API",
-      "platformCode": "EIS",
-      "platformName": "ЕИС",
-      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616640477",
-      "foundAt": "2026-11-30T11:25:16.559Z"
-     }
-    ],
-    "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z"
+    "firstSeen": "2026-12-10T23:18:36.921Z"
    },
    {
     "id": "32616642227",
@@ -12254,7 +12275,7 @@ window.TENDER_DATA = {
     "updated": "2026-11-30",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "archive",
+    "phase": "active",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616642227",
     "keywords": [
      "Модернизация"
@@ -12278,8 +12299,7 @@ window.TENDER_DATA = {
      }
     ],
     "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z",
-    "phaseSource": "local"
+    "firstSeen": "2026-12-10T23:18:36.921Z"
    },
    {
     "id": "32616640683",
@@ -12304,7 +12324,7 @@ window.TENDER_DATA = {
     "updated": "2026-11-30",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "archive",
+    "phase": "active",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616640683",
     "keywords": [
      "Модернизация"
@@ -12328,8 +12348,7 @@ window.TENDER_DATA = {
      }
     ],
     "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z",
-    "phaseSource": "local"
+    "firstSeen": "2026-12-10T23:18:36.921Z"
    },
    {
     "id": "32616643124",
@@ -12354,7 +12373,7 @@ window.TENDER_DATA = {
     "updated": "2026-11-30",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "active",
+    "phase": "archive",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616643124",
     "keywords": [
      "Ремонт"
@@ -12377,7 +12396,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-11-30T19:47:50.238Z"
      }
     ],
-    "isNew": false
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "32616645589",
@@ -12402,7 +12422,7 @@ window.TENDER_DATA = {
     "updated": "2026-11-30",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "active",
+    "phase": "archive",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616645589",
     "keywords": [
      "Ремонт"
@@ -12425,7 +12445,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-11-30T19:47:50.238Z"
      }
     ],
-    "isNew": false
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "32616642521",
@@ -12450,7 +12471,7 @@ window.TENDER_DATA = {
     "updated": "2026-11-30",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "active",
+    "phase": "archive",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616642521",
     "keywords": [
      "Ремонт"
@@ -12473,103 +12494,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-11-30T19:47:50.238Z"
      }
     ],
-    "isNew": false
-   },
-   {
-    "id": "32616642369",
-    "regNumber": "32616642369",
-    "externalId": "32616642369",
-    "title": "Выполнение работ по ремонту опорных металлоконструкций холодной воронки и котельного вспомогательного оборудования КА-5 на филиале НИТЭЦ в г.Иркутске",
-    "customer": "ООО «Байкальская энергетическая компания»",
-    "customerInn": "3808229774",
-    "customerCode": "3808229774",
-    "matchedOrgId": "C-BEK",
-    "matchedOrgName": "Байкальская энергетическая компания",
-    "platformCode": "EIS",
-    "platformName": "ЕИС",
-    "platformUrl": "https://zakupki.gov.ru/",
-    "source": "gosplan",
-    "sourceName": "ГосПлан API",
-    "law": "223",
-    "price": "5 440 216 ₽",
-    "priceNum": 5440216,
-    "published": "2026-11-30",
-    "deadline": "2026-12-10",
-    "updated": "2026-11-30",
-    "status": "Подача заявок",
-    "stage": 1,
-    "phase": "active",
-    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616642369",
-    "keywords": [
-     "Ремонт"
-    ],
-    "matchedKeywords": [
-     "Ремонт"
-    ],
-    "enterpriseIds": [
-     "C-BEK"
-    ],
-    "foundAt": "2026-11-30T19:47:50.238Z",
-    "lastSeen": "2026-12-01T00:25:26.266Z",
-    "sources": [
-     {
-      "source": "gosplan",
-      "sourceName": "ГосПлан API",
-      "platformCode": "EIS",
-      "platformName": "ЕИС",
-      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616642369",
-      "foundAt": "2026-11-30T19:47:50.238Z"
-     }
-    ],
-    "isNew": false
-   },
-   {
-    "id": "32616642312",
-    "regNumber": "32616642312",
-    "externalId": "32616642312",
-    "title": "Выполнение работ по ремонту концевых выключателей с заменой действующей кабельной трассы с проходными соединительными коробками ведущих к концевым выключателям на ЛК-1А, ЛК-1Б, ЛК-2А, ЛК-2Б, ЛК-3А, ЛК-3Б, ЛК-5, ЛК-7, ЛК-8, ЛК-9, ЛК-10, ЛК-11, ЛК-12, ЛК-13 на филиале НИТЭЦ в г.Иркутске",
-    "customer": "ООО «Байкальская энергетическая компания»",
-    "customerInn": "3808229774",
-    "customerCode": "3808229774",
-    "matchedOrgId": "C-BEK",
-    "matchedOrgName": "Байкальская энергетическая компания",
-    "platformCode": "EIS",
-    "platformName": "ЕИС",
-    "platformUrl": "https://zakupki.gov.ru/",
-    "source": "gosplan",
-    "sourceName": "ГосПлан API",
-    "law": "223",
-    "price": "1 963 619 ₽",
-    "priceNum": 1963619,
-    "published": "2026-11-30",
-    "deadline": "2026-12-10",
-    "updated": "2026-11-30",
-    "status": "Подача заявок",
-    "stage": 1,
-    "phase": "active",
-    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616642312",
-    "keywords": [
-     "Ремонт"
-    ],
-    "matchedKeywords": [
-     "Ремонт"
-    ],
-    "enterpriseIds": [
-     "C-BEK"
-    ],
-    "foundAt": "2026-11-30T19:47:50.238Z",
-    "lastSeen": "2026-12-01T00:25:26.266Z",
-    "sources": [
-     {
-      "source": "gosplan",
-      "sourceName": "ГосПлан API",
-      "platformCode": "EIS",
-      "platformName": "ЕИС",
-      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616642312",
-      "foundAt": "2026-11-30T19:47:50.238Z"
-     }
-    ],
-    "isNew": false
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "32616642298",
@@ -12594,7 +12520,7 @@ window.TENDER_DATA = {
     "updated": "2026-11-30",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "active",
+    "phase": "archive",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616642298",
     "keywords": [
      "Ремонт"
@@ -12617,55 +12543,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-11-30T19:47:50.238Z"
      }
     ],
-    "isNew": false
-   },
-   {
-    "id": "32616644572",
-    "regNumber": "32616644572",
-    "externalId": "32616644572",
-    "title": "227133_Капитальный ремонт генератора ТВС-30 ТГ-6 для производственной площадки ТЭЦ-1 Уфимской ТЭЦ-4 ООО «БГК»",
-    "customer": "ООО «Башкирская генерирующая компания»",
-    "customerInn": "0277077282",
-    "customerCode": "0277077282",
-    "matchedOrgId": "C-BGK",
-    "matchedOrgName": "Башкирская генерирующая компания",
-    "platformCode": "EIS",
-    "platformName": "ЕИС",
-    "platformUrl": "https://zakupki.gov.ru/",
-    "source": "gosplan",
-    "sourceName": "ГосПлан API",
-    "law": "223",
-    "price": "7 025 544,1 ₽",
-    "priceNum": 7025544.1,
-    "published": "2026-11-30",
-    "deadline": "2026-12-10",
-    "updated": "2026-11-30",
-    "status": "Подача заявок",
-    "stage": 1,
-    "phase": "active",
-    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616644572",
-    "keywords": [
-     "Ремонт"
-    ],
-    "matchedKeywords": [
-     "Ремонт"
-    ],
-    "enterpriseIds": [
-     "C-BGK"
-    ],
-    "foundAt": "2026-11-30T19:47:50.238Z",
-    "lastSeen": "2026-12-01T00:25:26.266Z",
-    "sources": [
-     {
-      "source": "gosplan",
-      "sourceName": "ГосПлан API",
-      "platformCode": "EIS",
-      "platformName": "ЕИС",
-      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616644572",
-      "foundAt": "2026-11-30T19:47:50.238Z"
-     }
-    ],
-    "isNew": false
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "32616645978",
@@ -12690,7 +12569,7 @@ window.TENDER_DATA = {
     "updated": "2026-11-30",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "active",
+    "phase": "archive",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616645978",
     "keywords": [
      "Ремонт"
@@ -12713,55 +12592,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-11-30T19:47:50.238Z"
      }
     ],
-    "isNew": false
-   },
-   {
-    "id": "32616641866",
-    "regNumber": "32616641866",
-    "externalId": "32616641866",
-    "title": "Выполнение работ по ремонту экранной системы котлоагрегатов ст. № 1 БКЗ-160-100 ФБ на филиале ТЭЦ -11 в г. Усолье-Сибирское",
-    "customer": "ООО «Байкальская энергетическая компания»",
-    "customerInn": "3808229774",
-    "customerCode": "3808229774",
-    "matchedOrgId": "C-BEK",
-    "matchedOrgName": "Байкальская энергетическая компания",
-    "platformCode": "EIS",
-    "platformName": "ЕИС",
-    "platformUrl": "https://zakupki.gov.ru/",
-    "source": "gosplan",
-    "sourceName": "ГосПлан API",
-    "law": "223",
-    "price": "3 407 096 ₽",
-    "priceNum": 3407096,
-    "published": "2026-11-30",
-    "deadline": "2026-12-10",
-    "updated": "2026-11-30",
-    "status": "Подача заявок",
-    "stage": 1,
-    "phase": "active",
-    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616641866",
-    "keywords": [
-     "Ремонт"
-    ],
-    "matchedKeywords": [
-     "Ремонт"
-    ],
-    "enterpriseIds": [
-     "C-BEK"
-    ],
-    "foundAt": "2026-11-30T19:47:50.238Z",
-    "lastSeen": "2026-12-01T00:25:26.266Z",
-    "sources": [
-     {
-      "source": "gosplan",
-      "sourceName": "ГосПлан API",
-      "platformCode": "EIS",
-      "platformName": "ЕИС",
-      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616641866",
-      "foundAt": "2026-11-30T19:47:50.238Z"
-     }
-    ],
-    "isNew": false
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "32616641748",
@@ -12786,7 +12618,7 @@ window.TENDER_DATA = {
     "updated": "2026-11-30",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "active",
+    "phase": "archive",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616641748",
     "keywords": [
      "Ремонт"
@@ -12809,7 +12641,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-11-30T19:47:50.238Z"
      }
     ],
-    "isNew": false
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "32616642139",
@@ -12846,7 +12679,7 @@ window.TENDER_DATA = {
      "C-BEK"
     ],
     "foundAt": "2026-11-30T19:47:50.238Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -12857,8 +12690,7 @@ window.TENDER_DATA = {
       "foundAt": "2026-11-30T19:47:50.238Z"
      }
     ],
-    "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z"
+    "isNew": false
    },
    {
     "id": "32616645497",
@@ -12895,7 +12727,7 @@ window.TENDER_DATA = {
      "H-FORWARD"
     ],
     "foundAt": "2026-11-30T19:47:50.238Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -12906,8 +12738,7 @@ window.TENDER_DATA = {
       "foundAt": "2026-11-30T19:47:50.238Z"
      }
     ],
-    "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z"
+    "isNew": false
    },
    {
     "id": "32616645012",
@@ -12949,7 +12780,7 @@ window.TENDER_DATA = {
      "H-IRAO"
     ],
     "foundAt": "2026-11-30T19:47:50.238Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -12960,8 +12791,7 @@ window.TENDER_DATA = {
       "foundAt": "2026-11-30T19:47:50.238Z"
      }
     ],
-    "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z"
+    "isNew": false
    },
    {
     "id": "32616641025",
@@ -13002,7 +12832,7 @@ window.TENDER_DATA = {
      "C-BEK"
     ],
     "foundAt": "2026-11-30T19:47:50.238Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -13013,8 +12843,7 @@ window.TENDER_DATA = {
       "foundAt": "2026-11-30T19:47:50.238Z"
      }
     ],
-    "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z"
+    "isNew": false
    },
    {
     "id": "32616639990",
@@ -13055,7 +12884,7 @@ window.TENDER_DATA = {
      "C-BEK"
     ],
     "foundAt": "2026-11-30T19:47:50.238Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -13066,8 +12895,7 @@ window.TENDER_DATA = {
       "foundAt": "2026-11-30T19:47:50.238Z"
      }
     ],
-    "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z"
+    "isNew": false
    },
    {
     "id": "32616645128",
@@ -13105,7 +12933,7 @@ window.TENDER_DATA = {
      "C-TGK1"
     ],
     "foundAt": "2026-11-30T23:44:23.957Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -13116,8 +12944,7 @@ window.TENDER_DATA = {
       "foundAt": "2026-11-30T23:44:23.957Z"
      }
     ],
-    "isNew": true,
-    "firstSeen": "2026-12-10T07:48:00.783Z"
+    "isNew": false
    },
    {
     "id": "32616631997",
@@ -13142,7 +12969,7 @@ window.TENDER_DATA = {
     "updated": "2026-11-27",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "active",
+    "phase": "archive",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616631997",
     "keywords": [
      "Ремонт"
@@ -13173,63 +13000,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-11-27T11:04:59.247Z"
      }
     ],
-    "isNew": false
-   },
-   {
-    "id": "32616633821",
-    "regNumber": "32616633821",
-    "externalId": "32616633821",
-    "title": "Ремонт металлоконструкций здания ОГК Тюменской ТЭЦ-2 в 2027-2028 гг",
-    "customer": "АО «Форвард Энерго» (ранее «Фортум»)",
-    "customerInn": "7203162698",
-    "customerCode": "7203162698",
-    "matchedOrgId": "H-FORWARD",
-    "matchedOrgName": "Форвард Энерго",
-    "platformCode": "EIS",
-    "platformName": "ЕИС",
-    "platformUrl": "https://zakupki.gov.ru/",
-    "source": "gosplan",
-    "sourceName": "ГосПлан API",
-    "law": "223",
-    "price": "6 910 000 ₽",
-    "priceNum": 6910000,
-    "published": "2026-11-27",
-    "deadline": "2026-12-10",
-    "updated": "2026-11-27",
-    "status": "Подача заявок",
-    "stage": 1,
-    "phase": "active",
-    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616633821",
-    "keywords": [
-     "Ремонт"
-    ],
-    "matchedKeywords": [
-     "Ремонт"
-    ],
-    "enterpriseIds": [
-     "H-FORWARD"
-    ],
-    "foundAt": "2026-11-27T10:48:33.586Z",
-    "lastSeen": "2026-11-27T11:04:59.247Z",
-    "sources": [
-     {
-      "source": "gosplan",
-      "sourceName": "ГосПлан API",
-      "platformCode": "EIS",
-      "platformName": "ЕИС",
-      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616633821",
-      "foundAt": "2026-11-27T10:48:33.586Z"
-     },
-     {
-      "source": "gentender",
-      "sourceName": "GenTender",
-      "platformCode": "TEK",
-      "platformName": "ТЭК-Торг",
-      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616633821",
-      "foundAt": "2026-11-27T11:04:59.247Z"
-     }
-    ],
-    "isNew": false
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "32616633406",
@@ -13254,7 +13026,7 @@ window.TENDER_DATA = {
     "updated": "2026-11-27",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "active",
+    "phase": "archive",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616633406",
     "keywords": [
      "Ремонт",
@@ -13289,7 +13061,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-11-27T11:04:59.247Z"
      }
     ],
-    "isNew": false
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "32616631884",
@@ -13314,7 +13087,7 @@ window.TENDER_DATA = {
     "updated": "2026-11-27",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "active",
+    "phase": "archive",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616631884",
     "keywords": [
      "Ремонт"
@@ -13345,7 +13118,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-11-27T11:04:59.247Z"
      }
     ],
-    "isNew": false
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "RAD:rad-RAD260060939",
@@ -13370,7 +13144,7 @@ window.TENDER_DATA = {
     "updated": "2026-11-27",
     "status": "Идет прием коммерческих предложений",
     "stage": "submission",
-    "phase": "active",
+    "phase": "archive",
     "url": "https://tender.lot-online.ru/etp/app/lot/gpmsps19718u80000q46p019ed76pukk",
     "keywords": [
      "Модернизация"
@@ -13393,55 +13167,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-11-27T11:04:59.247Z"
      }
     ],
-    "isNew": false
-   },
-   {
-    "id": "32616634974",
-    "regNumber": "32616634974",
-    "externalId": "32616634974",
-    "title": "Право заключения договора на выполнение работ «Средний ремонт водогрейного котла ст.№2» для нужд ТЭЦ Академической филиала «Свердловский» ПАО «Т Плюс» (311/27)",
-    "customer": "ПУБЛИЧНОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО \"Т ПЛЮС\"",
-    "customerInn": "6315376946",
-    "customerCode": "6315376946",
-    "matchedOrgId": "H-TPLUS",
-    "matchedOrgName": "Т Плюс",
-    "platformCode": "ROS",
-    "platformName": "Росэлторг (ЕЭТП)",
-    "platformUrl": "http://roseltorg.ru/",
-    "source": "gentender",
-    "sourceName": "GenTender",
-    "law": "223",
-    "price": "1 916 140,95 ₽",
-    "priceNum": 1916140.95,
-    "published": "2026-11-27",
-    "deadline": "2026-12-10",
-    "updated": "2026-11-27",
-    "status": "Подача заявок",
-    "stage": "submission",
-    "phase": "active",
-    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616634974",
-    "keywords": [
-     "Ремонт"
-    ],
-    "matchedKeywords": [
-     "Ремонт"
-    ],
-    "enterpriseIds": [
-     "H-TPLUS"
-    ],
-    "foundAt": "2026-11-27T11:04:59.247Z",
-    "lastSeen": "2026-11-27T11:04:59.247Z",
-    "sources": [
-     {
-      "source": "gentender",
-      "sourceName": "GenTender",
-      "platformCode": "ROS",
-      "platformName": "Росэлторг (ЕЭТП)",
-      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616634974",
-      "foundAt": "2026-11-27T11:04:59.247Z"
-     }
-    ],
-    "isNew": false
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "32616632571",
@@ -13466,7 +13193,7 @@ window.TENDER_DATA = {
     "updated": "2026-11-27",
     "status": "Подача заявок",
     "stage": "submission",
-    "phase": "active",
+    "phase": "archive",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616632571",
     "keywords": [
      "Ремонт"
@@ -13489,7 +13216,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-11-27T11:04:59.247Z"
      }
     ],
-    "isNew": false
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "32616635081",
@@ -13514,7 +13242,7 @@ window.TENDER_DATA = {
     "updated": "2026-11-27",
     "status": "Подача заявок",
     "stage": "submission",
-    "phase": "active",
+    "phase": "archive",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616635081",
     "keywords": [
      "Ремонт"
@@ -13537,111 +13265,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-11-27T11:04:59.247Z"
      }
     ],
-    "isNew": false
-   },
-   {
-    "id": "32616634567",
-    "regNumber": "32616634567",
-    "externalId": "32616634567",
-    "title": "Ремонт зданий и сооружений энергосистемы \"Волга\" в 2027-2028гг.",
-    "customer": "ПУБЛИЧНОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО \"ФОРВАРД ЭНЕРГО\"",
-    "customerInn": "7203162698",
-    "customerCode": "7203162698",
-    "matchedOrgId": "H-FORWARD",
-    "matchedOrgName": "Форвард Энерго",
-    "platformCode": "TEK",
-    "platformName": "ТЭК-Торг",
-    "platformUrl": "http://www.tektorg.ru/",
-    "source": "gentender",
-    "sourceName": "GenTender",
-    "law": "223",
-    "price": "12 516 628 ₽",
-    "priceNum": 12516628,
-    "published": "2026-11-27",
-    "deadline": "2026-12-10",
-    "updated": "2026-11-27",
-    "status": "Подача заявок",
-    "stage": "submission",
-    "phase": "active",
-    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616634567",
-    "keywords": [
-     "Ремонт"
-    ],
-    "matchedKeywords": [
-     "Ремонт"
-    ],
-    "enterpriseIds": [
-     "H-FORWARD"
-    ],
-    "foundAt": "2026-11-27T11:04:59.247Z",
-    "lastSeen": "2026-11-27T11:04:59.247Z",
-    "sources": [
-     {
-      "source": "gentender",
-      "sourceName": "GenTender",
-      "platformCode": "TEK",
-      "platformName": "ТЭК-Торг",
-      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616634567",
-      "foundAt": "2026-11-27T11:04:59.247Z"
-     }
-    ],
-    "isNew": false
-   },
-   {
-    "id": "32616624608",
-    "regNumber": "32616624608",
-    "externalId": "32616624608",
-    "title": "Лот №1: Выполнение строительно-монтажных работ по объекту: «КОТЛОАГРЕГАТ 6. (инв. № ИЭ1740000017). Модернизация. Замена всасывающего тракта ДРГ с компенсаторами» (Н-И ТЭЦ) Лот №2: Выполнение строительно-монтажных и прочих работ по объекту: \"КОТЛОАГРЕГАТ 4 (инв. № ИЭ1714270015). Модернизация. Замена фронтовой стены топки от отм. 14.3м до выходных коллекторов (формуляр №3)\" (Н-И ТЭЦ)",
-    "customer": "ООО «Байкальская энергетическая компания»",
-    "customerInn": "3808229774",
-    "customerCode": "3808229774",
-    "matchedOrgId": "C-BEK",
-    "matchedOrgName": "Байкальская энергетическая компания",
-    "platformCode": "EIS",
-    "platformName": "ЕИС",
-    "platformUrl": "https://zakupki.gov.ru/",
-    "source": "gosplan",
-    "sourceName": "ГосПлан API",
-    "law": "223",
-    "price": "48 949 188 ₽",
-    "priceNum": 48949188,
-    "published": "2026-11-26",
-    "deadline": "2026-12-10",
-    "updated": "2026-11-26",
-    "status": "Подача заявок",
-    "stage": 1,
-    "phase": "active",
-    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616624608",
-    "keywords": [
-     "Модернизация"
-    ],
-    "matchedKeywords": [
-     "Модернизация"
-    ],
-    "enterpriseIds": [
-     "C-BEK"
-    ],
-    "foundAt": "2026-11-26T10:50:15.121Z",
-    "lastSeen": "2026-12-02T08:21:11.678Z",
-    "sources": [
-     {
-      "source": "gosplan",
-      "sourceName": "ГосПлан API",
-      "platformCode": "EIS",
-      "platformName": "ЕИС",
-      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616624608",
-      "foundAt": "2026-11-26T10:50:15.121Z"
-     },
-     {
-      "source": "gentender",
-      "sourceName": "GenTender",
-      "platformCode": "SBER",
-      "platformName": "Сбербанк-АСТ",
-      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616624608",
-      "foundAt": "2026-11-26T11:14:23.771Z"
-     }
-    ],
-    "isNew": false
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "32616625729",
@@ -13666,7 +13291,7 @@ window.TENDER_DATA = {
     "updated": "2026-11-26",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "active",
+    "phase": "archive",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616625729",
     "keywords": [
      "Модернизация"
@@ -13697,63 +13322,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-11-26T17:20:19.269Z"
      }
     ],
-    "isNew": false
-   },
-   {
-    "id": "32616626961",
-    "regNumber": "32616626961",
-    "externalId": "32616626961",
-    "title": "Выполнение работ по ремонту зданий и сооружений и устранение дефектов категории А, Б, В объектов ТЭЦ-2 АО «НТЭК», 205/26",
-    "customer": "АО «Норильско-Таймырская энергетическая компания»",
-    "customerInn": "2457058356",
-    "customerCode": "2457058356",
-    "matchedOrgId": "H-NTEK",
-    "matchedOrgName": "НТЭК",
-    "platformCode": "EIS",
-    "platformName": "ЕИС",
-    "platformUrl": "https://zakupki.gov.ru/",
-    "source": "gosplan",
-    "sourceName": "ГосПлан API",
-    "law": "223",
-    "price": "21 845 234,55 ₽",
-    "priceNum": 21845234.55,
-    "published": "2026-11-26",
-    "deadline": "2026-12-10",
-    "updated": "2026-11-26",
-    "status": "Подача заявок",
-    "stage": 1,
-    "phase": "active",
-    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616626961",
-    "keywords": [
-     "Ремонт"
-    ],
-    "matchedKeywords": [
-     "Ремонт"
-    ],
-    "enterpriseIds": [
-     "H-NTEK"
-    ],
-    "foundAt": "2026-11-26T11:14:23.771Z",
-    "lastSeen": "2026-11-27T11:04:59.247Z",
-    "sources": [
-     {
-      "source": "gentender",
-      "sourceName": "GenTender",
-      "platformCode": "TEK",
-      "platformName": "ТЭК-Торг",
-      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616626961",
-      "foundAt": "2026-11-26T11:14:23.771Z"
-     },
-     {
-      "source": "gosplan",
-      "sourceName": "ГосПлан API",
-      "platformCode": "EIS",
-      "platformName": "ЕИС",
-      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616626961",
-      "foundAt": "2026-11-26T17:20:19.269Z"
-     }
-    ],
-    "isNew": false
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "32616627117",
@@ -13778,7 +13348,7 @@ window.TENDER_DATA = {
     "updated": "2026-11-26",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "active",
+    "phase": "archive",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616627117",
     "keywords": [
      "Ремонт"
@@ -13809,7 +13379,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-11-26T17:20:19.269Z"
      }
     ],
-    "isNew": false
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "32616630069",
@@ -13834,7 +13405,7 @@ window.TENDER_DATA = {
     "updated": "2026-11-26",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "active",
+    "phase": "archive",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616630069",
     "keywords": [
      "Ремонт"
@@ -13865,7 +13436,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-11-26T19:55:50.882Z"
      }
     ],
-    "isNew": false
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "32616631451",
@@ -13890,7 +13462,7 @@ window.TENDER_DATA = {
     "updated": "2026-11-26",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "active",
+    "phase": "archive",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616631451",
     "keywords": [
      "Ремонт"
@@ -13921,111 +13493,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-11-27T11:04:59.247Z"
      }
     ],
-    "isNew": false
-   },
-   {
-    "id": "32616566901",
-    "regNumber": "32616566901",
-    "externalId": "32616566901",
-    "title": "Выполнение строительно-монтажных работ по мероприятию: «Модернизация тепловой сети Кот. Загородной зоны Теплосеть от котельной до УТ-1, от УТ-1 до УТ-3, УТ-3 до УТ-4, от УТ-3 до УТ-3е с вводами на дома №71,69,29 Судогодское шоссе, от УТ-2 до УТ-22 с вводами на дома №65, от УТ-22 до УТ-23д (до бк сети) с вводами на д.23 Судогодское шоссе, от УТ-22В до УТ-22И с вводами на дома 27, 45, 27ж, 29а, 29и, Судогодское шоссе; от т.А до УТ-23В с вводами на дома 25,25А,27а Судогодское шоссе, от УТ-23г до д.23а Судогодское шоссе, от УТ-23 до УТ-25, от УТ-25 до УТ-27, от УТ-25 до УТ-25г с вводами на дома 23б,17,17а,17б Судогодское шоссе, д.60,68,66,64,62,58 ул. Зеленая, от УТ-52 до т.А, , от УТ-5 до бк сети (УТ-51), от УТ-4 а до д. 23г,51д Судогодское шоссе, от УТ-5б до УТ-7, от УТ-7 до УТ-10, от УТ-10 до УТ-10г, от УТ-7 до УТ-81, от УТ-81 до УТ-83, от УТ-81 до УТ-84 с вводами на дома №39а, 41к8, 41к7, 41к6, 67б, 67а, 41к5, 41к4, 63, 59, 41к2, 39, 33б, 35, 37, от УТ-29 до УТ-29А, от УТ-29 до УТ-34 с вводами на дома №2 ул.Песочная, 5,5а,7,7а,9,9а,11,11а Судогодское шоссе, 3а Судогодское шоссе, 9 ул.Песочная, 1 Судогодское шоссе, от бк сети до УТ-29 В с вводами на дома №11,13,15 ул. Песочная» для нужд филиала «Владимирский» ПАО «Т Плюс» (4677271)",
-    "customer": "ПУБЛИЧНОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО \"Т ПЛЮС\"",
-    "customerInn": "6315376946",
-    "customerCode": "6315376946",
-    "matchedOrgId": "H-TPLUS",
-    "matchedOrgName": "Т Плюс",
-    "platformCode": "B2B",
-    "platformName": "B2B-Center",
-    "platformUrl": "https://www.b2b-center.ru/",
-    "source": "gentender",
-    "sourceName": "GenTender",
-    "law": "223",
-    "price": "50 682 841,09 ₽",
-    "priceNum": 50682841.09,
-    "published": "2026-11-26",
-    "deadline": "2026-12-10",
-    "updated": "2026-11-26",
-    "status": "Подача заявок",
-    "stage": "submission",
-    "phase": "active",
-    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616566901",
-    "keywords": [
-     "Модернизация"
-    ],
-    "matchedKeywords": [
-     "Модернизация"
-    ],
-    "enterpriseIds": [
-     "H-TPLUS"
-    ],
-    "foundAt": "2026-11-26T11:14:23.771Z",
-    "lastSeen": "2026-11-27T11:04:59.247Z",
-    "sources": [
-     {
-      "source": "gentender",
-      "sourceName": "GenTender",
-      "platformCode": "B2B",
-      "platformName": "B2B-Center",
-      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616566901",
-      "foundAt": "2026-11-26T11:14:23.771Z"
-     }
-    ],
-    "isNew": false
-   },
-   {
-    "id": "32616623233",
-    "regNumber": "32616623233",
-    "externalId": "32616623233",
-    "title": "Поставка контрольно-измерительных приборов (для ремонта хозяйственным способом) для нужд филиала АО «Татэнерго» - Набережночелнинская ТЭЦ",
-    "customer": "АО «Татэнерго»",
-    "customerInn": "1657036630",
-    "customerCode": "1657036630",
-    "matchedOrgId": "H-TAT",
-    "matchedOrgName": "Татэнерго",
-    "platformCode": "EIS",
-    "platformName": "ЕИС",
-    "platformUrl": "https://zakupki.gov.ru/",
-    "source": "gosplan",
-    "sourceName": "ГосПлан API",
-    "law": "223",
-    "price": "35 492 946,38 ₽",
-    "priceNum": 35492946.38,
-    "published": "2026-11-25",
-    "deadline": "2026-12-10",
-    "updated": "2026-11-25",
-    "status": "Подача заявок",
-    "stage": 1,
-    "phase": "active",
-    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616623233",
-    "keywords": [
-     "Ремонт"
-    ],
-    "matchedKeywords": [
-     "Ремонт"
-    ],
-    "enterpriseIds": [
-     "H-TAT"
-    ],
-    "foundAt": "2026-11-25T16:07:56.698Z",
-    "lastSeen": "2026-11-27T11:04:59.247Z",
-    "sources": [
-     {
-      "source": "gosplan",
-      "sourceName": "ГосПлан API",
-      "platformCode": "EIS",
-      "platformName": "ЕИС",
-      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616623233",
-      "foundAt": "2026-11-25T16:07:56.698Z"
-     },
-     {
-      "source": "gentender",
-      "sourceName": "GenTender",
-      "platformCode": "ZAKAZ",
-      "platformName": "ЗаказРФ",
-      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616623233",
-      "foundAt": "2026-11-25T16:29:04.131Z"
-     }
-    ],
-    "isNew": false
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "32616620997",
@@ -14050,7 +13519,7 @@ window.TENDER_DATA = {
     "updated": "2026-11-25",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "active",
+    "phase": "archive",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616620997",
     "keywords": [
      "Ремонт"
@@ -14081,7 +13550,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-11-25T20:14:06.317Z"
      }
     ],
-    "isNew": false
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "32616621305",
@@ -14106,7 +13576,7 @@ window.TENDER_DATA = {
     "updated": "2026-11-25",
     "status": "Подача заявок",
     "stage": 1,
-    "phase": "active",
+    "phase": "archive",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616621305",
     "keywords": [
      "Ремонт"
@@ -14137,7 +13607,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-11-25T20:14:06.317Z"
      }
     ],
-    "isNew": false
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "32616618277",
@@ -14162,7 +13633,7 @@ window.TENDER_DATA = {
     "updated": "2026-11-25",
     "status": "Подача заявок",
     "stage": "submission",
-    "phase": "active",
+    "phase": "archive",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616618277",
     "keywords": [
      "Ремонт"
@@ -14185,7 +13656,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-11-25T16:29:04.131Z"
      }
     ],
-    "isNew": false
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "32616572655",
@@ -14210,7 +13682,7 @@ window.TENDER_DATA = {
     "updated": "2026-11-25",
     "status": "Подача заявок",
     "stage": "submission",
-    "phase": "active",
+    "phase": "archive",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616572655",
     "keywords": [
      "Ремонт"
@@ -14233,7 +13705,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-11-25T16:29:04.131Z"
      }
     ],
-    "isNew": false
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "FAB:680155199",
@@ -14258,7 +13731,7 @@ window.TENDER_DATA = {
     "updated": "2026-11-24",
     "status": "",
     "stage": "",
-    "phase": "active",
+    "phase": "archive",
     "url": "https://fabrikant.ru/trades/atom/PriceMonitoring/?action=viewu0026id=1039569",
     "keywords": [
      "Ремонт"
@@ -14281,104 +13754,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-11-25T07:17:42.688Z"
      }
     ],
-    "isNew": false
-   },
-   {
-    "id": "32616617518",
-    "regNumber": "32616617518",
-    "externalId": "32616617518",
-    "title": "227179 Текущий ремонт основного и вспомогательного тепломеханического оборудования Уфимской ТЭЦ-3 филиала ООО «БГК»",
-    "customer": "ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ \"БАШКИРСКАЯ ГЕНЕРИРУЮЩАЯ КОМПАНИЯ\"",
-    "customerInn": "0277077282",
-    "customerCode": "0277077282",
-    "matchedOrgId": "C-BGK",
-    "matchedOrgName": "Башкирская генерирующая компания",
-    "platformCode": "ROS",
-    "platformName": "Росэлторг (ЕЭТП)",
-    "platformUrl": "https://interrao.roseltorg.ru/",
-    "source": "gentender",
-    "sourceName": "GenTender",
-    "law": "223",
-    "price": "38 011 759,87 ₽",
-    "priceNum": 38011759.87,
-    "published": "2026-11-24",
-    "deadline": "2026-12-10",
-    "updated": "2026-11-24",
-    "status": "Подача заявок",
-    "stage": "submission",
-    "phase": "active",
-    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616617518",
-    "keywords": [
-     "Ремонт"
-    ],
-    "matchedKeywords": [
-     "Ремонт"
-    ],
-    "enterpriseIds": [
-     "C-BGK"
-    ],
-    "foundAt": "2026-11-25T16:29:04.131Z",
-    "lastSeen": "2026-11-27T11:04:59.247Z",
-    "sources": [
-     {
-      "source": "gentender",
-      "sourceName": "GenTender",
-      "platformCode": "ROS",
-      "platformName": "Росэлторг (ЕЭТП)",
-      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616617518",
-      "foundAt": "2026-11-25T16:29:04.131Z"
-     }
-    ],
-    "isNew": false
-   },
-   {
-    "id": "32616613385",
-    "regNumber": "32616613385",
-    "externalId": "32616613385",
-    "title": "226972 выполнение работ: \"Ремонт насосного оборудования СП \"ТЭЦ-3\", \"ТЭЦ-4\" АО \"ТГК-11\"",
-    "customer": "АКЦИОНЕРНОЕ ОБЩЕСТВО \"ТЕРРИТОРИАЛЬНАЯ ГЕНЕРИРУЮЩАЯ  КОМПАНИЯ №11\"",
-    "customerInn": "5406323202",
-    "customerCode": "5406323202",
-    "matchedOrgId": "C-TGK11",
-    "matchedOrgName": "ТГК-11",
-    "platformCode": "ROS",
-    "platformName": "Росэлторг (ЕЭТП)",
-    "platformUrl": "https://interrao.roseltorg.ru/",
-    "source": "gentender",
-    "sourceName": "GenTender",
-    "law": "223",
-    "price": "116 676 491,78 ₽",
-    "priceNum": 116676491.78,
-    "published": "2026-11-24",
-    "deadline": "2026-12-10",
-    "updated": "2026-11-24",
-    "status": "Подача заявок",
-    "stage": "submission",
-    "phase": "active",
-    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616613385",
-    "keywords": [
-     "Ремонт"
-    ],
-    "matchedKeywords": [
-     "Ремонт"
-    ],
-    "enterpriseIds": [
-     "C-TGK11",
-     "C-TGK1"
-    ],
-    "foundAt": "2026-11-25T16:29:04.131Z",
-    "lastSeen": "2026-11-27T11:04:59.247Z",
-    "sources": [
-     {
-      "source": "gentender",
-      "sourceName": "GenTender",
-      "platformCode": "ROS",
-      "platformName": "Росэлторг (ЕЭТП)",
-      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616613385",
-      "foundAt": "2026-11-25T16:29:04.131Z"
-     }
-    ],
-    "isNew": false
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "32616613825",
@@ -14403,7 +13780,7 @@ window.TENDER_DATA = {
     "updated": "2026-11-24",
     "status": "Подача заявок",
     "stage": "submission",
-    "phase": "active",
+    "phase": "archive",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616613825",
     "keywords": [
      "Ремонт"
@@ -14426,151 +13803,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-11-25T16:29:04.131Z"
      }
     ],
-    "isNew": false
-   },
-   {
-    "id": "32616614185",
-    "regNumber": "32616614185",
-    "externalId": "32616614185",
-    "title": "Выполнение непредвиденных работ по ремонту трубопроводов теплосети, водопровода ЦОР на филиале ТЭЦ -11 в г. Усолье-Сибирское",
-    "customer": "ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ \"БАЙКАЛЬСКАЯ ЭНЕРГЕТИЧЕСКАЯ КОМПАНИЯ\"",
-    "customerInn": "3808229774",
-    "customerCode": "3808229774",
-    "matchedOrgId": "C-BEK",
-    "matchedOrgName": "Байкальская энергетическая компания",
-    "platformCode": "SBER",
-    "platformName": "Сбербанк-АСТ",
-    "platformUrl": "http://www.sberbank-ast.ru/",
-    "source": "gentender",
-    "sourceName": "GenTender",
-    "law": "223",
-    "price": "3 000 000 ₽",
-    "priceNum": 3000000,
-    "published": "2026-11-24",
-    "deadline": "2026-12-10",
-    "updated": "2026-11-24",
-    "status": "Подача заявок",
-    "stage": "submission",
-    "phase": "active",
-    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616614185",
-    "keywords": [
-     "Ремонт"
-    ],
-    "matchedKeywords": [
-     "Ремонт"
-    ],
-    "enterpriseIds": [
-     "C-BEK"
-    ],
-    "foundAt": "2026-11-25T16:29:04.131Z",
-    "lastSeen": "2026-11-27T11:04:59.247Z",
-    "sources": [
-     {
-      "source": "gentender",
-      "sourceName": "GenTender",
-      "platformCode": "SBER",
-      "platformName": "Сбербанк-АСТ",
-      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616614185",
-      "foundAt": "2026-11-25T16:29:04.131Z"
-     }
-    ],
-    "isNew": false
-   },
-   {
-    "id": "32616611997",
-    "regNumber": "32616611997",
-    "externalId": "32616611997",
-    "title": "Выполнение работ по ремонту основного котельного и вспомогательного тепломеханического оборудования, трубопроводов пиковой котельной ТЭЦ-1 АО «НТЭК», лот № 193/26",
-    "customer": "АКЦИОНЕРНОЕ ОБЩЕСТВО \"НОРИЛЬСКО-ТАЙМЫРСКАЯ ЭНЕРГЕТИЧЕСКАЯ КОМПАНИЯ\"",
-    "customerInn": "2457058356",
-    "customerCode": "2457058356",
-    "matchedOrgId": "H-NTEK",
-    "matchedOrgName": "НТЭК",
-    "platformCode": "TEK",
-    "platformName": "ТЭК-Торг",
-    "platformUrl": "http://www.tektorg.ru/",
-    "source": "gentender",
-    "sourceName": "GenTender",
-    "law": "223",
-    "price": "140 015 994,14 ₽",
-    "priceNum": 140015994.14,
-    "published": "2026-11-24",
-    "deadline": "2026-12-10",
-    "updated": "2026-11-24",
-    "status": "Подача заявок",
-    "stage": "submission",
-    "phase": "active",
-    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616611997",
-    "keywords": [
-     "Ремонт"
-    ],
-    "matchedKeywords": [
-     "Ремонт"
-    ],
-    "enterpriseIds": [
-     "H-NTEK"
-    ],
-    "foundAt": "2026-11-25T16:29:04.131Z",
-    "lastSeen": "2026-11-27T11:04:59.247Z",
-    "sources": [
-     {
-      "source": "gentender",
-      "sourceName": "GenTender",
-      "platformCode": "TEK",
-      "platformName": "ТЭК-Торг",
-      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616611997",
-      "foundAt": "2026-11-25T16:29:04.131Z"
-     }
-    ],
-    "isNew": false
-   },
-   {
-    "id": "FAB:fab-5600850",
-    "regNumber": "",
-    "externalId": "fab-5600850",
-    "title": "Проведение негосударственной экспертизы проектно-сметной документации (ПСД) и результатов инженерных изысканий по реконструкции объектов тепловых сетей и модернизации запорной и регулирующей арматуры в тепловых камерах и павильонах",
-    "customer": "ПАО \"ФОРВАРД ЭНЕРГО\"",
-    "customerInn": "7203162698",
-    "customerCode": "",
-    "matchedOrgId": "H-FORWARD",
-    "matchedOrgName": "Форвард Энерго",
-    "platformCode": "FAB",
-    "platformName": "Фабрикант",
-    "platformUrl": "https://www.fabrikant.ru/",
-    "source": "gentender",
-    "sourceName": "GenTender",
-    "law": "commercial",
-    "price": "",
-    "priceNum": 0,
-    "published": "2026-11-24",
-    "deadline": "2026-12-10",
-    "updated": "2026-11-24",
-    "status": "Приём заявок",
-    "stage": "submission",
-    "phase": "active",
-    "url": "https://fabrikant.ru/v2/trades/procedure/view/N79DUZX6KEMcBcJz8jbsIA",
-    "keywords": [
-     "Модернизация"
-    ],
-    "matchedKeywords": [
-     "Модернизация"
-    ],
-    "enterpriseIds": [
-     "H-FORWARD"
-    ],
-    "foundAt": "2026-11-26T11:14:23.771Z",
-    "lastSeen": "2026-11-27T11:04:59.247Z",
-    "sources": [
-     {
-      "source": "gentender",
-      "sourceName": "GenTender",
-      "platformCode": "FAB",
-      "platformName": "Фабрикант",
-      "url": "https://fabrikant.ru/v2/trades/procedure/view/N79DUZX6KEMcBcJz8jbsIA",
-      "foundAt": "2026-11-26T11:14:23.771Z"
-     }
-    ],
-    "isNew": false
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "FAB:680125568",
@@ -14595,7 +13829,7 @@ window.TENDER_DATA = {
     "updated": "2026-11-20",
     "status": "",
     "stage": "",
-    "phase": "active",
+    "phase": "archive",
     "url": "https://fabrikant.ru/trades/atom/PriceMonitoring/?action=viewu0026id=1038686",
     "keywords": [
      "Турбина"
@@ -14618,7 +13852,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-11-24T17:05:08.678Z"
      }
     ],
-    "isNew": false
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "32616602254",
@@ -14643,7 +13878,7 @@ window.TENDER_DATA = {
     "updated": "2026-11-20",
     "status": "Подача заявок",
     "stage": "submission",
-    "phase": "active",
+    "phase": "archive",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616602254",
     "keywords": [
      "Ремонт"
@@ -14666,7 +13901,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-11-25T16:29:04.131Z"
      }
     ],
-    "isNew": false
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "32616602262",
@@ -14691,7 +13927,7 @@ window.TENDER_DATA = {
     "updated": "2026-11-20",
     "status": "Подача заявок",
     "stage": "submission",
-    "phase": "active",
+    "phase": "archive",
     "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616602262",
     "keywords": [
      "Ремонт"
@@ -14714,55 +13950,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-11-25T16:29:04.131Z"
      }
     ],
-    "isNew": false
-   },
-   {
-    "id": "32616602217",
-    "regNumber": "32616602217",
-    "externalId": "32616602217",
-    "title": "Выполнение работ по ремонту конструкций кровель на объектах ПТЭС АО «НТЭК», лот № 207/26",
-    "customer": "АКЦИОНЕРНОЕ ОБЩЕСТВО \"НОРИЛЬСКО-ТАЙМЫРСКАЯ ЭНЕРГЕТИЧЕСКАЯ КОМПАНИЯ\"",
-    "customerInn": "2457058356",
-    "customerCode": "2457058356",
-    "matchedOrgId": "H-NTEK",
-    "matchedOrgName": "НТЭК",
-    "platformCode": "TEK",
-    "platformName": "ТЭК-Торг",
-    "platformUrl": "http://www.tektorg.ru/",
-    "source": "gentender",
-    "sourceName": "GenTender",
-    "law": "223",
-    "price": "43 813 270,62 ₽",
-    "priceNum": 43813270.62,
-    "published": "2026-11-20",
-    "deadline": "2026-12-10",
-    "updated": "2026-11-20",
-    "status": "Подача заявок",
-    "stage": "submission",
-    "phase": "active",
-    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616602217",
-    "keywords": [
-     "Ремонт"
-    ],
-    "matchedKeywords": [
-     "Ремонт"
-    ],
-    "enterpriseIds": [
-     "H-NTEK"
-    ],
-    "foundAt": "2026-11-25T16:29:04.131Z",
-    "lastSeen": "2026-11-27T11:04:59.247Z",
-    "sources": [
-     {
-      "source": "gentender",
-      "sourceName": "GenTender",
-      "platformCode": "TEK",
-      "platformName": "ТЭК-Торг",
-      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616602217",
-      "foundAt": "2026-11-25T16:29:04.131Z"
-     }
-    ],
-    "isNew": false
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "FAB:680009498",
@@ -14787,7 +13976,7 @@ window.TENDER_DATA = {
     "updated": "2026-11-09",
     "status": "",
     "stage": "",
-    "phase": "active",
+    "phase": "archive",
     "url": "https://fabrikant.ru/trades/atom/PriceMonitoring/?action=viewu0026id=1034622",
     "keywords": [
      "Ремонт"
@@ -14810,7 +13999,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-11-25T07:17:42.688Z"
      }
     ],
-    "isNew": false
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "FAB:679991236",
@@ -14835,7 +14025,7 @@ window.TENDER_DATA = {
     "updated": "2026-11-06",
     "status": "",
     "stage": "",
-    "phase": "active",
+    "phase": "archive",
     "url": "https://fabrikant.ru/trades/atom/PriceMonitoring/?action=viewu0026id=1033913",
     "keywords": [
      "Вставки"
@@ -14858,7 +14048,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-11-24T17:05:08.678Z"
      }
     ],
-    "isNew": false
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "FAB:679969604",
@@ -14883,7 +14074,7 @@ window.TENDER_DATA = {
     "updated": "2026-11-03",
     "status": "",
     "stage": "",
-    "phase": "active",
+    "phase": "archive",
     "url": "https://fabrikant.ru/trades/atom/PriceMonitoring/?action=viewu0026id=1033186",
     "keywords": [
      "Порошковые"
@@ -14906,7 +14097,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-11-24T17:05:08.678Z"
      }
     ],
-    "isNew": false
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "FAB:679958081",
@@ -14931,7 +14123,7 @@ window.TENDER_DATA = {
     "updated": "2026-11-02",
     "status": "",
     "stage": "",
-    "phase": "active",
+    "phase": "archive",
     "url": "https://fabrikant.ru/trades/atom/PriceMonitoring/?action=viewu0026id=1032726",
     "keywords": [
      "Вставки"
@@ -14954,7 +14146,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-11-24T17:05:08.678Z"
      }
     ],
-    "isNew": false
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "FAB:679955709",
@@ -14979,7 +14172,7 @@ window.TENDER_DATA = {
     "updated": "2026-11-02",
     "status": "",
     "stage": "",
-    "phase": "active",
+    "phase": "archive",
     "url": "https://fabrikant.ru/trades/atom/PriceMonitoring/?action=viewu0026id=1032566",
     "keywords": [
      "Порошковые"
@@ -15002,7 +14195,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-11-24T17:05:08.678Z"
      }
     ],
-    "isNew": false
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "TEK:19926134",
@@ -15027,7 +14221,7 @@ window.TENDER_DATA = {
     "updated": "2026-08-07",
     "status": "Подача заявок",
     "stage": "Подача заявок",
-    "phase": "active",
+    "phase": "archive",
     "url": "https://www.tektorg.ru/bi_223fz/procedures/19926134",
     "keywords": [
      "Уплотнения"
@@ -15051,7 +14245,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-11-24T14:16:20.323Z"
      }
     ],
-    "isNew": false
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "RAD:rad-RAD260037550-11",
@@ -15076,7 +14271,7 @@ window.TENDER_DATA = {
     "updated": "2026-07-31",
     "status": "Идет прием коммерческих предложений",
     "stage": "submission",
-    "phase": "active",
+    "phase": "archive",
     "url": "https://tender.lot-online.ru/etp/app/lot/gpmsps19718ug0000pvdn09mh4fpubho",
     "keywords": [
      "Турбина"
@@ -15099,7 +14294,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-11-20T15:12:44.741Z"
      }
     ],
-    "isNew": false
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "TEK:19925683",
@@ -15124,7 +14320,7 @@ window.TENDER_DATA = {
     "updated": "2026-07-23",
     "status": "Подача заявок",
     "stage": "Подача заявок",
-    "phase": "active",
+    "phase": "archive",
     "url": "https://www.tektorg.ru/bi_223fz/procedures/19925683",
     "keywords": [
      "Ремонт",
@@ -15149,7 +14345,8 @@ window.TENDER_DATA = {
       "foundAt": "2026-11-24T14:16:20.323Z"
      }
     ],
-    "isNew": false
+    "isNew": false,
+    "phaseSource": "local"
    },
    {
     "id": "32616688892",
@@ -15186,7 +14383,7 @@ window.TENDER_DATA = {
      "H-RIR"
     ],
     "foundAt": "2026-12-10T06:19:00.980Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -15233,7 +14430,7 @@ window.TENDER_DATA = {
      "H-RIR"
     ],
     "foundAt": "2026-12-10T06:19:00.980Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -15242,6 +14439,100 @@ window.TENDER_DATA = {
       "platformName": "ЕИС",
       "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616682361",
       "foundAt": "2026-12-10T06:19:00.980Z"
+     }
+    ]
+   },
+   {
+    "id": "32616673717",
+    "regNumber": "32616673717",
+    "externalId": "32616673717",
+    "title": "Выполнение работ по разработке проектной документации в части свайных фундаментов опор ВЛ 220 кВ в рамках 2 этапа – Строительство ВЛ 220 кВ Таксимо – Медная с реконструкцией ПС 220 Таксимо и 3 этапа – Строительство ВЛ 220 кВ Чара – Медная с реконструкцией ПС 220 кВ Чара по титулу: «Реконструкция ПС 500 кВ Усть-Кут в части установки третьего АТ 500/220 кВ мощностью 501 МВА, реконструкция ПС 220 кВ Таксимо в части расширения ОРУ 220 кВ на одну линейную ячейку для присоединения ВЛ 220 кВ Таксимо – Медная, реконструкция ПС 220 кВ Чара в части расширения ОРУ 220 кВ на две ячейки для присоединения ВЛ 220 кВ Чара – Медная и СВ 220 кВ, строительство ВЛ 220 кВ Таксимо – Медная ориентировочной протяженностью 260 км, строительство ВЛ 220 кВ Чара – Медная ориентировочной протяженностью 25 км, реконструкция ВЛ 220 кВ Нижнеангарская – Новый Уоян I, II цепи (протяженностью 5,175 км), ВЛ 220 кВ Усть-Кут – Звездная с отпайкой на ПС Чудничный (протяженностью 42,59 км), ВЛ 220 кВ Звездная – Киренга с отпайкой на ПС Небель (протяженностью 96,3 км), ВЛ 220 кВ Якурим – Ния с отпайкой на ПС Чудничный (протяженностью 71,4 км) в части замены провода на провод с большей пропускной способностью, реконструкция ПС 220 кВ Киренга для установки двух БСК 220 кВ мощностью не менее 75 Мвар каждый и двух УШР 220 кВ мощностью не менее 100 Мвар каждый, реконструкцию ПС 220 кВ Северобайкальск для установки двух БСК 220 кВ мощностью не менее 80 Мвар каждый, двух УШР 220 кВ мощностью 100 Мвар, модернизация устройств ПА и каналов связи в прилегающей сети для реализации управляющих воздействий на отключение нагрузки ПС 220 кВ Медная (для ТП энергопринимающих устройств ООО «Удоканская медь»)».",
+    "customer": "АКЦИОНЕРНОЕ ОБЩЕСТВО «РОССЕТИ НАУЧНО-ТЕХНИЧЕСКИЙ ЦЕНТР» (АО «Россети НТЦ», ранее — АО «НТЦ ФСК ЕЭС»)",
+    "customerInn": "7728589190",
+    "customerCode": "7728589190",
+    "matchedOrgId": "O-ROSSETINTTS",
+    "matchedOrgName": "Россети НТЦ",
+    "platformCode": "EIS",
+    "platformName": "ЕИС",
+    "platformUrl": "https://zakupki.gov.ru/",
+    "source": "gosplan",
+    "sourceName": "ГосПлан API",
+    "law": "223",
+    "price": "3 446 984,13 ₽",
+    "priceNum": 3446984.13,
+    "published": "2026-12-07",
+    "deadline": "2026-12-10",
+    "updated": "2026-12-07",
+    "status": "Подача заявок",
+    "stage": 1,
+    "phase": "archive",
+    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616673717",
+    "keywords": [
+     "Модернизация"
+    ],
+    "matchedKeywords": [
+     "Модернизация"
+    ],
+    "enterpriseIds": [
+     "O-ROSSETINTTS"
+    ],
+    "foundAt": "2026-12-07T20:12:09.285Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
+    "sources": [
+     {
+      "source": "gosplan",
+      "sourceName": "ГосПлан API",
+      "platformCode": "EIS",
+      "platformName": "ЕИС",
+      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616673717",
+      "foundAt": "2026-12-07T20:12:09.285Z"
+     }
+    ]
+   },
+   {
+    "id": "32616666534",
+    "regNumber": "32616666534",
+    "externalId": "32616666534",
+    "title": "9371379_«Масло турбинное» для нужд филиала «Кировский» ПАО «Т Плюс» в 2027 году (4709458)",
+    "customer": "ПАО «Т Плюс»",
+    "customerInn": "6315376946",
+    "customerCode": "6315376946",
+    "matchedOrgId": "H-TPLUS",
+    "matchedOrgName": "Т Плюс",
+    "platformCode": "EIS",
+    "platformName": "ЕИС",
+    "platformUrl": "https://zakupki.gov.ru/",
+    "source": "gosplan",
+    "sourceName": "ГосПлан API",
+    "law": "223",
+    "price": "3 120 000 ₽",
+    "priceNum": 3120000,
+    "published": "2026-12-04",
+    "deadline": "2026-12-10",
+    "updated": "2026-12-04",
+    "status": "Подача заявок",
+    "stage": 1,
+    "phase": "archive",
+    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616666534",
+    "keywords": [
+     "Турбина"
+    ],
+    "matchedKeywords": [
+     "Турбина"
+    ],
+    "enterpriseIds": [
+     "H-TPLUS"
+    ],
+    "foundAt": "2026-12-08T03:51:48.535Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
+    "sources": [
+     {
+      "source": "gosplan",
+      "sourceName": "ГосПлан API",
+      "platformCode": "EIS",
+      "platformName": "ЕИС",
+      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616666534",
+      "foundAt": "2026-12-08T03:51:48.535Z"
      }
     ]
    },
@@ -15280,7 +14571,7 @@ window.TENDER_DATA = {
      "H-TPLUS"
     ],
     "foundAt": "2026-12-04T13:56:14.558Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -15336,6 +14627,148 @@ window.TENDER_DATA = {
       "platformName": "ЕИС",
       "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616663455",
       "foundAt": "2026-12-04T03:06:46.689Z"
+     }
+    ]
+   },
+   {
+    "id": "32616657388",
+    "regNumber": "32616657388",
+    "externalId": "32616657388",
+    "title": "ОКПД2 26.51.62.120. Выполнение работ по модернизации испытательной машины Р-100М-автодля нужд АО «ВНИИГим. Б.Е. Веденеева»",
+    "customer": "АКЦИОНЕРНОЕ ОБЩЕСТВО «ВСЕРОССИЙСКИЙ НАУЧНО-ИССЛЕДОВАТЕЛЬСКИЙ ИНСТИТУТ ГИДРОТЕХНИКИ ИМЕНИ Б.Е. ВЕДЕНЕЕВА» (АО «ВНИИГ им. Б.Е. Веденеева»)",
+    "customerInn": "7804004400",
+    "customerCode": "7804004400",
+    "matchedOrgId": "O-VNIIG",
+    "matchedOrgName": "ВНИИГ им. Б.Е. Веденеева",
+    "platformCode": "EIS",
+    "platformName": "ЕИС",
+    "platformUrl": "https://zakupki.gov.ru/",
+    "source": "gosplan",
+    "sourceName": "ГосПлан API",
+    "law": "223",
+    "price": "2 084 166,67 ₽",
+    "priceNum": 2084166.67,
+    "published": "2026-12-02",
+    "deadline": "2026-12-10",
+    "updated": "2026-12-02",
+    "status": "Подача заявок",
+    "stage": 1,
+    "phase": "archive",
+    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616657388",
+    "keywords": [
+     "Модернизация"
+    ],
+    "matchedKeywords": [
+     "Модернизация"
+    ],
+    "enterpriseIds": [
+     "O-VNIIG"
+    ],
+    "foundAt": "2026-12-03T00:10:50.702Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
+    "sources": [
+     {
+      "source": "gosplan",
+      "sourceName": "ГосПлан API",
+      "platformCode": "EIS",
+      "platformName": "ЕИС",
+      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616657388",
+      "foundAt": "2026-12-03T00:10:50.702Z"
+     }
+    ]
+   },
+   {
+    "id": "32616657941",
+    "regNumber": "32616657941",
+    "externalId": "32616657941",
+    "title": "227549 Ремонт дымовой трубы №6 для Черепетской ГРЭС имени Д.Г. Жимерина АО «Интер РАО – Электрогенерация»",
+    "customer": "АО «Интер РАО — Электрогенерация»",
+    "customerInn": "7704784450",
+    "customerCode": "7704784450",
+    "matchedOrgId": "C-IRAO-GEN",
+    "matchedOrgName": "Интер РАО — Электрогенерация",
+    "platformCode": "EIS",
+    "platformName": "ЕИС",
+    "platformUrl": "https://zakupki.gov.ru/",
+    "source": "gosplan",
+    "sourceName": "ГосПлан API",
+    "law": "223",
+    "price": "26 648 864,16 ₽",
+    "priceNum": 26648864.16,
+    "published": "2026-12-02",
+    "deadline": "2026-12-10",
+    "updated": "2026-12-02",
+    "status": "Подача заявок",
+    "stage": 1,
+    "phase": "archive",
+    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616657941",
+    "keywords": [
+     "Ремонт"
+    ],
+    "matchedKeywords": [
+     "Ремонт"
+    ],
+    "enterpriseIds": [
+     "C-IRAO-GEN",
+     "H-IRAO"
+    ],
+    "foundAt": "2026-12-03T08:10:28.690Z",
+    "lastSeen": "2026-12-03T08:10:28.690Z",
+    "sources": [
+     {
+      "source": "gosplan",
+      "sourceName": "ГосПлан API",
+      "platformCode": "EIS",
+      "platformName": "ЕИС",
+      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616657941",
+      "foundAt": "2026-12-03T08:10:28.690Z"
+     }
+    ]
+   },
+   {
+    "id": "32616653374",
+    "regNumber": "32616653374",
+    "externalId": "32616653374",
+    "title": "(Лот № 9400-РЕМ ПРОД-2027-КамчЭн) ОКПД2 33.1. Выполнение работ по обеспечению ремонтов насосов, проточной части ТА и подшипниковых узлов, запорной и предохранительной арматуры с производством токарных и фрезеровочных работ в заводских условиях для нужд филиала Возобновляемая энергетика",
+    "customer": "ПАО «Камчатскэнерго»",
+    "customerInn": "4100000668",
+    "customerCode": "4100000668",
+    "matchedOrgId": "C-KAMCHAT",
+    "matchedOrgName": "Камчатскэнерго",
+    "platformCode": "EIS",
+    "platformName": "ЕИС",
+    "platformUrl": "https://zakupki.gov.ru/",
+    "source": "gosplan",
+    "sourceName": "ГосПлан API",
+    "law": "223",
+    "price": "10 389 870 ₽",
+    "priceNum": 10389870,
+    "published": "2026-12-02",
+    "deadline": "2026-12-10",
+    "updated": "2026-12-02",
+    "status": "Подача заявок",
+    "stage": 1,
+    "phase": "archive",
+    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616653374",
+    "keywords": [
+     "Ремонт"
+    ],
+    "matchedKeywords": [
+     "Ремонт"
+    ],
+    "enterpriseIds": [
+     "C-KAMCHAT"
+    ],
+    "foundAt": "2026-12-03T08:10:28.690Z",
+    "lastSeen": "2026-12-03T08:10:28.690Z",
+    "sources": [
+     {
+      "source": "gosplan",
+      "sourceName": "ГосПлан API",
+      "platformCode": "EIS",
+      "platformName": "ЕИС",
+      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616653374",
+      "foundAt": "2026-12-03T08:10:28.690Z"
      }
     ]
    },
@@ -15468,7 +14901,7 @@ window.TENDER_DATA = {
      "H-TPLUS"
     ],
     "foundAt": "2026-12-03T00:10:50.702Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -15477,6 +14910,53 @@ window.TENDER_DATA = {
       "platformName": "ЕИС",
       "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616655537",
       "foundAt": "2026-12-03T00:10:50.702Z"
+     }
+    ]
+   },
+   {
+    "id": "32616647980",
+    "regNumber": "32616647980",
+    "externalId": "32616647980",
+    "title": "Поставка масла турбинного для нужд филиала «Ульяновский» ПАО «Т Плюс» (4700347)",
+    "customer": "ПАО «Т Плюс»",
+    "customerInn": "6315376946",
+    "customerCode": "6315376946",
+    "matchedOrgId": "H-TPLUS",
+    "matchedOrgName": "Т Плюс",
+    "platformCode": "EIS",
+    "platformName": "ЕИС",
+    "platformUrl": "https://zakupki.gov.ru/",
+    "source": "gosplan",
+    "sourceName": "ГосПлан API",
+    "law": "223",
+    "price": "3 819 151,27 ₽",
+    "priceNum": 3819151.27,
+    "published": "2026-12-01",
+    "deadline": "2026-12-10",
+    "updated": "2026-12-01",
+    "status": "Подача заявок",
+    "stage": 1,
+    "phase": "archive",
+    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616647980",
+    "keywords": [
+     "Турбина"
+    ],
+    "matchedKeywords": [
+     "Турбина"
+    ],
+    "enterpriseIds": [
+     "H-TPLUS"
+    ],
+    "foundAt": "2026-12-02T03:29:07.022Z",
+    "lastSeen": "2026-12-08T03:51:48.535Z",
+    "sources": [
+     {
+      "source": "gosplan",
+      "sourceName": "ГосПлан API",
+      "platformCode": "EIS",
+      "platformName": "ЕИС",
+      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616647980",
+      "foundAt": "2026-12-02T03:29:07.022Z"
      }
     ]
    },
@@ -15515,7 +14995,7 @@ window.TENDER_DATA = {
      "C-BGK"
     ],
     "foundAt": "2026-12-02T03:29:07.022Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -15563,7 +15043,7 @@ window.TENDER_DATA = {
      "H-IRAO"
     ],
     "foundAt": "2026-12-02T03:29:07.022Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -15610,7 +15090,7 @@ window.TENDER_DATA = {
      "C-BEK"
     ],
     "foundAt": "2026-12-02T03:29:07.022Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -15661,7 +15141,7 @@ window.TENDER_DATA = {
      "H-TAT"
     ],
     "foundAt": "2026-12-02T03:29:07.022Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -15769,6 +15249,288 @@ window.TENDER_DATA = {
     ]
    },
    {
+    "id": "32616639292",
+    "regNumber": "32616639292",
+    "externalId": "32616639292",
+    "title": "Выполнение работ по ремонту газовоздухопроводов котлоагрегатов ст. № 1 БКЗ-160-100 ФБ, № 3 БКЗ-210-140 Ф, № 4 БКЗ-210-140 Ф, № 6 ТП-85, № 9 ТП-81 на филиале ТЭЦ -11 в г. Усолье-Сибирское",
+    "customer": "ООО «Байкальская энергетическая компания»",
+    "customerInn": "3808229774",
+    "customerCode": "3808229774",
+    "matchedOrgId": "C-BEK",
+    "matchedOrgName": "Байкальская энергетическая компания",
+    "platformCode": "EIS",
+    "platformName": "ЕИС",
+    "platformUrl": "https://zakupki.gov.ru/",
+    "source": "gosplan",
+    "sourceName": "ГосПлан API",
+    "law": "223",
+    "price": "7 056 178 ₽",
+    "priceNum": 7056178,
+    "published": "2026-11-30",
+    "deadline": "2026-12-10",
+    "updated": "2026-11-30",
+    "status": "Подача заявок",
+    "stage": 1,
+    "phase": "archive",
+    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616639292",
+    "keywords": [
+     "Ремонт"
+    ],
+    "matchedKeywords": [
+     "Ремонт"
+    ],
+    "enterpriseIds": [
+     "C-BEK"
+    ],
+    "foundAt": "2026-11-30T11:25:16.559Z",
+    "lastSeen": "2026-11-30T11:25:16.559Z",
+    "sources": [
+     {
+      "source": "gosplan",
+      "sourceName": "ГосПлан API",
+      "platformCode": "EIS",
+      "platformName": "ЕИС",
+      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616639292",
+      "foundAt": "2026-11-30T11:25:16.559Z"
+     }
+    ]
+   },
+   {
+    "id": "32616640477",
+    "regNumber": "32616640477",
+    "externalId": "32616640477",
+    "title": "Поставка запасных частей к турбине ПТ-60-130/13 для нужд филиала АО «РИР Энерго» - «Смоленская генерация» (4701682)",
+    "customer": "АО «РИР Энерго» (ранее ПАО «Квадра»)",
+    "customerInn": "6829012680",
+    "customerCode": "6829012680",
+    "matchedOrgId": "H-RIR",
+    "matchedOrgName": "РИР Энерго",
+    "platformCode": "EIS",
+    "platformName": "ЕИС",
+    "platformUrl": "https://zakupki.gov.ru/",
+    "source": "gosplan",
+    "sourceName": "ГосПлан API",
+    "law": "223",
+    "price": "22 111 964,01 ₽",
+    "priceNum": 22111964.01,
+    "published": "2026-11-30",
+    "deadline": "2026-12-10",
+    "updated": "2026-11-30",
+    "status": "Подача заявок",
+    "stage": 1,
+    "phase": "archive",
+    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616640477",
+    "keywords": [
+     "Турбина"
+    ],
+    "matchedKeywords": [
+     "Турбина"
+    ],
+    "enterpriseIds": [
+     "H-RIR"
+    ],
+    "foundAt": "2026-11-30T11:25:16.559Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
+    "sources": [
+     {
+      "source": "gosplan",
+      "sourceName": "ГосПлан API",
+      "platformCode": "EIS",
+      "platformName": "ЕИС",
+      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616640477",
+      "foundAt": "2026-11-30T11:25:16.559Z"
+     }
+    ]
+   },
+   {
+    "id": "32616642369",
+    "regNumber": "32616642369",
+    "externalId": "32616642369",
+    "title": "Выполнение работ по ремонту опорных металлоконструкций холодной воронки и котельного вспомогательного оборудования КА-5 на филиале НИТЭЦ в г.Иркутске",
+    "customer": "ООО «Байкальская энергетическая компания»",
+    "customerInn": "3808229774",
+    "customerCode": "3808229774",
+    "matchedOrgId": "C-BEK",
+    "matchedOrgName": "Байкальская энергетическая компания",
+    "platformCode": "EIS",
+    "platformName": "ЕИС",
+    "platformUrl": "https://zakupki.gov.ru/",
+    "source": "gosplan",
+    "sourceName": "ГосПлан API",
+    "law": "223",
+    "price": "5 440 216 ₽",
+    "priceNum": 5440216,
+    "published": "2026-11-30",
+    "deadline": "2026-12-10",
+    "updated": "2026-11-30",
+    "status": "Подача заявок",
+    "stage": 1,
+    "phase": "archive",
+    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616642369",
+    "keywords": [
+     "Ремонт"
+    ],
+    "matchedKeywords": [
+     "Ремонт"
+    ],
+    "enterpriseIds": [
+     "C-BEK"
+    ],
+    "foundAt": "2026-11-30T19:47:50.238Z",
+    "lastSeen": "2026-12-01T00:25:26.266Z",
+    "sources": [
+     {
+      "source": "gosplan",
+      "sourceName": "ГосПлан API",
+      "platformCode": "EIS",
+      "platformName": "ЕИС",
+      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616642369",
+      "foundAt": "2026-11-30T19:47:50.238Z"
+     }
+    ]
+   },
+   {
+    "id": "32616642312",
+    "regNumber": "32616642312",
+    "externalId": "32616642312",
+    "title": "Выполнение работ по ремонту концевых выключателей с заменой действующей кабельной трассы с проходными соединительными коробками ведущих к концевым выключателям на ЛК-1А, ЛК-1Б, ЛК-2А, ЛК-2Б, ЛК-3А, ЛК-3Б, ЛК-5, ЛК-7, ЛК-8, ЛК-9, ЛК-10, ЛК-11, ЛК-12, ЛК-13 на филиале НИТЭЦ в г.Иркутске",
+    "customer": "ООО «Байкальская энергетическая компания»",
+    "customerInn": "3808229774",
+    "customerCode": "3808229774",
+    "matchedOrgId": "C-BEK",
+    "matchedOrgName": "Байкальская энергетическая компания",
+    "platformCode": "EIS",
+    "platformName": "ЕИС",
+    "platformUrl": "https://zakupki.gov.ru/",
+    "source": "gosplan",
+    "sourceName": "ГосПлан API",
+    "law": "223",
+    "price": "1 963 619 ₽",
+    "priceNum": 1963619,
+    "published": "2026-11-30",
+    "deadline": "2026-12-10",
+    "updated": "2026-11-30",
+    "status": "Подача заявок",
+    "stage": 1,
+    "phase": "archive",
+    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616642312",
+    "keywords": [
+     "Ремонт"
+    ],
+    "matchedKeywords": [
+     "Ремонт"
+    ],
+    "enterpriseIds": [
+     "C-BEK"
+    ],
+    "foundAt": "2026-11-30T19:47:50.238Z",
+    "lastSeen": "2026-12-01T00:25:26.266Z",
+    "sources": [
+     {
+      "source": "gosplan",
+      "sourceName": "ГосПлан API",
+      "platformCode": "EIS",
+      "platformName": "ЕИС",
+      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616642312",
+      "foundAt": "2026-11-30T19:47:50.238Z"
+     }
+    ]
+   },
+   {
+    "id": "32616644572",
+    "regNumber": "32616644572",
+    "externalId": "32616644572",
+    "title": "227133_Капитальный ремонт генератора ТВС-30 ТГ-6 для производственной площадки ТЭЦ-1 Уфимской ТЭЦ-4 ООО «БГК»",
+    "customer": "ООО «Башкирская генерирующая компания»",
+    "customerInn": "0277077282",
+    "customerCode": "0277077282",
+    "matchedOrgId": "C-BGK",
+    "matchedOrgName": "Башкирская генерирующая компания",
+    "platformCode": "EIS",
+    "platformName": "ЕИС",
+    "platformUrl": "https://zakupki.gov.ru/",
+    "source": "gosplan",
+    "sourceName": "ГосПлан API",
+    "law": "223",
+    "price": "7 025 544,1 ₽",
+    "priceNum": 7025544.1,
+    "published": "2026-11-30",
+    "deadline": "2026-12-10",
+    "updated": "2026-11-30",
+    "status": "Подача заявок",
+    "stage": 1,
+    "phase": "archive",
+    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616644572",
+    "keywords": [
+     "Ремонт"
+    ],
+    "matchedKeywords": [
+     "Ремонт"
+    ],
+    "enterpriseIds": [
+     "C-BGK"
+    ],
+    "foundAt": "2026-11-30T19:47:50.238Z",
+    "lastSeen": "2026-12-01T00:25:26.266Z",
+    "sources": [
+     {
+      "source": "gosplan",
+      "sourceName": "ГосПлан API",
+      "platformCode": "EIS",
+      "platformName": "ЕИС",
+      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616644572",
+      "foundAt": "2026-11-30T19:47:50.238Z"
+     }
+    ]
+   },
+   {
+    "id": "32616641866",
+    "regNumber": "32616641866",
+    "externalId": "32616641866",
+    "title": "Выполнение работ по ремонту экранной системы котлоагрегатов ст. № 1 БКЗ-160-100 ФБ на филиале ТЭЦ -11 в г. Усолье-Сибирское",
+    "customer": "ООО «Байкальская энергетическая компания»",
+    "customerInn": "3808229774",
+    "customerCode": "3808229774",
+    "matchedOrgId": "C-BEK",
+    "matchedOrgName": "Байкальская энергетическая компания",
+    "platformCode": "EIS",
+    "platformName": "ЕИС",
+    "platformUrl": "https://zakupki.gov.ru/",
+    "source": "gosplan",
+    "sourceName": "ГосПлан API",
+    "law": "223",
+    "price": "3 407 096 ₽",
+    "priceNum": 3407096,
+    "published": "2026-11-30",
+    "deadline": "2026-12-10",
+    "updated": "2026-11-30",
+    "status": "Подача заявок",
+    "stage": 1,
+    "phase": "archive",
+    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616641866",
+    "keywords": [
+     "Ремонт"
+    ],
+    "matchedKeywords": [
+     "Ремонт"
+    ],
+    "enterpriseIds": [
+     "C-BEK"
+    ],
+    "foundAt": "2026-11-30T19:47:50.238Z",
+    "lastSeen": "2026-12-01T00:25:26.266Z",
+    "sources": [
+     {
+      "source": "gosplan",
+      "sourceName": "ГосПлан API",
+      "platformCode": "EIS",
+      "platformName": "ЕИС",
+      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616641866",
+      "foundAt": "2026-11-30T19:47:50.238Z"
+     }
+    ]
+   },
+   {
     "id": "32616642700",
     "regNumber": "32616642700",
     "externalId": "32616642700",
@@ -15850,7 +15612,7 @@ window.TENDER_DATA = {
      "H-TPLUS"
     ],
     "foundAt": "2026-11-30T19:47:50.238Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -16367,7 +16129,7 @@ window.TENDER_DATA = {
      "H-TPLUS"
     ],
     "foundAt": "2026-11-30T19:47:50.238Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -16427,6 +16189,61 @@ window.TENDER_DATA = {
     ]
    },
    {
+    "id": "32616633821",
+    "regNumber": "32616633821",
+    "externalId": "32616633821",
+    "title": "Ремонт металлоконструкций здания ОГК Тюменской ТЭЦ-2 в 2027-2028 гг",
+    "customer": "АО «Форвард Энерго» (ранее «Фортум»)",
+    "customerInn": "7203162698",
+    "customerCode": "7203162698",
+    "matchedOrgId": "H-FORWARD",
+    "matchedOrgName": "Форвард Энерго",
+    "platformCode": "EIS",
+    "platformName": "ЕИС",
+    "platformUrl": "https://zakupki.gov.ru/",
+    "source": "gosplan",
+    "sourceName": "ГосПлан API",
+    "law": "223",
+    "price": "6 910 000 ₽",
+    "priceNum": 6910000,
+    "published": "2026-11-27",
+    "deadline": "2026-12-10",
+    "updated": "2026-11-27",
+    "status": "Подача заявок",
+    "stage": 1,
+    "phase": "archive",
+    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616633821",
+    "keywords": [
+     "Ремонт"
+    ],
+    "matchedKeywords": [
+     "Ремонт"
+    ],
+    "enterpriseIds": [
+     "H-FORWARD"
+    ],
+    "foundAt": "2026-11-27T10:48:33.586Z",
+    "lastSeen": "2026-11-27T11:04:59.247Z",
+    "sources": [
+     {
+      "source": "gosplan",
+      "sourceName": "ГосПлан API",
+      "platformCode": "EIS",
+      "platformName": "ЕИС",
+      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616633821",
+      "foundAt": "2026-11-27T10:48:33.586Z"
+     },
+     {
+      "source": "gentender",
+      "sourceName": "GenTender",
+      "platformCode": "TEK",
+      "platformName": "ТЭК-Торг",
+      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616633821",
+      "foundAt": "2026-11-27T11:04:59.247Z"
+     }
+    ]
+   },
+   {
     "id": "32616633358",
     "regNumber": "32616633358",
     "externalId": "32616633358",
@@ -16461,7 +16278,7 @@ window.TENDER_DATA = {
      "C-BEK"
     ],
     "foundAt": "2026-11-30T11:25:16.559Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -16733,6 +16550,53 @@ window.TENDER_DATA = {
     ]
    },
    {
+    "id": "32616634974",
+    "regNumber": "32616634974",
+    "externalId": "32616634974",
+    "title": "Право заключения договора на выполнение работ «Средний ремонт водогрейного котла ст.№2» для нужд ТЭЦ Академической филиала «Свердловский» ПАО «Т Плюс» (311/27)",
+    "customer": "ПУБЛИЧНОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО \"Т ПЛЮС\"",
+    "customerInn": "6315376946",
+    "customerCode": "6315376946",
+    "matchedOrgId": "H-TPLUS",
+    "matchedOrgName": "Т Плюс",
+    "platformCode": "ROS",
+    "platformName": "Росэлторг (ЕЭТП)",
+    "platformUrl": "http://roseltorg.ru/",
+    "source": "gentender",
+    "sourceName": "GenTender",
+    "law": "223",
+    "price": "1 916 140,95 ₽",
+    "priceNum": 1916140.95,
+    "published": "2026-11-27",
+    "deadline": "2026-12-10",
+    "updated": "2026-11-27",
+    "status": "Подача заявок",
+    "stage": "submission",
+    "phase": "archive",
+    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616634974",
+    "keywords": [
+     "Ремонт"
+    ],
+    "matchedKeywords": [
+     "Ремонт"
+    ],
+    "enterpriseIds": [
+     "H-TPLUS"
+    ],
+    "foundAt": "2026-11-27T11:04:59.247Z",
+    "lastSeen": "2026-11-27T11:04:59.247Z",
+    "sources": [
+     {
+      "source": "gentender",
+      "sourceName": "GenTender",
+      "platformCode": "ROS",
+      "platformName": "Росэлторг (ЕЭТП)",
+      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616634974",
+      "foundAt": "2026-11-27T11:04:59.247Z"
+     }
+    ]
+   },
+   {
     "id": "SBER_B2B:sb-12687298",
     "regNumber": "",
     "externalId": "sb-12687298",
@@ -16963,6 +16827,53 @@ window.TENDER_DATA = {
       "platformCode": "SBER",
       "platformName": "Сбербанк-АСТ",
       "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616632577",
+      "foundAt": "2026-11-27T11:04:59.247Z"
+     }
+    ]
+   },
+   {
+    "id": "32616634567",
+    "regNumber": "32616634567",
+    "externalId": "32616634567",
+    "title": "Ремонт зданий и сооружений энергосистемы \"Волга\" в 2027-2028гг.",
+    "customer": "ПУБЛИЧНОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО \"ФОРВАРД ЭНЕРГО\"",
+    "customerInn": "7203162698",
+    "customerCode": "7203162698",
+    "matchedOrgId": "H-FORWARD",
+    "matchedOrgName": "Форвард Энерго",
+    "platformCode": "TEK",
+    "platformName": "ТЭК-Торг",
+    "platformUrl": "http://www.tektorg.ru/",
+    "source": "gentender",
+    "sourceName": "GenTender",
+    "law": "223",
+    "price": "12 516 628 ₽",
+    "priceNum": 12516628,
+    "published": "2026-11-27",
+    "deadline": "2026-12-10",
+    "updated": "2026-11-27",
+    "status": "Подача заявок",
+    "stage": "submission",
+    "phase": "archive",
+    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616634567",
+    "keywords": [
+     "Ремонт"
+    ],
+    "matchedKeywords": [
+     "Ремонт"
+    ],
+    "enterpriseIds": [
+     "H-FORWARD"
+    ],
+    "foundAt": "2026-11-27T11:04:59.247Z",
+    "lastSeen": "2026-11-27T11:04:59.247Z",
+    "sources": [
+     {
+      "source": "gentender",
+      "sourceName": "GenTender",
+      "platformCode": "TEK",
+      "platformName": "ТЭК-Торг",
+      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616634567",
       "foundAt": "2026-11-27T11:04:59.247Z"
      }
     ]
@@ -17396,6 +17307,116 @@ window.TENDER_DATA = {
     ]
    },
    {
+    "id": "32616624608",
+    "regNumber": "32616624608",
+    "externalId": "32616624608",
+    "title": "Лот №1: Выполнение строительно-монтажных работ по объекту: «КОТЛОАГРЕГАТ 6. (инв. № ИЭ1740000017). Модернизация. Замена всасывающего тракта ДРГ с компенсаторами» (Н-И ТЭЦ) Лот №2: Выполнение строительно-монтажных и прочих работ по объекту: \"КОТЛОАГРЕГАТ 4 (инв. № ИЭ1714270015). Модернизация. Замена фронтовой стены топки от отм. 14.3м до выходных коллекторов (формуляр №3)\" (Н-И ТЭЦ)",
+    "customer": "ООО «Байкальская энергетическая компания»",
+    "customerInn": "3808229774",
+    "customerCode": "3808229774",
+    "matchedOrgId": "C-BEK",
+    "matchedOrgName": "Байкальская энергетическая компания",
+    "platformCode": "EIS",
+    "platformName": "ЕИС",
+    "platformUrl": "https://zakupki.gov.ru/",
+    "source": "gosplan",
+    "sourceName": "ГосПлан API",
+    "law": "223",
+    "price": "48 949 188 ₽",
+    "priceNum": 48949188,
+    "published": "2026-11-26",
+    "deadline": "2026-12-10",
+    "updated": "2026-11-26",
+    "status": "Подача заявок",
+    "stage": 1,
+    "phase": "archive",
+    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616624608",
+    "keywords": [
+     "Модернизация"
+    ],
+    "matchedKeywords": [
+     "Модернизация"
+    ],
+    "enterpriseIds": [
+     "C-BEK"
+    ],
+    "foundAt": "2026-11-26T10:50:15.121Z",
+    "lastSeen": "2026-12-02T08:21:11.678Z",
+    "sources": [
+     {
+      "source": "gosplan",
+      "sourceName": "ГосПлан API",
+      "platformCode": "EIS",
+      "platformName": "ЕИС",
+      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616624608",
+      "foundAt": "2026-11-26T10:50:15.121Z"
+     },
+     {
+      "source": "gentender",
+      "sourceName": "GenTender",
+      "platformCode": "SBER",
+      "platformName": "Сбербанк-АСТ",
+      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616624608",
+      "foundAt": "2026-11-26T11:14:23.771Z"
+     }
+    ]
+   },
+   {
+    "id": "32616626961",
+    "regNumber": "32616626961",
+    "externalId": "32616626961",
+    "title": "Выполнение работ по ремонту зданий и сооружений и устранение дефектов категории А, Б, В объектов ТЭЦ-2 АО «НТЭК», 205/26",
+    "customer": "АО «Норильско-Таймырская энергетическая компания»",
+    "customerInn": "2457058356",
+    "customerCode": "2457058356",
+    "matchedOrgId": "H-NTEK",
+    "matchedOrgName": "НТЭК",
+    "platformCode": "EIS",
+    "platformName": "ЕИС",
+    "platformUrl": "https://zakupki.gov.ru/",
+    "source": "gosplan",
+    "sourceName": "ГосПлан API",
+    "law": "223",
+    "price": "21 845 234,55 ₽",
+    "priceNum": 21845234.55,
+    "published": "2026-11-26",
+    "deadline": "2026-12-10",
+    "updated": "2026-11-26",
+    "status": "Подача заявок",
+    "stage": 1,
+    "phase": "archive",
+    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616626961",
+    "keywords": [
+     "Ремонт"
+    ],
+    "matchedKeywords": [
+     "Ремонт"
+    ],
+    "enterpriseIds": [
+     "H-NTEK"
+    ],
+    "foundAt": "2026-11-26T11:14:23.771Z",
+    "lastSeen": "2026-11-27T11:04:59.247Z",
+    "sources": [
+     {
+      "source": "gentender",
+      "sourceName": "GenTender",
+      "platformCode": "TEK",
+      "platformName": "ТЭК-Торг",
+      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616626961",
+      "foundAt": "2026-11-26T11:14:23.771Z"
+     },
+     {
+      "source": "gosplan",
+      "sourceName": "ГосПлан API",
+      "platformCode": "EIS",
+      "platformName": "ЕИС",
+      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616626961",
+      "foundAt": "2026-11-26T17:20:19.269Z"
+     }
+    ]
+   },
+   {
     "id": "32616626336",
     "regNumber": "32616626336",
     "externalId": "32616626336",
@@ -17545,7 +17566,7 @@ window.TENDER_DATA = {
      "C-TGK1"
     ],
     "foundAt": "2026-11-26T19:55:50.882Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -19163,7 +19184,7 @@ window.TENDER_DATA = {
      "H-TGK2"
     ],
     "foundAt": "2026-11-26T11:14:23.771Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gentender",
@@ -19235,6 +19256,53 @@ window.TENDER_DATA = {
     ]
    },
    {
+    "id": "32616566901",
+    "regNumber": "32616566901",
+    "externalId": "32616566901",
+    "title": "Выполнение строительно-монтажных работ по мероприятию: «Модернизация тепловой сети Кот. Загородной зоны Теплосеть от котельной до УТ-1, от УТ-1 до УТ-3, УТ-3 до УТ-4, от УТ-3 до УТ-3е с вводами на дома №71,69,29 Судогодское шоссе, от УТ-2 до УТ-22 с вводами на дома №65, от УТ-22 до УТ-23д (до бк сети) с вводами на д.23 Судогодское шоссе, от УТ-22В до УТ-22И с вводами на дома 27, 45, 27ж, 29а, 29и, Судогодское шоссе; от т.А до УТ-23В с вводами на дома 25,25А,27а Судогодское шоссе, от УТ-23г до д.23а Судогодское шоссе, от УТ-23 до УТ-25, от УТ-25 до УТ-27, от УТ-25 до УТ-25г с вводами на дома 23б,17,17а,17б Судогодское шоссе, д.60,68,66,64,62,58 ул. Зеленая, от УТ-52 до т.А, , от УТ-5 до бк сети (УТ-51), от УТ-4 а до д. 23г,51д Судогодское шоссе, от УТ-5б до УТ-7, от УТ-7 до УТ-10, от УТ-10 до УТ-10г, от УТ-7 до УТ-81, от УТ-81 до УТ-83, от УТ-81 до УТ-84 с вводами на дома №39а, 41к8, 41к7, 41к6, 67б, 67а, 41к5, 41к4, 63, 59, 41к2, 39, 33б, 35, 37, от УТ-29 до УТ-29А, от УТ-29 до УТ-34 с вводами на дома №2 ул.Песочная, 5,5а,7,7а,9,9а,11,11а Судогодское шоссе, 3а Судогодское шоссе, 9 ул.Песочная, 1 Судогодское шоссе, от бк сети до УТ-29 В с вводами на дома №11,13,15 ул. Песочная» для нужд филиала «Владимирский» ПАО «Т Плюс» (4677271)",
+    "customer": "ПУБЛИЧНОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО \"Т ПЛЮС\"",
+    "customerInn": "6315376946",
+    "customerCode": "6315376946",
+    "matchedOrgId": "H-TPLUS",
+    "matchedOrgName": "Т Плюс",
+    "platformCode": "B2B",
+    "platformName": "B2B-Center",
+    "platformUrl": "https://www.b2b-center.ru/",
+    "source": "gentender",
+    "sourceName": "GenTender",
+    "law": "223",
+    "price": "50 682 841,09 ₽",
+    "priceNum": 50682841.09,
+    "published": "2026-11-26",
+    "deadline": "2026-12-10",
+    "updated": "2026-11-26",
+    "status": "Подача заявок",
+    "stage": "submission",
+    "phase": "archive",
+    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616566901",
+    "keywords": [
+     "Модернизация"
+    ],
+    "matchedKeywords": [
+     "Модернизация"
+    ],
+    "enterpriseIds": [
+     "H-TPLUS"
+    ],
+    "foundAt": "2026-11-26T11:14:23.771Z",
+    "lastSeen": "2026-11-27T11:04:59.247Z",
+    "sources": [
+     {
+      "source": "gentender",
+      "sourceName": "GenTender",
+      "platformCode": "B2B",
+      "platformName": "B2B-Center",
+      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616566901",
+      "foundAt": "2026-11-26T11:14:23.771Z"
+     }
+    ]
+   },
+   {
     "id": "32616628883",
     "regNumber": "32616628883",
     "externalId": "32616628883",
@@ -19278,6 +19346,61 @@ window.TENDER_DATA = {
       "platformName": "B2B-Center",
       "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616628883",
       "foundAt": "2026-11-26T17:37:06.693Z"
+     }
+    ]
+   },
+   {
+    "id": "32616623233",
+    "regNumber": "32616623233",
+    "externalId": "32616623233",
+    "title": "Поставка контрольно-измерительных приборов (для ремонта хозяйственным способом) для нужд филиала АО «Татэнерго» - Набережночелнинская ТЭЦ",
+    "customer": "АО «Татэнерго»",
+    "customerInn": "1657036630",
+    "customerCode": "1657036630",
+    "matchedOrgId": "H-TAT",
+    "matchedOrgName": "Татэнерго",
+    "platformCode": "EIS",
+    "platformName": "ЕИС",
+    "platformUrl": "https://zakupki.gov.ru/",
+    "source": "gosplan",
+    "sourceName": "ГосПлан API",
+    "law": "223",
+    "price": "35 492 946,38 ₽",
+    "priceNum": 35492946.38,
+    "published": "2026-11-25",
+    "deadline": "2026-12-10",
+    "updated": "2026-11-25",
+    "status": "Подача заявок",
+    "stage": 1,
+    "phase": "archive",
+    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616623233",
+    "keywords": [
+     "Ремонт"
+    ],
+    "matchedKeywords": [
+     "Ремонт"
+    ],
+    "enterpriseIds": [
+     "H-TAT"
+    ],
+    "foundAt": "2026-11-25T16:07:56.698Z",
+    "lastSeen": "2026-11-27T11:04:59.247Z",
+    "sources": [
+     {
+      "source": "gosplan",
+      "sourceName": "ГосПлан API",
+      "platformCode": "EIS",
+      "platformName": "ЕИС",
+      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616623233",
+      "foundAt": "2026-11-25T16:07:56.698Z"
+     },
+     {
+      "source": "gentender",
+      "sourceName": "GenTender",
+      "platformCode": "ZAKAZ",
+      "platformName": "ЗаказРФ",
+      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616623233",
+      "foundAt": "2026-11-25T16:29:04.131Z"
      }
     ]
    },
@@ -19758,7 +19881,7 @@ window.TENDER_DATA = {
      "C-BGK"
     ],
     "foundAt": "2026-11-25T16:07:56.698Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -19868,7 +19991,7 @@ window.TENDER_DATA = {
      "C-BEK"
     ],
     "foundAt": "2026-11-25T16:29:04.131Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gentender",
@@ -20876,7 +20999,7 @@ window.TENDER_DATA = {
      "H-TPLUS"
     ],
     "foundAt": "2026-11-25T16:07:56.698Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -20978,7 +21101,7 @@ window.TENDER_DATA = {
      "H-RIR"
     ],
     "foundAt": "2026-11-25T16:07:56.698Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -21033,7 +21156,7 @@ window.TENDER_DATA = {
      "H-TGK2"
     ],
     "foundAt": "2026-11-25T16:07:56.698Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -21785,6 +21908,101 @@ window.TENDER_DATA = {
     ]
    },
    {
+    "id": "32616617518",
+    "regNumber": "32616617518",
+    "externalId": "32616617518",
+    "title": "227179 Текущий ремонт основного и вспомогательного тепломеханического оборудования Уфимской ТЭЦ-3 филиала ООО «БГК»",
+    "customer": "ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ \"БАШКИРСКАЯ ГЕНЕРИРУЮЩАЯ КОМПАНИЯ\"",
+    "customerInn": "0277077282",
+    "customerCode": "0277077282",
+    "matchedOrgId": "C-BGK",
+    "matchedOrgName": "Башкирская генерирующая компания",
+    "platformCode": "ROS",
+    "platformName": "Росэлторг (ЕЭТП)",
+    "platformUrl": "https://interrao.roseltorg.ru/",
+    "source": "gentender",
+    "sourceName": "GenTender",
+    "law": "223",
+    "price": "38 011 759,87 ₽",
+    "priceNum": 38011759.87,
+    "published": "2026-11-24",
+    "deadline": "2026-12-10",
+    "updated": "2026-11-24",
+    "status": "Подача заявок",
+    "stage": "submission",
+    "phase": "archive",
+    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616617518",
+    "keywords": [
+     "Ремонт"
+    ],
+    "matchedKeywords": [
+     "Ремонт"
+    ],
+    "enterpriseIds": [
+     "C-BGK"
+    ],
+    "foundAt": "2026-11-25T16:29:04.131Z",
+    "lastSeen": "2026-11-27T11:04:59.247Z",
+    "sources": [
+     {
+      "source": "gentender",
+      "sourceName": "GenTender",
+      "platformCode": "ROS",
+      "platformName": "Росэлторг (ЕЭТП)",
+      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616617518",
+      "foundAt": "2026-11-25T16:29:04.131Z"
+     }
+    ]
+   },
+   {
+    "id": "32616613385",
+    "regNumber": "32616613385",
+    "externalId": "32616613385",
+    "title": "226972 выполнение работ: \"Ремонт насосного оборудования СП \"ТЭЦ-3\", \"ТЭЦ-4\" АО \"ТГК-11\"",
+    "customer": "АКЦИОНЕРНОЕ ОБЩЕСТВО \"ТЕРРИТОРИАЛЬНАЯ ГЕНЕРИРУЮЩАЯ  КОМПАНИЯ №11\"",
+    "customerInn": "5406323202",
+    "customerCode": "5406323202",
+    "matchedOrgId": "C-TGK11",
+    "matchedOrgName": "ТГК-11",
+    "platformCode": "ROS",
+    "platformName": "Росэлторг (ЕЭТП)",
+    "platformUrl": "https://interrao.roseltorg.ru/",
+    "source": "gentender",
+    "sourceName": "GenTender",
+    "law": "223",
+    "price": "116 676 491,78 ₽",
+    "priceNum": 116676491.78,
+    "published": "2026-11-24",
+    "deadline": "2026-12-10",
+    "updated": "2026-11-24",
+    "status": "Подача заявок",
+    "stage": "submission",
+    "phase": "archive",
+    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616613385",
+    "keywords": [
+     "Ремонт"
+    ],
+    "matchedKeywords": [
+     "Ремонт"
+    ],
+    "enterpriseIds": [
+     "C-TGK11",
+     "C-TGK1"
+    ],
+    "foundAt": "2026-11-25T16:29:04.131Z",
+    "lastSeen": "2026-11-27T11:04:59.247Z",
+    "sources": [
+     {
+      "source": "gentender",
+      "sourceName": "GenTender",
+      "platformCode": "ROS",
+      "platformName": "Росэлторг (ЕЭТП)",
+      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616613385",
+      "foundAt": "2026-11-25T16:29:04.131Z"
+     }
+    ]
+   },
+   {
     "id": "32616538075",
     "regNumber": "32616538075",
     "externalId": "32616538075",
@@ -22056,7 +22274,7 @@ window.TENDER_DATA = {
      "H-TPLUS"
     ],
     "foundAt": "2026-11-26T11:14:23.771Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gentender",
@@ -22260,6 +22478,53 @@ window.TENDER_DATA = {
       "platformCode": "SBER_B2B",
       "platformName": "Сбер Б2Б",
       "url": "https://sberb2b.ru/needs/34831419",
+      "foundAt": "2026-11-25T16:29:04.131Z"
+     }
+    ]
+   },
+   {
+    "id": "32616614185",
+    "regNumber": "32616614185",
+    "externalId": "32616614185",
+    "title": "Выполнение непредвиденных работ по ремонту трубопроводов теплосети, водопровода ЦОР на филиале ТЭЦ -11 в г. Усолье-Сибирское",
+    "customer": "ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ \"БАЙКАЛЬСКАЯ ЭНЕРГЕТИЧЕСКАЯ КОМПАНИЯ\"",
+    "customerInn": "3808229774",
+    "customerCode": "3808229774",
+    "matchedOrgId": "C-BEK",
+    "matchedOrgName": "Байкальская энергетическая компания",
+    "platformCode": "SBER",
+    "platformName": "Сбербанк-АСТ",
+    "platformUrl": "http://www.sberbank-ast.ru/",
+    "source": "gentender",
+    "sourceName": "GenTender",
+    "law": "223",
+    "price": "3 000 000 ₽",
+    "priceNum": 3000000,
+    "published": "2026-11-24",
+    "deadline": "2026-12-10",
+    "updated": "2026-11-24",
+    "status": "Подача заявок",
+    "stage": "submission",
+    "phase": "archive",
+    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616614185",
+    "keywords": [
+     "Ремонт"
+    ],
+    "matchedKeywords": [
+     "Ремонт"
+    ],
+    "enterpriseIds": [
+     "C-BEK"
+    ],
+    "foundAt": "2026-11-25T16:29:04.131Z",
+    "lastSeen": "2026-11-27T11:04:59.247Z",
+    "sources": [
+     {
+      "source": "gentender",
+      "sourceName": "GenTender",
+      "platformCode": "SBER",
+      "platformName": "Сбербанк-АСТ",
+      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616614185",
       "foundAt": "2026-11-25T16:29:04.131Z"
      }
     ]
@@ -22688,6 +22953,53 @@ window.TENDER_DATA = {
     ]
    },
    {
+    "id": "32616611997",
+    "regNumber": "32616611997",
+    "externalId": "32616611997",
+    "title": "Выполнение работ по ремонту основного котельного и вспомогательного тепломеханического оборудования, трубопроводов пиковой котельной ТЭЦ-1 АО «НТЭК», лот № 193/26",
+    "customer": "АКЦИОНЕРНОЕ ОБЩЕСТВО \"НОРИЛЬСКО-ТАЙМЫРСКАЯ ЭНЕРГЕТИЧЕСКАЯ КОМПАНИЯ\"",
+    "customerInn": "2457058356",
+    "customerCode": "2457058356",
+    "matchedOrgId": "H-NTEK",
+    "matchedOrgName": "НТЭК",
+    "platformCode": "TEK",
+    "platformName": "ТЭК-Торг",
+    "platformUrl": "http://www.tektorg.ru/",
+    "source": "gentender",
+    "sourceName": "GenTender",
+    "law": "223",
+    "price": "140 015 994,14 ₽",
+    "priceNum": 140015994.14,
+    "published": "2026-11-24",
+    "deadline": "2026-12-10",
+    "updated": "2026-11-24",
+    "status": "Подача заявок",
+    "stage": "submission",
+    "phase": "archive",
+    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616611997",
+    "keywords": [
+     "Ремонт"
+    ],
+    "matchedKeywords": [
+     "Ремонт"
+    ],
+    "enterpriseIds": [
+     "H-NTEK"
+    ],
+    "foundAt": "2026-11-25T16:29:04.131Z",
+    "lastSeen": "2026-11-27T11:04:59.247Z",
+    "sources": [
+     {
+      "source": "gentender",
+      "sourceName": "GenTender",
+      "platformCode": "TEK",
+      "platformName": "ТЭК-Торг",
+      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616611997",
+      "foundAt": "2026-11-25T16:29:04.131Z"
+     }
+    ]
+   },
+   {
     "id": "32616612251",
     "regNumber": "32616612251",
     "externalId": "32616612251",
@@ -23015,6 +23327,53 @@ window.TENDER_DATA = {
       "platformName": "ТЭК-Торг",
       "url": "https://www.tektorg.ru/market/procedures/20388728",
       "foundAt": "2026-11-25T16:29:04.131Z"
+     }
+    ]
+   },
+   {
+    "id": "FAB:fab-5600850",
+    "regNumber": "",
+    "externalId": "fab-5600850",
+    "title": "Проведение негосударственной экспертизы проектно-сметной документации (ПСД) и результатов инженерных изысканий по реконструкции объектов тепловых сетей и модернизации запорной и регулирующей арматуры в тепловых камерах и павильонах",
+    "customer": "ПАО \"ФОРВАРД ЭНЕРГО\"",
+    "customerInn": "7203162698",
+    "customerCode": "",
+    "matchedOrgId": "H-FORWARD",
+    "matchedOrgName": "Форвард Энерго",
+    "platformCode": "FAB",
+    "platformName": "Фабрикант",
+    "platformUrl": "https://www.fabrikant.ru/",
+    "source": "gentender",
+    "sourceName": "GenTender",
+    "law": "commercial",
+    "price": "",
+    "priceNum": 0,
+    "published": "2026-11-24",
+    "deadline": "2026-12-10",
+    "updated": "2026-11-24",
+    "status": "Приём заявок",
+    "stage": "submission",
+    "phase": "archive",
+    "url": "https://fabrikant.ru/v2/trades/procedure/view/N79DUZX6KEMcBcJz8jbsIA",
+    "keywords": [
+     "Модернизация"
+    ],
+    "matchedKeywords": [
+     "Модернизация"
+    ],
+    "enterpriseIds": [
+     "H-FORWARD"
+    ],
+    "foundAt": "2026-11-26T11:14:23.771Z",
+    "lastSeen": "2026-11-27T11:04:59.247Z",
+    "sources": [
+     {
+      "source": "gentender",
+      "sourceName": "GenTender",
+      "platformCode": "FAB",
+      "platformName": "Фабрикант",
+      "url": "https://fabrikant.ru/v2/trades/procedure/view/N79DUZX6KEMcBcJz8jbsIA",
+      "foundAt": "2026-11-26T11:14:23.771Z"
      }
     ]
    },
@@ -23445,7 +23804,7 @@ window.TENDER_DATA = {
      "C-BEK"
     ],
     "foundAt": "2026-11-24T05:40:17.341Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -23661,7 +24020,7 @@ window.TENDER_DATA = {
      "H-IRAO"
     ],
     "foundAt": "2026-11-24T05:40:17.341Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -24727,7 +25086,7 @@ window.TENDER_DATA = {
      "C-KAMCHAT"
     ],
     "foundAt": "2026-11-26T11:14:23.771Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gentender",
@@ -27832,6 +28191,53 @@ window.TENDER_DATA = {
     ]
    },
    {
+    "id": "32616602217",
+    "regNumber": "32616602217",
+    "externalId": "32616602217",
+    "title": "Выполнение работ по ремонту конструкций кровель на объектах ПТЭС АО «НТЭК», лот № 207/26",
+    "customer": "АКЦИОНЕРНОЕ ОБЩЕСТВО \"НОРИЛЬСКО-ТАЙМЫРСКАЯ ЭНЕРГЕТИЧЕСКАЯ КОМПАНИЯ\"",
+    "customerInn": "2457058356",
+    "customerCode": "2457058356",
+    "matchedOrgId": "H-NTEK",
+    "matchedOrgName": "НТЭК",
+    "platformCode": "TEK",
+    "platformName": "ТЭК-Торг",
+    "platformUrl": "http://www.tektorg.ru/",
+    "source": "gentender",
+    "sourceName": "GenTender",
+    "law": "223",
+    "price": "43 813 270,62 ₽",
+    "priceNum": 43813270.62,
+    "published": "2026-11-20",
+    "deadline": "2026-12-10",
+    "updated": "2026-11-20",
+    "status": "Подача заявок",
+    "stage": "submission",
+    "phase": "archive",
+    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616602217",
+    "keywords": [
+     "Ремонт"
+    ],
+    "matchedKeywords": [
+     "Ремонт"
+    ],
+    "enterpriseIds": [
+     "H-NTEK"
+    ],
+    "foundAt": "2026-11-25T16:29:04.131Z",
+    "lastSeen": "2026-11-27T11:04:59.247Z",
+    "sources": [
+     {
+      "source": "gentender",
+      "sourceName": "GenTender",
+      "platformCode": "TEK",
+      "platformName": "ТЭК-Торг",
+      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616602217",
+      "foundAt": "2026-11-25T16:29:04.131Z"
+     }
+    ]
+   },
+   {
     "id": "32616601339",
     "regNumber": "32616601339",
     "externalId": "32616601339",
@@ -29114,7 +29520,7 @@ window.TENDER_DATA = {
      "C-BEK"
     ],
     "foundAt": "2026-11-20T13:55:53.115Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "ЕИС / ГосПлан API",
@@ -29177,7 +29583,7 @@ window.TENDER_DATA = {
      "H-TAT"
     ],
     "foundAt": "2026-11-20T13:55:53.115Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "ЕИС / ГосПлан API",
@@ -29244,7 +29650,7 @@ window.TENDER_DATA = {
      "H-RIR"
     ],
     "foundAt": "2026-11-20T13:55:53.115Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "ЕИС / ГосПлан API",
@@ -29409,7 +29815,7 @@ window.TENDER_DATA = {
      "O-ROSSETINTTS"
     ],
     "foundAt": "2026-11-26T10:50:15.121Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -29459,7 +29865,7 @@ window.TENDER_DATA = {
      "H-RUSHYDRO"
     ],
     "foundAt": "2026-11-20T13:55:53.115Z",
-    "lastSeen": "2026-12-10T07:54:17.076Z",
+    "lastSeen": "2026-12-10T23:24:50.811Z",
     "sources": [
      {
       "source": "ЕИС / ГосПлан API",
@@ -29524,7 +29930,7 @@ window.TENDER_DATA = {
      "R-GIDROREMONT"
     ],
     "foundAt": "2026-11-24T17:04:59.116Z",
-    "lastSeen": "2026-12-10T07:54:17.076Z",
+    "lastSeen": "2026-12-10T23:24:50.811Z",
     "sources": [
      {
       "source": "rad-direct",
@@ -29575,7 +29981,7 @@ window.TENDER_DATA = {
      "H-FORWARD"
     ],
     "foundAt": "2026-11-20T13:55:53.115Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "ЕИС / ГосПлан API",
@@ -30925,7 +31331,7 @@ window.TENDER_DATA = {
      "H-TPLUS"
     ],
     "foundAt": "2026-11-20T13:55:53.115Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "ЕИС / ГосПлан API",
@@ -31044,7 +31450,7 @@ window.TENDER_DATA = {
      "H-TAT"
     ],
     "foundAt": "2026-11-20T13:55:53.115Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "ЕИС / ГосПлан API",
@@ -31107,7 +31513,7 @@ window.TENDER_DATA = {
      "H-TPLUS"
     ],
     "foundAt": "2026-11-20T13:55:53.115Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "ЕИС / ГосПлан API",
@@ -31170,7 +31576,7 @@ window.TENDER_DATA = {
      "H-RIR"
     ],
     "foundAt": "2026-11-20T13:55:53.115Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "ЕИС / ГосПлан API",
@@ -33155,7 +33561,7 @@ window.TENDER_DATA = {
      "H-TPLUS"
     ],
     "foundAt": "2026-12-03T08:10:28.690Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -33202,7 +33608,7 @@ window.TENDER_DATA = {
      "H-TPLUS"
     ],
     "foundAt": "2026-12-10T07:58:20.245Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -33823,7 +34229,7 @@ window.TENDER_DATA = {
      "H-TPLUS"
     ],
     "foundAt": "2026-11-26T11:14:23.771Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gentender",
@@ -34461,7 +34867,7 @@ window.TENDER_DATA = {
      "H-RIR"
     ],
     "foundAt": "2026-11-20T13:55:53.115Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "ЕИС / ГосПлан API",
@@ -34579,7 +34985,7 @@ window.TENDER_DATA = {
      "O-VNIIG"
     ],
     "foundAt": "2026-11-26T10:50:15.121Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -34637,7 +35043,7 @@ window.TENDER_DATA = {
      "C-BGK"
     ],
     "foundAt": "2026-11-20T13:55:53.115Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "ЕИС / ГосПлан API",
@@ -34759,7 +35165,7 @@ window.TENDER_DATA = {
      "H-TAT"
     ],
     "foundAt": "2026-11-20T16:53:47.655Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gentender",
@@ -35391,7 +35797,7 @@ window.TENDER_DATA = {
      "H-TPLUS"
     ],
     "foundAt": "2026-11-30T11:25:16.559Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -35438,7 +35844,7 @@ window.TENDER_DATA = {
      "H-TPLUS"
     ],
     "foundAt": "2026-11-30T11:25:16.559Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -35485,7 +35891,7 @@ window.TENDER_DATA = {
      "H-TPLUS"
     ],
     "foundAt": "2026-12-07T20:12:09.285Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gosplan",
@@ -35673,7 +36079,7 @@ window.TENDER_DATA = {
      "C-BEK"
     ],
     "foundAt": "2026-11-26T11:14:23.771Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gentender",
@@ -35830,7 +36236,7 @@ window.TENDER_DATA = {
      "H-TEKSPB"
     ],
     "foundAt": "2026-11-26T11:14:23.771Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gentender",
@@ -35885,7 +36291,7 @@ window.TENDER_DATA = {
      "H-TEKSPB"
     ],
     "foundAt": "2026-11-26T11:14:23.771Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gentender",
@@ -36034,7 +36440,7 @@ window.TENDER_DATA = {
      "C-TGK1"
     ],
     "foundAt": "2026-11-26T11:14:23.771Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
+    "lastSeen": "2026-12-10T23:28:53.654Z",
     "sources": [
      {
       "source": "gentender",
@@ -36149,608 +36555,6 @@ window.TENDER_DATA = {
       "platformName": "Bidzaar",
       "url": "https://bidzaar.com/app/process/01a1c898-b48d-7f78-937e-b13f4634d775",
       "foundAt": "2026-11-25T16:29:04.131Z"
-     }
-    ]
-   },
-   {
-    "id": "32616563376",
-    "regNumber": "32616563376",
-    "externalId": "32616563376",
-    "title": "Право заключения договоров на выполнение работ по ремонтам",
-    "customer": "АКЦИОНЕРНОЕ ОБЩЕСТВО \"ТАТЭНЕРГОСБЫТ\"",
-    "customerInn": "1657082308",
-    "customerCode": "1657082308",
-    "matchedOrgId": "H-TAT",
-    "matchedOrgName": "Татэнерго",
-    "platformCode": "EIS",
-    "platformName": "ЕИС",
-    "platformUrl": "",
-    "source": "gentender",
-    "sourceName": "GenTender",
-    "law": "223",
-    "price": "1 039 642,65 ₽",
-    "priceNum": 1039642.65,
-    "published": "2026-11-10",
-    "deadline": "2026-11-26",
-    "updated": "2026-11-10",
-    "status": "Подача заявок",
-    "stage": "submission",
-    "phase": "archive",
-    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616563376",
-    "keywords": [
-     "Ремонт"
-    ],
-    "matchedKeywords": [
-     "Ремонт"
-    ],
-    "enterpriseIds": [
-     "H-TAT"
-    ],
-    "foundAt": "2026-11-25T16:29:04.131Z",
-    "lastSeen": "2026-11-27T02:16:16.918Z",
-    "sources": [
-     {
-      "source": "gentender",
-      "sourceName": "GenTender",
-      "platformCode": "EIS",
-      "platformName": "ЕИС",
-      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616563376",
-      "foundAt": "2026-11-25T16:29:04.131Z"
-     }
-    ]
-   },
-   {
-    "id": "32616558416",
-    "regNumber": "32616558416",
-    "externalId": "32616558416",
-    "title": "ОКПД2 28.11.31.000 Поставка запасных частей к паровой турбине типа КТ-115-8,8/2 для нужд СП Артемовская ТЭЦ АО \"ДГК\", г. Артем (Лот № 12016157-РЕМ ПРОД-2027-ДГК)",
-    "customer": "АО «Дальневосточная генерирующая компания»",
-    "customerInn": "1434031363",
-    "customerCode": "1434031363",
-    "matchedOrgId": "C-DGK",
-    "matchedOrgName": "ДГК",
-    "platformCode": "EIS",
-    "platformName": "ЕИС",
-    "platformUrl": "https://zakupki.gov.ru/",
-    "source": "ЕИС / ГосПлан API",
-    "sourceName": "ГосПлан API",
-    "law": "223",
-    "price": "7375400 ₽",
-    "priceNum": 7375400,
-    "published": "2026-11-10",
-    "deadline": "2026-11-24",
-    "updated": "2026-11-19",
-    "status": "Подача заявок",
-    "stage": 1,
-    "phase": "archive",
-    "url": "https://www.roseltorg.ru/procedure/32616558416/1",
-    "keywords": [
-     "Турбина"
-    ],
-    "matchedKeywords": [
-     "Турбина"
-    ],
-    "enterpriseIds": [
-     "C-DGK"
-    ],
-    "foundAt": "2026-11-20T13:55:53.115Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
-    "sources": [
-     {
-      "source": "gentender",
-      "sourceName": "GenTender",
-      "platformCode": "ROS",
-      "platformName": "Росэлторг (ЕЭТП)",
-      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616558416",
-      "foundAt": "2026-11-20T15:12:44.741Z"
-     },
-     {
-      "source": "roseltorg",
-      "sourceName": "Росэлторг",
-      "platformCode": "ROS",
-      "platformName": "Росэлторг (ЕЭТП)",
-      "url": "https://www.roseltorg.ru/procedure/32616558416/1",
-      "foundAt": "2026-11-20T15:37:06.675Z"
-     },
-     {
-      "source": "ЕИС / ГосПлан API",
-      "sourceName": "ГосПлан API",
-      "platformCode": "EIS",
-      "platformName": "ЕИС",
-      "url": "https://zakupki.gov.ru/epz/order/extendedsearch/results.html?searchString=32616558416",
-      "foundAt": "2026-11-20T13:55:53.115Z"
-     },
-     {
-      "source": "gosplan",
-      "sourceName": "ГосПлан API",
-      "platformCode": "EIS",
-      "platformName": "ЕИС",
-      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616558416",
-      "foundAt": "2026-11-20T15:16:44.880Z"
-     }
-    ]
-   },
-   {
-    "id": "32616560215",
-    "regNumber": "32616560215",
-    "externalId": "32616560215",
-    "title": "Выполнение работ по капитальному ремонту паровой турбины Р-3,8-35/1,2 ст. №3 (4674785)",
-    "customer": "АО «РИР Энерго» (ранее ПАО «Квадра»)",
-    "customerInn": "6829012680",
-    "customerCode": "6829012680",
-    "matchedOrgId": "H-RIR",
-    "matchedOrgName": "РИР Энерго",
-    "platformCode": "EIS",
-    "platformName": "ЕИС",
-    "platformUrl": "https://zakupki.gov.ru/",
-    "source": "ЕИС / ГосПлан API",
-    "sourceName": "ГосПлан API",
-    "law": "223",
-    "price": "3149624.07 ₽",
-    "priceNum": 3149624.07,
-    "published": "2026-11-10",
-    "deadline": "2026-11-20",
-    "updated": "2026-11-10",
-    "status": "Работа комиссии",
-    "stage": 1,
-    "phase": "archive",
-    "url": "https://zakupki.gov.ru/epz/order/notice/notice223/signview/listModal.html?purchaseNoticeGuid=a9898519-4785-0004-0000-6af2d0342e2d&purchaseNoticeNumber=32616560215",
-    "keywords": [
-     "Ремонт",
-     "Турбина",
-     "Ремонт турбины"
-    ],
-    "matchedKeywords": [
-     "Ремонт",
-     "Турбина",
-     "Ремонт турбины"
-    ],
-    "enterpriseIds": [
-     "H-RIR"
-    ],
-    "foundAt": "2026-11-20T13:55:53.115Z",
-    "lastSeen": "2026-12-10T07:58:20.245Z",
-    "sources": [
-     {
-      "source": "ЕИС / ГосПлан API",
-      "sourceName": "ГосПлан API",
-      "platformCode": "EIS",
-      "platformName": "ЕИС",
-      "url": "https://zakupki.gov.ru/epz/order/extendedsearch/results.html?searchString=32616560215",
-      "foundAt": "2026-11-20T13:55:53.115Z"
-     },
-     {
-      "source": "gosplan",
-      "sourceName": "ГосПлан API",
-      "platformCode": "EIS",
-      "platformName": "ЕИС",
-      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616560215",
-      "foundAt": "2026-11-20T15:16:44.880Z"
-     },
-     {
-      "source": "ЕИС / HTML",
-      "sourceName": "ЕИС",
-      "platformCode": "EIS",
-      "platformName": "ЕИС",
-      "url": "https://zakupki.gov.ru/epz/order/notice/notice223/signview/listModal.html?purchaseNoticeGuid=a9898519-4785-0004-0000-6af2d0342e2d&purchaseNoticeNumber=32616560215",
-      "foundAt": "2026-11-20T15:53:22.879Z"
-     },
-     {
-      "source": "gentender",
-      "sourceName": "GenTender",
-      "platformCode": "B2B",
-      "platformName": "B2B-Center",
-      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616560215",
-      "foundAt": "2026-11-20T15:12:44.741Z"
-     }
-    ]
-   },
-   {
-    "id": "32616561036",
-    "regNumber": "32616561036",
-    "externalId": "32616561036",
-    "title": "Выполнение работ \"СМР. Модернизация ЦН-3 БНС. Сборка насоса» для нужд Сормовской ТЭЦ филиала «Нижегородский» ПАО \"Т Плюс\" (4675047)",
-    "customer": "ПАО «Т Плюс»",
-    "customerInn": "6315376946",
-    "customerCode": "6315376946",
-    "matchedOrgId": "H-TPLUS",
-    "matchedOrgName": "Т Плюс",
-    "platformCode": "EIS",
-    "platformName": "ЕИС",
-    "platformUrl": "https://zakupki.gov.ru/",
-    "source": "gosplan",
-    "sourceName": "ГосПлан API",
-    "law": "223",
-    "price": "1 900 000 ₽",
-    "priceNum": 1900000,
-    "published": "2026-11-10",
-    "deadline": "2026-11-17",
-    "updated": "2026-11-24",
-    "status": "Завершена",
-    "stage": 3,
-    "phase": "archive",
-    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616561036",
-    "keywords": [
-     "Модернизация"
-    ],
-    "matchedKeywords": [
-     "Модернизация"
-    ],
-    "enterpriseIds": [
-     "H-TPLUS"
-    ],
-    "foundAt": "2026-11-26T10:50:15.121Z",
-    "lastSeen": "2026-12-07T20:12:09.285Z",
-    "sources": [
-     {
-      "source": "gosplan",
-      "sourceName": "ГосПлан API",
-      "platformCode": "EIS",
-      "platformName": "ЕИС",
-      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616561036",
-      "foundAt": "2026-11-26T10:50:15.121Z"
-     },
-     {
-      "source": "gentender",
-      "sourceName": "GenTender",
-      "platformCode": "B2B",
-      "platformName": "B2B-Center",
-      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616561036",
-      "foundAt": "2026-11-26T11:14:23.771Z"
-     }
-    ]
-   },
-   {
-    "id": "TEK:20231059",
-    "regNumber": "",
-    "externalId": "20231059",
-    "title": "Выполнение комплекса работ для размещения газовой печи с выдвижным подом мод. ПГТ 56.110.55/10,5-ВП в осях 44-50/Ф-Ц 3-го пролёта БЗЦ ТАГ, цеха сварки газовых турбин (212), АО «Силовые машины»",
-    "customer": "АКЦИОНЕРНОЕ ОБЩЕСТВО \"СИЛОВЫЕ МАШИНЫ - ЗТЛ, ЛМЗ, ЭЛЕКТРОСИЛА, ЭНЕРГОМАШЭКСПОРТ\"",
-    "customerInn": "7702080289",
-    "customerCode": "",
-    "matchedOrgId": "O-ZTL",
-    "matchedOrgName": "Завод турбинных лопаток",
-    "platformCode": "TEK",
-    "platformName": "ТЭК-Торг",
-    "platformUrl": "https://www.tektorg.ru/",
-    "source": "tektorg-direct",
-    "sourceName": "ТЭК-Торг (прямой JSON)",
-    "law": "commercial",
-    "price": "",
-    "priceNum": 0,
-    "published": "2026-11-10",
-    "deadline": "2026-11-30",
-    "updated": "2026-11-10",
-    "status": "Приём заявок",
-    "stage": "Приём заявок",
-    "phase": "archive",
-    "url": "https://www.tektorg.ru/zakupki/procedures/20231059",
-    "keywords": [
-     "Турбина"
-    ],
-    "matchedKeywords": [
-     "Турбина"
-    ],
-    "enterpriseIds": [
-     "O-SILMASH",
-     "O-ZTL"
-    ],
-    "foundAt": "2026-11-20T15:36:45.567Z",
-    "lastSeen": "2026-11-25T07:16:01.108Z",
-    "sources": [
-     {
-      "source": "tektorg",
-      "sourceName": "ТЭК-Торг",
-      "platformCode": "TEK",
-      "platformName": "ТЭК-Торг",
-      "url": "https://www.tektorg.ru/zakupki/procedures/20231059",
-      "foundAt": "2026-11-20T15:36:45.567Z"
-     },
-     {
-      "source": "tektorg-direct",
-      "sourceName": "ТЭК-Торг (прямой JSON)",
-      "platformCode": "TEK",
-      "platformName": "ТЭК-Торг",
-      "url": "https://www.tektorg.ru/zakupki/procedures/20231059",
-      "foundAt": "2026-11-24T14:16:20.323Z"
-     }
-    ]
-   },
-   {
-    "id": "TEK:20246001",
-    "regNumber": "",
-    "externalId": "20246001",
-    "title": "Ремонт, поверка/калибровка эталонного оборудования и рабочих средств измерения для нужд филиала «Среднеуральская ГРЭС» ПАО «ЭЛ5-Энерго»",
-    "customer": "ПУБЛИЧНОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО \"ЭЛ5-ЭНЕРГО\"",
-    "customerInn": "6671156423",
-    "customerCode": "",
-    "matchedOrgId": "H-EL5",
-    "matchedOrgName": "ЭЛ5-Энерго",
-    "platformCode": "TEK",
-    "platformName": "ТЭК-Торг",
-    "platformUrl": "https://www.tektorg.ru/",
-    "source": "tektorg-direct",
-    "sourceName": "ТЭК-Торг (прямой JSON)",
-    "law": "commercial",
-    "price": "5 116 746,84 ₽",
-    "priceNum": 5116746.84,
-    "published": "2026-11-10",
-    "deadline": "2026-11-25",
-    "updated": "2026-11-10",
-    "status": "Приём заявок",
-    "stage": "Приём заявок",
-    "phase": "archive",
-    "url": "https://www.tektorg.ru/zakupki/procedures/20246001",
-    "keywords": [
-     "Ремонт"
-    ],
-    "matchedKeywords": [
-     "Ремонт"
-    ],
-    "enterpriseIds": [
-     "H-EL5"
-    ],
-    "foundAt": "2026-11-25T07:16:01.108Z",
-    "lastSeen": "2026-11-25T07:16:01.108Z",
-    "sources": [
-     {
-      "source": "tektorg-direct",
-      "sourceName": "ТЭК-Торг (прямой JSON)",
-      "platformCode": "TEK",
-      "platformName": "ТЭК-Торг",
-      "url": "https://www.tektorg.ru/zakupki/procedures/20246001",
-      "foundAt": "2026-11-25T07:16:01.108Z"
-     }
-    ]
-   },
-   {
-    "id": "TEK:20240455",
-    "regNumber": "",
-    "externalId": "20240455",
-    "title": "Выполнение работу по ремонту электрооборудования и устройств КИПиА на объектах ТЭЦ-1, ТЭЦ-2, ТЭЦ-3, ПТВС, УВВС, ПТЭС АО НТЭК, лот 169/26",
-    "customer": "АКЦИОНЕРНОЕ ОБЩЕСТВО \"НОРИЛЬСКО-ТАЙМЫРСКАЯ ЭНЕРГЕТИЧЕСКАЯ КОМПАНИЯ\"",
-    "customerInn": "2457058356",
-    "customerCode": "",
-    "matchedOrgId": "H-NTEK",
-    "matchedOrgName": "НТЭК",
-    "platformCode": "TEK",
-    "platformName": "ТЭК-Торг",
-    "platformUrl": "https://www.tektorg.ru/",
-    "source": "tektorg-direct",
-    "sourceName": "ТЭК-Торг (прямой JSON)",
-    "law": "commercial",
-    "price": "55 555 597,97 ₽",
-    "priceNum": 55555597.97,
-    "published": "2026-11-10",
-    "deadline": "2026-11-25",
-    "updated": "2026-11-10",
-    "status": "Приём заявок",
-    "stage": "Приём заявок",
-    "phase": "archive",
-    "url": "https://www.tektorg.ru/zakupki/procedures/20240455",
-    "keywords": [
-     "Ремонт"
-    ],
-    "matchedKeywords": [
-     "Ремонт"
-    ],
-    "enterpriseIds": [
-     "H-NTEK"
-    ],
-    "foundAt": "2026-11-25T07:16:01.108Z",
-    "lastSeen": "2026-11-25T07:16:01.108Z",
-    "sources": [
-     {
-      "source": "tektorg-direct",
-      "sourceName": "ТЭК-Торг (прямой JSON)",
-      "platformCode": "TEK",
-      "platformName": "ТЭК-Торг",
-      "url": "https://www.tektorg.ru/zakupki/procedures/20240455",
-      "foundAt": "2026-11-25T07:16:01.108Z"
-     }
-    ]
-   },
-   {
-    "id": "TEK:20242984",
-    "regNumber": "",
-    "externalId": "20242984",
-    "title": "Запасные части к турбине К-210-130 для нужд филиала Смоленская ГРЭС ПАО «Юнипро»",
-    "customer": "ПУБЛИЧНОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО \"ЮНИПРО\"",
-    "customerInn": "8602067092",
-    "customerCode": "",
-    "matchedOrgId": "H-UNIPRO",
-    "matchedOrgName": "Юнипро",
-    "platformCode": "TEK",
-    "platformName": "ТЭК-Торг",
-    "platformUrl": "https://www.tektorg.ru/",
-    "source": "tektorg-direct",
-    "sourceName": "ТЭК-Торг (прямой JSON)",
-    "law": "commercial",
-    "price": "",
-    "priceNum": 0,
-    "published": "2026-11-10",
-    "deadline": "2026-11-20",
-    "updated": "2026-11-10",
-    "status": "Архив",
-    "stage": "Архив",
-    "phase": "archive",
-    "url": "https://www.tektorg.ru/zakupki/procedures/20242984",
-    "keywords": [
-     "Турбина"
-    ],
-    "matchedKeywords": [
-     "Турбина"
-    ],
-    "enterpriseIds": [
-     "H-UNIPRO"
-    ],
-    "foundAt": "2026-11-20T15:36:45.567Z",
-    "lastSeen": "2026-11-25T07:16:01.108Z",
-    "sources": [
-     {
-      "source": "tektorg",
-      "sourceName": "ТЭК-Торг",
-      "platformCode": "TEK",
-      "platformName": "ТЭК-Торг",
-      "url": "https://www.tektorg.ru/zakupki/procedures/20242984",
-      "foundAt": "2026-11-20T15:36:45.567Z"
-     },
-     {
-      "source": "tektorg-direct",
-      "sourceName": "ТЭК-Торг (прямой JSON)",
-      "platformCode": "TEK",
-      "platformName": "ТЭК-Торг",
-      "url": "https://www.tektorg.ru/zakupki/procedures/20242984",
-      "foundAt": "2026-11-24T14:16:20.323Z"
-     }
-    ]
-   },
-   {
-    "id": "32616558489",
-    "regNumber": "32616558489",
-    "externalId": "32616558489",
-    "title": "Выполнение работ по ремонту помещений в здании химводоочистки №2, ремонт помещений в защитных сооружениях, помещений главного корпуса на филиале ТЭЦ -11 в г. Усолье-Сибирское",
-    "customer": "ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ \"БАЙКАЛЬСКАЯ ЭНЕРГЕТИЧЕСКАЯ КОМПАНИЯ\"",
-    "customerInn": "3808229774",
-    "customerCode": "3808229774",
-    "matchedOrgId": "C-BEK",
-    "matchedOrgName": "Байкальская энергетическая компания",
-    "platformCode": "SBER",
-    "platformName": "Сбербанк-АСТ",
-    "platformUrl": "http://www.sberbank-ast.ru/",
-    "source": "gentender",
-    "sourceName": "GenTender",
-    "law": "223",
-    "price": "1 596 311 ₽",
-    "priceNum": 1596311,
-    "published": "2026-11-10",
-    "deadline": "2026-11-18",
-    "updated": "2026-11-10",
-    "status": "Работа комиссии",
-    "stage": "evaluation",
-    "phase": "archive",
-    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616558489",
-    "keywords": [
-     "Ремонт"
-    ],
-    "matchedKeywords": [
-     "Ремонт"
-    ],
-    "enterpriseIds": [
-     "C-BEK"
-    ],
-    "foundAt": "2026-11-26T00:54:55.957Z",
-    "lastSeen": "2026-11-27T11:04:59.247Z",
-    "sources": [
-     {
-      "source": "gentender",
-      "sourceName": "GenTender",
-      "platformCode": "SBER",
-      "platformName": "Сбербанк-АСТ",
-      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616558489",
-      "foundAt": "2026-11-26T00:54:55.957Z"
-     }
-    ]
-   },
-   {
-    "id": "TEK:tt-958249",
-    "regNumber": "",
-    "externalId": "tt-958249",
-    "title": "Выполнение работ по ремонту кровли бассейна в ДОЛ \"Чайка\"",
-    "customer": "Филиал Публичного акционерного общества \"Акционерная нефтяная Компания \"Башнефть\" \"Башнефть-Сервис\" в городе Уфе",
-    "customerInn": "0274051582",
-    "customerCode": "0274051582",
-    "matchedOrgId": "H-OIL-BN",
-    "matchedOrgName": "Башнефть",
-    "platformCode": "TEK",
-    "platformName": "ТЭК-Торг",
-    "platformUrl": "https://www.tektorg.ru/",
-    "source": "gentender",
-    "sourceName": "GenTender",
-    "law": "commercial",
-    "price": "4 301 720,88 ₽",
-    "priceNum": 4301720.88,
-    "published": "2026-11-10",
-    "deadline": "2026-11-30",
-    "updated": "2026-11-10",
-    "status": "Приём заявок",
-    "stage": "submission",
-    "phase": "archive",
-    "url": "https://www.tektorg.ru/market/procedures/20235286",
-    "keywords": [
-     "Ремонт"
-    ],
-    "matchedKeywords": [
-     "Ремонт"
-    ],
-    "enterpriseIds": [
-     "H-OIL-BN"
-    ],
-    "foundAt": "2026-11-25T16:29:04.131Z",
-    "lastSeen": "2026-11-27T11:04:59.247Z",
-    "sources": [
-     {
-      "source": "gentender",
-      "sourceName": "GenTender",
-      "platformCode": "TEK",
-      "platformName": "ТЭК-Торг",
-      "url": "https://www.tektorg.ru/market/procedures/20235286",
-      "foundAt": "2026-11-25T16:29:04.131Z"
-     }
-    ]
-   },
-   {
-    "id": "32616562439",
-    "regNumber": "32616562439",
-    "externalId": "32616562439",
-    "title": "Выполнение строительно-монтажных работ по мероприятию: «Модернизация тепловой сети Тк.58-2 от ТК до УТ-1, от УТ1 до УТ14 с вводами на дома 3, 3б ул. Луначарского (ТК-58-2)» для нужд филиала «Владимирский» ПАО «Т Плюс» (4675619)",
-    "customer": "ПУБЛИЧНОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО \"Т ПЛЮС\"",
-    "customerInn": "6315376946",
-    "customerCode": "6315376946",
-    "matchedOrgId": "H-TPLUS",
-    "matchedOrgName": "Т Плюс",
-    "platformCode": "B2B",
-    "platformName": "B2B-Center",
-    "platformUrl": "https://www.b2b-center.ru/",
-    "source": "gentender",
-    "sourceName": "GenTender",
-    "law": "223",
-    "price": "28 023 328,58 ₽",
-    "priceNum": 28023328.58,
-    "published": "2026-11-10",
-    "deadline": "2026-11-18",
-    "updated": "2026-11-10",
-    "status": "Работа комиссии",
-    "stage": "evaluation",
-    "phase": "archive",
-    "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616562439",
-    "keywords": [
-     "Модернизация"
-    ],
-    "matchedKeywords": [
-     "Модернизация"
-    ],
-    "enterpriseIds": [
-     "H-TPLUS"
-    ],
-    "foundAt": "2026-11-26T11:14:23.771Z",
-    "lastSeen": "2026-12-07T20:12:09.285Z",
-    "sources": [
-     {
-      "source": "gentender",
-      "sourceName": "GenTender",
-      "platformCode": "B2B",
-      "platformName": "B2B-Center",
-      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616562439",
-      "foundAt": "2026-11-26T11:14:23.771Z"
-     },
-     {
-      "source": "gosplan",
-      "sourceName": "ГосПлан API",
-      "platformCode": "EIS",
-      "platformName": "ЕИС",
-      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616562439",
-      "foundAt": "2026-12-02T03:29:07.022Z"
      }
     ]
    },
@@ -37910,40 +37714,40 @@ window.TENDER_DATA = {
   ]
  },
  "status": {
-  "lastRun": "2026-12-10T07:48:00.783Z",
+  "lastRun": "2026-12-10T23:18:36.921Z",
   "mode": "live",
-  "total": 582,
-  "unique": 205,
+  "total": 580,
+  "unique": 200,
   "sourceMix": {
-   "gosplan": 177,
-   "gentender": 302,
+   "gosplan": 185,
+   "gentender": 298,
    "fabrikant-direct": 10,
-   "tektorg-direct": 32,
+   "tektorg-direct": 28,
    "etpgpb-direct": 20,
    "rad-direct": 3,
    "roseltorg-direct": 21,
-   "ЕИС / ГосПлан API": 10,
+   "ЕИС / ГосПлан API": 8,
    "ЕИС zakupki.gov.ru": 1,
    "zakazrf-direct": 1,
    "ЕИС / HTML": 2,
    "roseltorg": 3
   },
-  "directFirstPct": 14.9,
-  "directCoveragePct": 14.9,
-  "recordsPer100Requests": 227.8,
-  "matchedOrg": 582,
-  "active": 99,
-  "archive": 483,
+  "directFirstPct": 14.3,
+  "directCoveragePct": 14.3,
+  "recordsPer100Requests": 222.2,
+  "matchedOrg": 580,
+  "active": 58,
+  "archive": 522,
   "bySource": {
-   "EIS": 196,
+   "EIS": 201,
    "RAD": 43,
-   "ROS": 61,
-   "SBER": 61,
-   "TEK": 99,
-   "B2B": 16,
+   "SBER": 60,
+   "TEK": 94,
    "FAB": 11,
+   "ROS": 61,
    "SBER_B2B": 21,
    "GPB": 52,
+   "B2B": 15,
    "ZAKAZ": 20,
    "PORTAL_POST": 1,
    "BIDZAAR": 1
@@ -38059,7 +37863,7 @@ window.TENDER_DATA = {
     "available": true,
     "requests": 15,
     "okRequests": 15,
-    "records": 112,
+    "records": 111,
     "errors": 0,
     "errorItems": []
    },
@@ -38137,9 +37941,9 @@ window.TENDER_DATA = {
     "name": "gosplan",
     "available": true,
     "requests": 40,
-    "okRequests": 37,
-    "records": 93,
-    "errors": 3,
+    "okRequests": 33,
+    "records": 89,
+    "errors": 7,
     "errorItems": [
      {
       "source": "gosplan",
@@ -38148,12 +37952,32 @@ window.TENDER_DATA = {
      },
      {
       "source": "gosplan",
-      "query": "вставка (44, завершённые 30д)",
+      "query": "вставка (44, действующие)",
       "error": "HTTP 429"
      },
      {
       "source": "gosplan",
-      "query": "модернизация (44, завершённые 30д)",
+      "query": "модернизация (223, завершённые 30д)",
+      "error": "HTTP 429"
+     },
+     {
+      "source": "gosplan",
+      "query": "напыление (223, завершённые 30д)",
+      "error": "HTTP 429"
+     },
+     {
+      "source": "gosplan",
+      "query": "турбина (223, архив стр.2)",
+      "error": "HTTP 429"
+     },
+     {
+      "source": "gosplan",
+      "query": "уплотнение (44, завершённые 30д)",
+      "error": "HTTP 429"
+     },
+     {
+      "source": "gosplan",
+      "query": "уплотнение (223, архив стр.2)",
       "error": "HTTP 429"
      }
     ]
@@ -38229,16 +38053,16 @@ window.TENDER_DATA = {
     ]
    }
   ],
-  "errors": 38,
+  "errors": 42,
   "probeErrors": 12,
   "probeOk": 4,
   "droppedNoKeyword": 0,
   "titlesSuspicious": 0,
-  "localArchived": 22,
-  "newCount": 62,
-  "corroborated": 106,
-  "corroboratedPct": 18,
-  "relevantPerRequest": 2.28,
+  "localArchived": 47,
+  "newCount": 29,
+  "corroborated": 100,
+  "corroboratedPct": 17,
+  "relevantPerRequest": 2.22,
   "deepArchive": false,
   "incrementalFrom": "",
   "budget": {
