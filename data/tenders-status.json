@@ -1,8 +1,8 @@
 {
-  "lastRun": "2026-12-10T23:18:36.921Z",
+  "lastRun": "2026-12-11T08:13:18.160Z",
   "mode": "live",
   "total": 580,
-  "unique": 200,
+  "unique": 111,
   "sourceMix": {
     "gosplan": 185,
     "gentender": 298,
@@ -19,10 +19,10 @@
   },
   "directFirstPct": 14.3,
   "directCoveragePct": 14.3,
-  "recordsPer100Requests": 222.2,
+  "recordsPer100Requests": 201.8,
   "matchedOrg": 580,
-  "active": 58,
-  "archive": 522,
+  "active": 47,
+  "archive": 533,
   "bySource": {
     "EIS": 201,
     "RAD": 43,
@@ -224,11 +224,11 @@
     },
     {
       "name": "gosplan",
-      "available": true,
-      "requests": 40,
-      "okRequests": 33,
-      "records": 89,
-      "errors": 7,
+      "available": false,
+      "requests": 5,
+      "okRequests": 0,
+      "records": 0,
+      "errors": 5,
       "errorItems": [
         {
           "source": "gosplan",
@@ -242,27 +242,17 @@
         },
         {
           "source": "gosplan",
-          "query": "модернизация (223, завершённые 30д)",
+          "query": "вставка (223, завершённые 30д)",
           "error": "HTTP 429"
         },
         {
           "source": "gosplan",
-          "query": "напыление (223, завершённые 30д)",
+          "query": "вставка (44, завершённые 30д)",
           "error": "HTTP 429"
         },
         {
           "source": "gosplan",
-          "query": "турбина (223, архив стр.2)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "уплотнение (44, завершённые 30д)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "уплотнение (223, архив стр.2)",
+          "query": "вставка (223, архив стр.2)",
           "error": "HTTP 429"
         }
       ]
@@ -338,22 +328,22 @@
       ]
     }
   ],
-  "errors": 42,
+  "errors": 40,
   "probeErrors": 12,
   "probeOk": 4,
   "droppedNoKeyword": 0,
   "titlesSuspicious": 0,
-  "localArchived": 47,
+  "localArchived": 58,
   "newCount": 29,
   "corroborated": 100,
   "corroboratedPct": 17,
-  "relevantPerRequest": 2.22,
+  "relevantPerRequest": 2.02,
   "deepArchive": false,
   "incrementalFrom": "",
   "budget": {
     "gosplan": {
       "limit": 60,
-      "used": 40,
+      "used": 5,
       "exhausted": false
     },
     "gentender": {
