@@ -2447,7 +2447,7 @@ window.KZ_TENDER_DATA = {
   }
  ],
  "tenders": {
-  "updated": "2026-12-12T18:46:38.961Z",
+  "updated": "2026-12-13T18:14:36.605Z",
   "count": 86,
   "records": [
    {
@@ -2528,7 +2528,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T13:15:23.707Z",
-    "lastSeen": "2026-12-12T18:46:38.961Z",
+    "lastSeen": "2026-12-13T18:14:36.605Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -2573,7 +2573,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T13:15:23.729Z",
-    "lastSeen": "2026-12-12T18:46:38.961Z",
+    "lastSeen": "2026-12-13T18:14:36.605Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -2618,7 +2618,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T13:15:23.748Z",
-    "lastSeen": "2026-12-12T18:46:38.961Z",
+    "lastSeen": "2026-12-13T18:14:36.605Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -2710,7 +2710,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T19:43:16.784Z",
-    "lastSeen": "2026-12-12T18:46:38.961Z",
+    "lastSeen": "2026-12-13T18:14:36.605Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -2755,7 +2755,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T19:43:16.797Z",
-    "lastSeen": "2026-12-12T18:46:38.961Z",
+    "lastSeen": "2026-12-13T18:14:36.605Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -2800,7 +2800,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T19:43:16.798Z",
-    "lastSeen": "2026-12-12T18:46:38.961Z",
+    "lastSeen": "2026-12-13T18:14:36.605Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -2845,7 +2845,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T19:43:16.798Z",
-    "lastSeen": "2026-12-12T18:46:38.961Z",
+    "lastSeen": "2026-12-13T18:14:36.605Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -2890,7 +2890,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T19:43:16.799Z",
-    "lastSeen": "2026-12-12T18:46:38.961Z",
+    "lastSeen": "2026-12-13T18:14:36.605Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -2935,7 +2935,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T19:43:16.802Z",
-    "lastSeen": "2026-12-12T18:46:38.961Z",
+    "lastSeen": "2026-12-13T18:14:36.605Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -2980,7 +2980,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T19:43:16.803Z",
-    "lastSeen": "2026-12-12T18:46:38.961Z",
+    "lastSeen": "2026-12-13T18:14:36.605Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -3025,7 +3025,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T19:43:16.803Z",
-    "lastSeen": "2026-12-12T18:46:38.961Z",
+    "lastSeen": "2026-12-13T18:14:36.605Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -3070,7 +3070,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T19:43:17.793Z",
-    "lastSeen": "2026-12-12T18:46:38.961Z",
+    "lastSeen": "2026-12-13T18:14:36.605Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -3115,7 +3115,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T19:43:17.793Z",
-    "lastSeen": "2026-12-12T18:46:38.961Z",
+    "lastSeen": "2026-12-13T18:14:36.605Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -3160,7 +3160,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T19:43:17.794Z",
-    "lastSeen": "2026-12-12T18:46:38.961Z",
+    "lastSeen": "2026-12-13T18:14:36.605Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -3205,7 +3205,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T19:43:17.794Z",
-    "lastSeen": "2026-12-12T18:46:38.961Z",
+    "lastSeen": "2026-12-13T18:14:36.605Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -3250,7 +3250,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T19:43:17.795Z",
-    "lastSeen": "2026-12-12T18:46:38.961Z",
+    "lastSeen": "2026-12-13T18:14:36.605Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -3295,7 +3295,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T19:43:22.845Z",
-    "lastSeen": "2026-12-12T18:46:38.961Z",
+    "lastSeen": "2026-12-13T18:14:36.605Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -4338,7 +4338,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-10T03:51:59.126Z",
-    "lastSeen": "2026-12-12T18:46:38.961Z",
+    "lastSeen": "2026-12-13T18:14:36.605Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -4385,7 +4385,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-10T03:51:59.127Z",
-    "lastSeen": "2026-12-12T18:46:38.961Z",
+    "lastSeen": "2026-12-13T18:14:36.605Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -4432,7 +4432,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-10T03:51:59.129Z",
-    "lastSeen": "2026-12-12T18:46:38.961Z",
+    "lastSeen": "2026-12-13T18:14:36.605Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -4477,7 +4477,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-10T03:51:59.132Z",
-    "lastSeen": "2026-12-12T18:46:38.961Z",
+    "lastSeen": "2026-12-13T18:14:36.605Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -4524,7 +4524,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-10T03:51:59.133Z",
-    "lastSeen": "2026-12-12T18:46:38.961Z",
+    "lastSeen": "2026-12-13T18:14:36.605Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -4569,7 +4569,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-10T03:51:59.137Z",
-    "lastSeen": "2026-12-12T18:46:38.961Z",
+    "lastSeen": "2026-12-13T18:14:36.605Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -4614,7 +4614,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-10T03:51:59.137Z",
-    "lastSeen": "2026-12-12T18:46:38.961Z",
+    "lastSeen": "2026-12-13T18:14:36.605Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -4659,7 +4659,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-10T03:51:59.138Z",
-    "lastSeen": "2026-12-12T18:46:38.961Z",
+    "lastSeen": "2026-12-13T18:14:36.605Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -4704,7 +4704,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-10T03:51:59.139Z",
-    "lastSeen": "2026-12-12T18:46:38.961Z",
+    "lastSeen": "2026-12-13T18:14:36.605Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -4749,7 +4749,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-10T03:51:59.140Z",
-    "lastSeen": "2026-12-12T18:46:38.961Z",
+    "lastSeen": "2026-12-13T18:14:36.605Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -4794,7 +4794,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-10T03:51:59.143Z",
-    "lastSeen": "2026-12-12T18:46:38.961Z",
+    "lastSeen": "2026-12-13T18:14:36.605Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -4839,7 +4839,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-10T03:52:00.128Z",
-    "lastSeen": "2026-12-12T18:46:38.961Z",
+    "lastSeen": "2026-12-13T18:14:36.605Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -4884,7 +4884,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-10T03:52:00.129Z",
-    "lastSeen": "2026-12-12T18:46:38.961Z",
+    "lastSeen": "2026-12-13T18:14:36.605Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -5861,7 +5861,7 @@ window.KZ_TENDER_DATA = {
      "C-QAMQOR"
     ],
     "foundAt": "2026-12-11T19:58:17.037Z",
-    "lastSeen": "2026-12-12T18:46:38.961Z",
+    "lastSeen": "2026-12-13T18:14:36.605Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -5906,7 +5906,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-11T19:58:17.038Z",
-    "lastSeen": "2026-12-12T18:46:38.961Z",
+    "lastSeen": "2026-12-13T18:14:36.605Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -5951,7 +5951,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-11T19:58:17.038Z",
-    "lastSeen": "2026-12-12T18:46:38.961Z",
+    "lastSeen": "2026-12-13T18:14:36.605Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -5996,7 +5996,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-11T19:58:17.039Z",
-    "lastSeen": "2026-12-12T18:46:38.961Z",
+    "lastSeen": "2026-12-13T18:14:36.605Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -6043,7 +6043,7 @@ window.KZ_TENDER_DATA = {
      "C-QAMQOR"
     ],
     "foundAt": "2026-12-11T19:58:17.040Z",
-    "lastSeen": "2026-12-12T18:46:38.961Z",
+    "lastSeen": "2026-12-13T18:14:36.605Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -6088,7 +6088,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-11T19:58:24.129Z",
-    "lastSeen": "2026-12-12T18:46:38.961Z",
+    "lastSeen": "2026-12-13T18:14:36.605Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -6133,7 +6133,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-11T19:58:30.290Z",
-    "lastSeen": "2026-12-12T18:46:38.961Z",
+    "lastSeen": "2026-12-13T18:14:36.605Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -6178,7 +6178,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-11T19:58:34.264Z",
-    "lastSeen": "2026-12-12T18:46:38.961Z",
+    "lastSeen": "2026-12-13T18:14:36.605Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -6225,7 +6225,7 @@ window.KZ_TENDER_DATA = {
      "C-ARS"
     ],
     "foundAt": "2026-12-11T19:58:35.715Z",
-    "lastSeen": "2026-12-12T18:46:38.961Z",
+    "lastSeen": "2026-12-13T18:14:36.605Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -6272,7 +6272,7 @@ window.KZ_TENDER_DATA = {
      "C-QAMQOR"
     ],
     "foundAt": "2026-12-11T19:58:35.715Z",
-    "lastSeen": "2026-12-12T18:46:38.961Z",
+    "lastSeen": "2026-12-13T18:14:36.605Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -6317,7 +6317,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-11T19:58:35.716Z",
-    "lastSeen": "2026-12-12T18:46:38.961Z",
+    "lastSeen": "2026-12-13T18:14:36.605Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -6364,7 +6364,7 @@ window.KZ_TENDER_DATA = {
      "C-QAMQOR"
     ],
     "foundAt": "2026-12-11T19:58:35.717Z",
-    "lastSeen": "2026-12-12T18:46:38.961Z",
+    "lastSeen": "2026-12-13T18:14:36.605Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -6379,7 +6379,7 @@ window.KZ_TENDER_DATA = {
   ]
  },
  "status": {
-  "lastRun": "2026-12-12T18:46:38.961Z",
+  "lastRun": "2026-12-13T18:14:36.605Z",
   "mode": "live",
   "total": 86,
   "unique": 86,
@@ -6395,7 +6395,7 @@ window.KZ_TENDER_DATA = {
     "status": "ok",
     "requests": 24,
     "found": 463,
-    "taken": 49,
+    "taken": 48,
     "error": "",
     "log": 24
    },
