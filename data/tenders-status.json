@@ -1,41 +1,37 @@
 {
-  "lastRun": "2026-12-11T08:13:18.160Z",
+  "lastRun": "2026-12-15T02:25:45.779Z",
   "mode": "live",
-  "total": 580,
+  "total": 533,
   "unique": 111,
   "sourceMix": {
-    "gosplan": 185,
-    "gentender": 298,
-    "fabrikant-direct": 10,
-    "tektorg-direct": 28,
-    "etpgpb-direct": 20,
+    "gosplan": 181,
+    "gentender": 268,
+    "fabrikant-direct": 8,
+    "tektorg-direct": 24,
+    "etpgpb-direct": 19,
     "rad-direct": 3,
-    "roseltorg-direct": 21,
-    "ЕИС / ГосПлан API": 8,
-    "ЕИС zakupki.gov.ru": 1,
-    "zakazrf-direct": 1,
-    "ЕИС / HTML": 2,
+    "roseltorg-direct": 20,
+    "ЕИС / ГосПлан API": 7,
     "roseltorg": 3
   },
-  "directFirstPct": 14.3,
-  "directCoveragePct": 14.3,
-  "recordsPer100Requests": 201.8,
-  "matchedOrg": 580,
-  "active": 47,
-  "archive": 533,
+  "directFirstPct": 13.9,
+  "directCoveragePct": 13.9,
+  "recordsPer100Requests": 194.7,
+  "matchedOrg": 533,
+  "active": 42,
+  "archive": 491,
   "bySource": {
-    "EIS": 201,
-    "RAD": 43,
-    "SBER": 60,
-    "TEK": 94,
-    "FAB": 11,
-    "ROS": 61,
-    "SBER_B2B": 21,
-    "GPB": 52,
-    "B2B": 15,
-    "ZAKAZ": 20,
-    "PORTAL_POST": 1,
-    "BIDZAAR": 1
+    "EIS": 193,
+    "SBER": 52,
+    "FAB": 9,
+    "TEK": 84,
+    "RAD": 39,
+    "ROS": 58,
+    "SBER_B2B": 19,
+    "GPB": 46,
+    "B2B": 14,
+    "ZAKAZ": 18,
+    "PORTAL_POST": 1
   },
   "sources": [
     {
@@ -224,20 +220,15 @@
     },
     {
       "name": "gosplan",
-      "available": false,
-      "requests": 5,
-      "okRequests": 0,
+      "available": true,
+      "requests": 7,
+      "okRequests": 1,
       "records": 0,
-      "errors": 5,
+      "errors": 6,
       "errorItems": [
         {
           "source": "gosplan",
           "query": "вставка (223, действующие)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "вставка (44, действующие)",
           "error": "HTTP 429"
         },
         {
@@ -253,6 +244,16 @@
         {
           "source": "gosplan",
           "query": "вставка (223, архив стр.2)",
+          "error": "HTTP 429"
+        },
+        {
+          "source": "gosplan",
+          "query": "лопатка (223, действующие)",
+          "error": "HTTP 429"
+        },
+        {
+          "source": "gosplan",
+          "query": "лопатка (44, действующие)",
           "error": "HTTP 429"
         }
       ]
@@ -328,22 +329,22 @@
       ]
     }
   ],
-  "errors": 40,
+  "errors": 41,
   "probeErrors": 12,
   "probeOk": 4,
   "droppedNoKeyword": 0,
   "titlesSuspicious": 0,
-  "localArchived": 58,
-  "newCount": 29,
-  "corroborated": 100,
-  "corroboratedPct": 17,
-  "relevantPerRequest": 2.02,
+  "localArchived": 29,
+  "newCount": 42,
+  "corroborated": 87,
+  "corroboratedPct": 16,
+  "relevantPerRequest": 1.95,
   "deepArchive": false,
   "incrementalFrom": "",
   "budget": {
     "gosplan": {
       "limit": 60,
-      "used": 5,
+      "used": 7,
       "exhausted": false
     },
     "gentender": {
