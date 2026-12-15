@@ -2447,8 +2447,8 @@ window.KZ_TENDER_DATA = {
   }
  ],
  "tenders": {
-  "updated": "2026-12-14T19:53:47.648Z",
-  "count": 90,
+  "updated": "2026-12-15T23:40:50.018Z",
+  "count": 96,
   "records": [
    {
     "id": "MP:272675",
@@ -2528,7 +2528,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T13:15:23.707Z",
-    "lastSeen": "2026-12-14T19:53:47.648Z",
+    "lastSeen": "2026-12-15T23:40:50.017Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -2573,7 +2573,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T13:15:23.729Z",
-    "lastSeen": "2026-12-14T19:53:47.648Z",
+    "lastSeen": "2026-12-15T23:40:50.017Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -2618,7 +2618,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T13:15:23.748Z",
-    "lastSeen": "2026-12-14T19:53:47.648Z",
+    "lastSeen": "2026-12-15T23:40:50.017Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -2710,7 +2710,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T19:43:16.784Z",
-    "lastSeen": "2026-12-14T19:53:47.647Z",
+    "lastSeen": "2026-12-15T23:40:50.017Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -2755,7 +2755,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T19:43:16.797Z",
-    "lastSeen": "2026-12-14T19:53:47.648Z",
+    "lastSeen": "2026-12-15T23:40:50.017Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -2800,7 +2800,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T19:43:16.798Z",
-    "lastSeen": "2026-12-14T19:53:47.648Z",
+    "lastSeen": "2026-12-15T23:40:50.017Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -2845,7 +2845,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T19:43:16.798Z",
-    "lastSeen": "2026-12-14T19:53:47.648Z",
+    "lastSeen": "2026-12-15T23:40:50.017Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -2890,7 +2890,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T19:43:16.799Z",
-    "lastSeen": "2026-12-14T19:53:47.648Z",
+    "lastSeen": "2026-12-15T23:40:50.017Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -2935,7 +2935,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T19:43:16.802Z",
-    "lastSeen": "2026-12-14T19:53:47.648Z",
+    "lastSeen": "2026-12-15T23:40:50.017Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -2980,7 +2980,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T19:43:16.803Z",
-    "lastSeen": "2026-12-14T19:53:47.648Z",
+    "lastSeen": "2026-12-15T23:40:50.018Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -3025,7 +3025,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T19:43:16.803Z",
-    "lastSeen": "2026-12-14T19:53:47.648Z",
+    "lastSeen": "2026-12-15T23:40:50.018Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -3070,7 +3070,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T19:43:17.793Z",
-    "lastSeen": "2026-12-14T19:53:47.648Z",
+    "lastSeen": "2026-12-15T23:40:50.018Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -3115,7 +3115,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T19:43:17.793Z",
-    "lastSeen": "2026-12-14T19:53:47.648Z",
+    "lastSeen": "2026-12-15T23:40:50.018Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -3160,7 +3160,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T19:43:17.794Z",
-    "lastSeen": "2026-12-14T19:53:47.648Z",
+    "lastSeen": "2026-12-15T23:40:50.018Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -3205,7 +3205,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T19:43:17.794Z",
-    "lastSeen": "2026-12-14T19:53:47.648Z",
+    "lastSeen": "2026-12-15T23:40:50.018Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -3250,7 +3250,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T19:43:17.795Z",
-    "lastSeen": "2026-12-14T19:53:47.648Z",
+    "lastSeen": "2026-12-15T23:40:50.018Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -3295,7 +3295,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T19:43:22.845Z",
-    "lastSeen": "2026-12-14T19:53:47.648Z",
+    "lastSeen": "2026-12-15T23:40:50.018Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -4338,7 +4338,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-10T03:51:59.126Z",
-    "lastSeen": "2026-12-14T19:53:47.648Z",
+    "lastSeen": "2026-12-15T23:40:50.018Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -4385,7 +4385,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-10T03:51:59.127Z",
-    "lastSeen": "2026-12-14T19:53:47.648Z",
+    "lastSeen": "2026-12-15T23:40:50.018Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -4432,7 +4432,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-10T03:51:59.129Z",
-    "lastSeen": "2026-12-14T19:53:47.648Z",
+    "lastSeen": "2026-12-15T23:40:50.018Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -4477,7 +4477,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-10T03:51:59.132Z",
-    "lastSeen": "2026-12-14T19:53:47.648Z",
+    "lastSeen": "2026-12-15T23:40:50.018Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -4524,7 +4524,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-10T03:51:59.133Z",
-    "lastSeen": "2026-12-14T19:53:47.648Z",
+    "lastSeen": "2026-12-15T23:40:50.018Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -4884,7 +4884,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-10T03:52:00.129Z",
-    "lastSeen": "2026-12-14T19:53:47.648Z",
+    "lastSeen": "2026-12-15T23:40:50.018Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -5861,7 +5861,7 @@ window.KZ_TENDER_DATA = {
      "C-QAMQOR"
     ],
     "foundAt": "2026-12-11T19:58:17.037Z",
-    "lastSeen": "2026-12-14T19:53:47.648Z",
+    "lastSeen": "2026-12-15T23:40:50.018Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -5906,7 +5906,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-11T19:58:17.038Z",
-    "lastSeen": "2026-12-14T19:53:47.648Z",
+    "lastSeen": "2026-12-15T23:40:50.018Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -5951,7 +5951,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-11T19:58:17.038Z",
-    "lastSeen": "2026-12-14T19:53:47.648Z",
+    "lastSeen": "2026-12-15T23:40:50.018Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -5996,7 +5996,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-11T19:58:17.039Z",
-    "lastSeen": "2026-12-14T19:53:47.648Z",
+    "lastSeen": "2026-12-15T23:40:50.018Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -6043,7 +6043,7 @@ window.KZ_TENDER_DATA = {
      "C-QAMQOR"
     ],
     "foundAt": "2026-12-11T19:58:17.040Z",
-    "lastSeen": "2026-12-14T19:53:47.647Z",
+    "lastSeen": "2026-12-15T23:40:50.017Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -6088,7 +6088,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-11T19:58:24.129Z",
-    "lastSeen": "2026-12-14T19:53:47.647Z",
+    "lastSeen": "2026-12-15T23:40:50.017Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -6133,7 +6133,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-11T19:58:30.290Z",
-    "lastSeen": "2026-12-14T19:53:47.648Z",
+    "lastSeen": "2026-12-15T23:40:50.018Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -6178,7 +6178,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-11T19:58:34.264Z",
-    "lastSeen": "2026-12-14T19:53:47.648Z",
+    "lastSeen": "2026-12-15T23:40:50.018Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -6225,7 +6225,7 @@ window.KZ_TENDER_DATA = {
      "C-ARS"
     ],
     "foundAt": "2026-12-11T19:58:35.715Z",
-    "lastSeen": "2026-12-14T19:53:47.648Z",
+    "lastSeen": "2026-12-15T23:40:50.018Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -6272,7 +6272,7 @@ window.KZ_TENDER_DATA = {
      "C-QAMQOR"
     ],
     "foundAt": "2026-12-11T19:58:35.715Z",
-    "lastSeen": "2026-12-14T19:53:47.648Z",
+    "lastSeen": "2026-12-15T23:40:50.018Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -6317,7 +6317,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-11T19:58:35.716Z",
-    "lastSeen": "2026-12-14T19:53:47.648Z",
+    "lastSeen": "2026-12-15T23:40:50.018Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -6364,7 +6364,7 @@ window.KZ_TENDER_DATA = {
      "C-QAMQOR"
     ],
     "foundAt": "2026-12-11T19:58:35.717Z",
-    "lastSeen": "2026-12-14T19:53:47.648Z",
+    "lastSeen": "2026-12-15T23:40:50.018Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -6409,7 +6409,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-14T19:52:41.812Z",
-    "lastSeen": "2026-12-14T19:53:47.647Z",
+    "lastSeen": "2026-12-15T23:40:50.017Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -6454,7 +6454,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-14T19:52:59.082Z",
-    "lastSeen": "2026-12-14T19:52:59.082Z",
+    "lastSeen": "2026-12-15T23:40:50.018Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -6501,7 +6501,7 @@ window.KZ_TENDER_DATA = {
      "C-ARS"
     ],
     "foundAt": "2026-12-14T19:52:59.083Z",
-    "lastSeen": "2026-12-14T19:52:59.083Z",
+    "lastSeen": "2026-12-15T23:40:50.018Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -6546,7 +6546,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-14T19:52:59.083Z",
-    "lastSeen": "2026-12-14T19:52:59.083Z",
+    "lastSeen": "2026-12-15T23:40:50.018Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -6557,16 +6557,288 @@ window.KZ_TENDER_DATA = {
      }
     ],
     "isNew": false
+   },
+   {
+    "id": "MP:274801",
+    "regNumber": "MP-T:195502",
+    "externalId": "MP:274801",
+    "title": "Разработка проектно-сметной документации (ПСД) по ремонту (модернизации / реновации) фасада нежилого помещения в составе многоквартирного жилого дома и пристройки, сбор исходно-разрешительной документации и прохождение экспертизы проекта «под ключ».",
+    "customer": "ForteBank",
+    "customerInn": "990740000683",
+    "customerCode": "990740000683",
+    "matchedOrgId": "",
+    "matchedOrgName": "",
+    "platformCode": "MP",
+    "platformName": "MP.kz",
+    "platformUrl": "https://mp.kz",
+    "source": "mp-direct",
+    "sourceName": "Торговая площадка MP.kz",
+    "law": "mp",
+    "price": "",
+    "priceNum": 0,
+    "published": "2026-12-15",
+    "deadline": "2027-01-12",
+    "updated": "2026-12-15",
+    "status": "Открытый",
+    "stage": 1,
+    "phase": "active",
+    "url": "https://mp.kz/tender/274801-%D0%A0%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BD%D0%BE-%D1%81%D0%BC%D0%B5%D1%82%D0%BD%D0%BE%D0%B9%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D0%B8%20%28%D0%9F%D0%A1%D0%94%29%20%D0%BF%D0%BE%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D1%83%20%28%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%20%20%20%D1%80%D0%B5%D0%BD%D0%BE%D0%B2%D0%B0%D1%86%D0%B8%D0%B8%29%20%D1%84%D0%B0%D1%81%D0%B0%D0%B4%D0%B0%20%D0%BD%D0%B5%D0%B6%D0%B8%D0%BB%D0%BE%D0%B3%D0%BE%20%D0%BF%D0%BE%D0%BC%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%B2%20%D1%81%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%B5%20%D0%BC%D0%BD%D0%BE%D0%B3%D0%BE%D0%BA%D0%B2%D0%B0%D1%80%D1%82%D0%B8%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B6%D0%B8%D0%BB%D0%BE%D0%B3%D0%BE%20%D0%B4%D0%BE%D0%BC%D0%B0%20%D0%B8%20%D0%BF%D1%80%D0%B8%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8%2C%20%D1%81%D0%B1%D0%BE%D1%80%20%D0%B8%D1%81%D1%85%D0%BE%D0%B4%D0%BD%D0%BE-%D1%80%D0%B0%D0%B7%D1%80%D0%B5%D1%88%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D0%B8%20%D0%B8%20%D0%BF%D1%80%D0%BE%D1%85%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0%20%C2%AB%D0%BF%D0%BE%D0%B4%20%D0%BA%D0%BB%D1%8E%D1%87%C2%BB.",
+    "keywords": [
+     "Модернизация",
+     "Ремонт"
+    ],
+    "matchedKeywords": [
+     "Модернизация",
+     "Ремонт"
+    ],
+    "enterpriseIds": [],
+    "foundAt": "2026-12-15T23:39:15.551Z",
+    "lastSeen": "2026-12-15T23:40:50.018Z",
+    "sources": [
+     {
+      "source": "mp-direct",
+      "sourceName": "Торговая площадка MP.kz",
+      "platformCode": "MP",
+      "platformName": "MP.kz",
+      "url": "https://mp.kz/tender/274801-%D0%A0%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BD%D0%BE-%D1%81%D0%BC%D0%B5%D1%82%D0%BD%D0%BE%D0%B9%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D0%B8%20%28%D0%9F%D0%A1%D0%94%29%20%D0%BF%D0%BE%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D1%83%20%28%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8%20%20%20%D1%80%D0%B5%D0%BD%D0%BE%D0%B2%D0%B0%D1%86%D0%B8%D0%B8%29%20%D1%84%D0%B0%D1%81%D0%B0%D0%B4%D0%B0%20%D0%BD%D0%B5%D0%B6%D0%B8%D0%BB%D0%BE%D0%B3%D0%BE%20%D0%BF%D0%BE%D0%BC%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%B2%20%D1%81%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%B5%20%D0%BC%D0%BD%D0%BE%D0%B3%D0%BE%D0%BA%D0%B2%D0%B0%D1%80%D1%82%D0%B8%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B6%D0%B8%D0%BB%D0%BE%D0%B3%D0%BE%20%D0%B4%D0%BE%D0%BC%D0%B0%20%D0%B8%20%D0%BF%D1%80%D0%B8%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8%2C%20%D1%81%D0%B1%D0%BE%D1%80%20%D0%B8%D1%81%D1%85%D0%BE%D0%B4%D0%BD%D0%BE-%D1%80%D0%B0%D0%B7%D1%80%D0%B5%D1%88%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D0%B8%20%D0%B8%20%D0%BF%D1%80%D0%BE%D1%85%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0%20%C2%AB%D0%BF%D0%BE%D0%B4%20%D0%BA%D0%BB%D1%8E%D1%87%C2%BB."
+     }
+    ],
+    "isNew": false
+   },
+   {
+    "id": "MP:274846",
+    "regNumber": "MP-T:195521",
+    "externalId": "MP:274846",
+    "title": "Порошок стиральный",
+    "customer": "Павлодарское вагоноремонтное депо ТОО \"Қамқор Вагон\"",
+    "customerInn": "091041015286",
+    "customerCode": "091041015286",
+    "matchedOrgId": "",
+    "matchedOrgName": "",
+    "platformCode": "MP",
+    "platformName": "MP.kz",
+    "platformUrl": "https://mp.kz",
+    "source": "mp-direct",
+    "sourceName": "Торговая площадка MP.kz",
+    "law": "mp",
+    "price": "27 800 ₸",
+    "priceNum": 27800,
+    "published": "2026-12-15",
+    "deadline": "2026-12-18",
+    "updated": "2026-12-15",
+    "status": "Открытый",
+    "stage": 1,
+    "phase": "active",
+    "url": "https://mp.kz/tender/274846-%D0%9F%D0%BE%D1%80%D0%BE%D1%88%D0%BE%D0%BA%20%D1%81%D1%82%D0%B8%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9",
+    "keywords": [
+     "Порошковые"
+    ],
+    "matchedKeywords": [
+     "Порошковые"
+    ],
+    "enterpriseIds": [],
+    "foundAt": "2026-12-15T23:39:26.178Z",
+    "lastSeen": "2026-12-15T23:39:26.178Z",
+    "sources": [
+     {
+      "source": "mp-direct",
+      "sourceName": "Торговая площадка MP.kz",
+      "platformCode": "MP",
+      "platformName": "MP.kz",
+      "url": "https://mp.kz/tender/274846-%D0%9F%D0%BE%D1%80%D0%BE%D1%88%D0%BE%D0%BA%20%D1%81%D1%82%D0%B8%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9"
+     }
+    ],
+    "isNew": false
+   },
+   {
+    "id": "MP:274806",
+    "regNumber": "MP-T:195506",
+    "externalId": "MP:274806",
+    "title": "Техническое обслуживание и ремонт служебного автотранспорта Toyota, Hyundai, ГАЗ, Алматинского городского филиала АО «Народный Банк Казахстана».",
+    "customer": "Народный Банк Казахстана",
+    "customerInn": "940140000385",
+    "customerCode": "940140000385",
+    "matchedOrgId": "",
+    "matchedOrgName": "",
+    "platformCode": "MP",
+    "platformName": "MP.kz",
+    "platformUrl": "https://mp.kz",
+    "source": "mp-direct",
+    "sourceName": "Торговая площадка MP.kz",
+    "law": "mp",
+    "price": "2 600 000 ₸",
+    "priceNum": 2600000,
+    "published": "2026-12-15",
+    "deadline": "2026-12-18",
+    "updated": "2026-12-15",
+    "status": "Открытый",
+    "stage": 1,
+    "phase": "active",
+    "url": "https://mp.kz/tender/274806-%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5%20%D0%BE%D0%B1%D1%81%D0%BB%D1%83%D0%B6%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%B8%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%20%D1%81%D0%BB%D1%83%D0%B6%D0%B5%D0%B1%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B0%D0%B2%D1%82%D0%BE%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BF%D0%BE%D1%80%D1%82%D0%B0%20Toyota%2C%20Hyundai%2C%20%D0%93%D0%90%D0%97%2C%20%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%84%D0%B8%D0%BB%D0%B8%D0%B0%D0%BB%D0%B0%20%D0%90%D0%9E%20%C2%AB%D0%9D%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9%20%D0%91%D0%B0%D0%BD%D0%BA%20%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D1%82%D0%B0%D0%BD%D0%B0%C2%BB.",
+    "keywords": [
+     "Ремонт"
+    ],
+    "matchedKeywords": [
+     "Ремонт"
+    ],
+    "enterpriseIds": [],
+    "foundAt": "2026-12-15T23:39:26.179Z",
+    "lastSeen": "2026-12-15T23:39:26.179Z",
+    "sources": [
+     {
+      "source": "mp-direct",
+      "sourceName": "Торговая площадка MP.kz",
+      "platformCode": "MP",
+      "platformName": "MP.kz",
+      "url": "https://mp.kz/tender/274806-%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5%20%D0%BE%D0%B1%D1%81%D0%BB%D1%83%D0%B6%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%B8%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%20%D1%81%D0%BB%D1%83%D0%B6%D0%B5%D0%B1%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B0%D0%B2%D1%82%D0%BE%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BF%D0%BE%D1%80%D1%82%D0%B0%20Toyota%2C%20Hyundai%2C%20%D0%93%D0%90%D0%97%2C%20%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%84%D0%B8%D0%BB%D0%B8%D0%B0%D0%BB%D0%B0%20%D0%90%D0%9E%20%C2%AB%D0%9D%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9%20%D0%91%D0%B0%D0%BD%D0%BA%20%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D1%82%D0%B0%D0%BD%D0%B0%C2%BB."
+     }
+    ],
+    "isNew": false
+   },
+   {
+    "id": "MP:274695",
+    "regNumber": "MP-T:195465",
+    "externalId": "MP:274695",
+    "title": "Текущий ремонт зданий, сооружений и помещений",
+    "customer": "Қамқор Вагон",
+    "customerInn": "030440002799",
+    "customerCode": "030440002799",
+    "matchedOrgId": "",
+    "matchedOrgName": "",
+    "platformCode": "MP",
+    "platformName": "MP.kz",
+    "platformUrl": "https://mp.kz",
+    "source": "mp-direct",
+    "sourceName": "Торговая площадка MP.kz",
+    "law": "mp",
+    "price": "2 160 000 ₸",
+    "priceNum": 2160000,
+    "published": "2026-12-15",
+    "deadline": "2026-12-18",
+    "updated": "2026-12-15",
+    "status": "Открытый",
+    "stage": 1,
+    "phase": "active",
+    "url": "https://mp.kz/tender/274695-%D0%A2%D0%B5%D0%BA%D1%83%D1%89%D0%B8%D0%B9%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%20%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B9%2C%20%D1%81%D0%BE%D0%BE%D1%80%D1%83%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9%20%D0%B8%20%D0%BF%D0%BE%D0%BC%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D0%B9",
+    "keywords": [
+     "Ремонт"
+    ],
+    "matchedKeywords": [
+     "Ремонт"
+    ],
+    "enterpriseIds": [],
+    "foundAt": "2026-12-15T23:39:26.181Z",
+    "lastSeen": "2026-12-15T23:39:26.181Z",
+    "sources": [
+     {
+      "source": "mp-direct",
+      "sourceName": "Торговая площадка MP.kz",
+      "platformCode": "MP",
+      "platformName": "MP.kz",
+      "url": "https://mp.kz/tender/274695-%D0%A2%D0%B5%D0%BA%D1%83%D1%89%D0%B8%D0%B9%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%20%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B9%2C%20%D1%81%D0%BE%D0%BE%D1%80%D1%83%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9%20%D0%B8%20%D0%BF%D0%BE%D0%BC%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D0%B9"
+     }
+    ],
+    "isNew": false
+   },
+   {
+    "id": "MP:274690",
+    "regNumber": "MP-T:195460",
+    "externalId": "MP:274690",
+    "title": "Проведение ремонтных и дополнительных обустройственных работ в квартире",
+    "customer": "ДБ «Казахстан-Зираат Интернешил Банк»",
+    "customerInn": "930140000323",
+    "customerCode": "930140000323",
+    "matchedOrgId": "",
+    "matchedOrgName": "",
+    "platformCode": "MP",
+    "platformName": "MP.kz",
+    "platformUrl": "https://mp.kz",
+    "source": "mp-direct",
+    "sourceName": "Торговая площадка MP.kz",
+    "law": "mp",
+    "price": "5 400 000 ₸",
+    "priceNum": 5400000,
+    "published": "2026-12-15",
+    "deadline": "2026-12-17",
+    "updated": "2026-12-15",
+    "status": "Открытый",
+    "stage": 1,
+    "phase": "active",
+    "url": "https://mp.kz/tender/274690-%D0%9F%D1%80%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D0%BD%D1%8B%D1%85%20%D0%B8%20%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D1%85%20%D0%BE%D0%B1%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D1%85%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%20%D0%B2%20%D0%BA%D0%B2%D0%B0%D1%80%D1%82%D0%B8%D1%80%D0%B5",
+    "keywords": [
+     "Ремонт"
+    ],
+    "matchedKeywords": [
+     "Ремонт"
+    ],
+    "enterpriseIds": [],
+    "foundAt": "2026-12-15T23:39:26.182Z",
+    "lastSeen": "2026-12-15T23:39:26.182Z",
+    "sources": [
+     {
+      "source": "mp-direct",
+      "sourceName": "Торговая площадка MP.kz",
+      "platformCode": "MP",
+      "platformName": "MP.kz",
+      "url": "https://mp.kz/tender/274690-%D0%9F%D1%80%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D0%BD%D1%8B%D1%85%20%D0%B8%20%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D1%85%20%D0%BE%D0%B1%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D1%85%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%20%D0%B2%20%D0%BA%D0%B2%D0%B0%D1%80%D1%82%D0%B8%D1%80%D0%B5"
+     }
+    ],
+    "isNew": false
+   },
+   {
+    "id": "MP:274650",
+    "regNumber": "MP-T:195438",
+    "externalId": "MP:274650",
+    "title": "Выбор поставщика на проведение ремонта ролставней фирмы DORHAN в зданиях Западно – Казахстанского областного филиала.",
+    "customer": "Народный Банк Казахстана",
+    "customerInn": "940140000385",
+    "customerCode": "940140000385",
+    "matchedOrgId": "",
+    "matchedOrgName": "",
+    "platformCode": "MP",
+    "platformName": "MP.kz",
+    "platformUrl": "https://mp.kz",
+    "source": "mp-direct",
+    "sourceName": "Торговая площадка MP.kz",
+    "law": "mp",
+    "price": "",
+    "priceNum": 0,
+    "published": "2026-12-15",
+    "deadline": "2026-12-17",
+    "updated": "2026-12-15",
+    "status": "Открытый",
+    "stage": 1,
+    "phase": "active",
+    "url": "https://mp.kz/tender/274650-%D0%92%D1%8B%D0%B1%D0%BE%D1%80%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%89%D0%B8%D0%BA%D0%B0%20%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D0%B0%20%D1%80%D0%BE%D0%BB%D1%81%D1%82%D0%B0%D0%B2%D0%BD%D0%B5%D0%B9%20%D1%84%D0%B8%D1%80%D0%BC%D1%8B%20DORHAN%20%D0%B2%20%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F%D1%85%20%D0%97%D0%B0%D0%BF%D0%B0%D0%B4%D0%BD%D0%BE%20%E2%80%93%20%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D1%82%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%BD%D0%BE%D0%B3%D0%BE%20%D1%84%D0%B8%D0%BB%D0%B8%D0%B0%D0%BB%D0%B0.",
+    "keywords": [
+     "Ремонт"
+    ],
+    "matchedKeywords": [
+     "Ремонт"
+    ],
+    "enterpriseIds": [],
+    "foundAt": "2026-12-15T23:39:26.183Z",
+    "lastSeen": "2026-12-15T23:39:26.183Z",
+    "sources": [
+     {
+      "source": "mp-direct",
+      "sourceName": "Торговая площадка MP.kz",
+      "platformCode": "MP",
+      "platformName": "MP.kz",
+      "url": "https://mp.kz/tender/274650-%D0%92%D1%8B%D0%B1%D0%BE%D1%80%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%89%D0%B8%D0%BA%D0%B0%20%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D0%B0%20%D1%80%D0%BE%D0%BB%D1%81%D1%82%D0%B0%D0%B2%D0%BD%D0%B5%D0%B9%20%D1%84%D0%B8%D1%80%D0%BC%D1%8B%20DORHAN%20%D0%B2%20%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F%D1%85%20%D0%97%D0%B0%D0%BF%D0%B0%D0%B4%D0%BD%D0%BE%20%E2%80%93%20%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D1%82%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%BD%D0%BE%D0%B3%D0%BE%20%D1%84%D0%B8%D0%BB%D0%B8%D0%B0%D0%BB%D0%B0."
+     }
+    ],
+    "isNew": false
    }
   ]
  },
  "status": {
-  "lastRun": "2026-12-14T19:53:47.648Z",
+  "lastRun": "2026-12-15T23:40:50.018Z",
   "mode": "live",
-  "total": 90,
-  "unique": 90,
-  "count": 90,
-  "active": 58,
+  "total": 96,
+  "unique": 96,
+  "count": 96,
+  "active": 64,
   "archive": 32,
   "partial": false,
   "reason": "",
@@ -6577,7 +6849,7 @@ window.KZ_TENDER_DATA = {
     "status": "ok",
     "requests": 24,
     "found": 463,
-    "taken": 46,
+    "taken": 53,
     "error": "",
     "log": 24
    },
@@ -6594,7 +6866,7 @@ window.KZ_TENDER_DATA = {
    {
     "id": "goszakup-direct",
     "name": "goszakup-direct",
-    "status": "empty",
+    "status": "error",
     "requests": 1,
     "found": 0,
     "taken": 0,
