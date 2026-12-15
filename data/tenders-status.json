@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-15T02:25:45.779Z",
+  "lastRun": "2026-12-15T07:53:11.344Z",
   "mode": "live",
   "total": 533,
   "unique": 111,
@@ -16,10 +16,10 @@
   },
   "directFirstPct": 13.9,
   "directCoveragePct": 13.9,
-  "recordsPer100Requests": 194.7,
+  "recordsPer100Requests": 201.8,
   "matchedOrg": 533,
-  "active": 42,
-  "archive": 491,
+  "active": 29,
+  "archive": 504,
   "bySource": {
     "EIS": 193,
     "SBER": 52,
@@ -220,15 +220,20 @@
     },
     {
       "name": "gosplan",
-      "available": true,
-      "requests": 7,
-      "okRequests": 1,
+      "available": false,
+      "requests": 5,
+      "okRequests": 0,
       "records": 0,
-      "errors": 6,
+      "errors": 5,
       "errorItems": [
         {
           "source": "gosplan",
           "query": "вставка (223, действующие)",
+          "error": "HTTP 429"
+        },
+        {
+          "source": "gosplan",
+          "query": "вставка (44, действующие)",
           "error": "HTTP 429"
         },
         {
@@ -244,16 +249,6 @@
         {
           "source": "gosplan",
           "query": "вставка (223, архив стр.2)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "лопатка (223, действующие)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "лопатка (44, действующие)",
           "error": "HTTP 429"
         }
       ]
@@ -329,22 +324,22 @@
       ]
     }
   ],
-  "errors": 41,
+  "errors": 40,
   "probeErrors": 12,
   "probeOk": 4,
   "droppedNoKeyword": 0,
   "titlesSuspicious": 0,
-  "localArchived": 29,
-  "newCount": 42,
+  "localArchived": 42,
+  "newCount": 29,
   "corroborated": 87,
   "corroboratedPct": 16,
-  "relevantPerRequest": 1.95,
+  "relevantPerRequest": 2.02,
   "deepArchive": false,
   "incrementalFrom": "",
   "budget": {
     "gosplan": {
       "limit": 60,
-      "used": 7,
+      "used": 5,
       "exhausted": false
     },
     "gentender": {
