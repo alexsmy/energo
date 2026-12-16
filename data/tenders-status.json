@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-16T22:15:36.685Z",
+  "lastRun": "2026-12-16T22:48:33.711Z",
   "mode": "live",
   "total": 533,
   "unique": 110,
@@ -18,8 +18,8 @@
   "directCoveragePct": 13.9,
   "recordsPer100Requests": 200,
   "matchedOrg": 533,
-  "active": 29,
-  "archive": 504,
+  "active": 22,
+  "archive": 511,
   "bySource": {
     "EIS": 193,
     "SBER": 52,
@@ -329,7 +329,7 @@
   "probeOk": 4,
   "droppedNoKeyword": 0,
   "titlesSuspicious": 0,
-  "localArchived": 36,
+  "localArchived": 43,
   "newCount": 38,
   "corroborated": 87,
   "corroboratedPct": 16,
