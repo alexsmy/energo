@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-15T23:40:50.018Z",
+  "lastRun": "2026-12-16T01:44:43.731Z",
   "mode": "live",
   "total": 96,
   "unique": 96,
@@ -15,7 +15,7 @@
       "status": "ok",
       "requests": 24,
       "found": 463,
-      "taken": 53,
+      "taken": 52,
       "error": "",
       "log": 24
     },
