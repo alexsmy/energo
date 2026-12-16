@@ -1,8 +1,8 @@
 {
-  "lastRun": "2026-12-16T02:31:28.848Z",
+  "lastRun": "2026-12-16T22:15:36.685Z",
   "mode": "live",
   "total": 533,
-  "unique": 111,
+  "unique": 110,
   "sourceMix": {
     "gosplan": 181,
     "gentender": 268,
@@ -16,10 +16,10 @@
   },
   "directFirstPct": 13.9,
   "directCoveragePct": 13.9,
-  "recordsPer100Requests": 201.8,
+  "recordsPer100Requests": 200,
   "matchedOrg": 533,
-  "active": 27,
-  "archive": 506,
+  "active": 29,
+  "archive": 504,
   "bySource": {
     "EIS": 193,
     "SBER": 52,
@@ -144,7 +144,7 @@
       "available": true,
       "requests": 15,
       "okRequests": 15,
-      "records": 111,
+      "records": 110,
       "errors": 0,
       "errorItems": []
     },
@@ -329,11 +329,11 @@
   "probeOk": 4,
   "droppedNoKeyword": 0,
   "titlesSuspicious": 0,
-  "localArchived": 38,
-  "newCount": 27,
+  "localArchived": 36,
+  "newCount": 38,
   "corroborated": 87,
   "corroboratedPct": 16,
-  "relevantPerRequest": 2.02,
+  "relevantPerRequest": 2,
   "deepArchive": false,
   "incrementalFrom": "",
   "budget": {
