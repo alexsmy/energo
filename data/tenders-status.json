@@ -1,8 +1,8 @@
 {
-  "lastRun": "2026-12-18T07:51:59.494Z",
+  "lastRun": "2026-12-18T13:10:58.190Z",
   "mode": "live",
   "total": 496,
-  "unique": 111,
+  "unique": 110,
   "sourceMix": {
     "gosplan": 178,
     "gentender": 245,
@@ -16,10 +16,10 @@
   },
   "directFirstPct": 12.7,
   "directCoveragePct": 12.7,
-  "recordsPer100Requests": 170.8,
+  "recordsPer100Requests": 186.4,
   "matchedOrg": 496,
-  "active": 23,
-  "archive": 473,
+  "active": 19,
+  "archive": 477,
   "bySource": {
     "EIS": 190,
     "SBER": 48,
@@ -221,11 +221,16 @@
     {
       "name": "gosplan",
       "available": true,
-      "requests": 15,
-      "okRequests": 3,
-      "records": 1,
-      "errors": 12,
+      "requests": 9,
+      "okRequests": 1,
+      "records": 0,
+      "errors": 8,
       "errorItems": [
+        {
+          "source": "gosplan",
+          "query": "вставка (223, действующие)",
+          "error": "HTTP 429"
+        },
         {
           "source": "gosplan",
           "query": "вставка (44, действующие)",
@@ -238,12 +243,12 @@
         },
         {
           "source": "gosplan",
-          "query": "вставка (44, завершённые 30д)",
+          "query": "вставка (223, архив стр.2)",
           "error": "HTTP 429"
         },
         {
           "source": "gosplan",
-          "query": "вставка (223, архив стр.2)",
+          "query": "лопатка (223, действующие)",
           "error": "HTTP 429"
         },
         {
@@ -259,31 +264,6 @@
         {
           "source": "gosplan",
           "query": "лопатка (44, завершённые 30д)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "модернизация (223, действующие)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "модернизация (44, действующие)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "модернизация (223, завершённые 30д)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "модернизация (44, завершённые 30д)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "модернизация (223, архив стр.2)",
           "error": "HTTP 429"
         }
       ]
@@ -359,22 +339,22 @@
       ]
     }
   ],
-  "errors": 47,
-  "probeErrors": 12,
-  "probeOk": 4,
+  "errors": 43,
+  "probeErrors": 11,
+  "probeOk": 5,
   "droppedNoKeyword": 0,
   "titlesSuspicious": 0,
-  "localArchived": 19,
-  "newCount": 23,
+  "localArchived": 23,
+  "newCount": 19,
   "corroborated": 81,
   "corroboratedPct": 16,
-  "relevantPerRequest": 1.71,
+  "relevantPerRequest": 1.86,
   "deepArchive": false,
   "incrementalFrom": "",
   "budget": {
     "gosplan": {
       "limit": 60,
-      "used": 15,
+      "used": 9,
       "exhausted": false
     },
     "gentender": {
