@@ -2447,8 +2447,8 @@ window.KZ_TENDER_DATA = {
   }
  ],
  "tenders": {
-  "updated": "2026-12-19T09:32:20.940Z",
-  "count": 129,
+  "updated": "2026-12-20T09:40:06.806Z",
+  "count": 138,
   "records": [
    {
     "id": "MP:272675",
@@ -2528,7 +2528,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T13:15:23.707Z",
-    "lastSeen": "2026-12-19T09:32:20.939Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -2573,7 +2573,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T13:15:23.729Z",
-    "lastSeen": "2026-12-19T09:32:20.939Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -2618,7 +2618,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T13:15:23.748Z",
-    "lastSeen": "2026-12-19T09:32:20.939Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -2710,7 +2710,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T19:43:16.784Z",
-    "lastSeen": "2026-12-19T09:32:20.939Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -2755,7 +2755,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T19:43:16.797Z",
-    "lastSeen": "2026-12-19T09:32:20.939Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -2800,7 +2800,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T19:43:16.798Z",
-    "lastSeen": "2026-12-19T09:32:20.939Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -2845,7 +2845,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T19:43:16.798Z",
-    "lastSeen": "2026-12-19T09:32:20.939Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -2890,7 +2890,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T19:43:16.799Z",
-    "lastSeen": "2026-12-19T09:32:20.939Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -2935,7 +2935,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T19:43:16.802Z",
-    "lastSeen": "2026-12-19T09:32:20.939Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -2980,7 +2980,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T19:43:16.803Z",
-    "lastSeen": "2026-12-19T09:32:20.939Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -3025,7 +3025,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T19:43:16.803Z",
-    "lastSeen": "2026-12-19T09:32:20.939Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -3070,7 +3070,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T19:43:17.793Z",
-    "lastSeen": "2026-12-19T09:32:20.939Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -3115,7 +3115,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T19:43:17.793Z",
-    "lastSeen": "2026-12-19T09:32:20.939Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -3160,7 +3160,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T19:43:17.794Z",
-    "lastSeen": "2026-12-19T09:32:20.939Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -3205,7 +3205,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T19:43:17.794Z",
-    "lastSeen": "2026-12-19T09:32:20.939Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -3250,7 +3250,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T19:43:17.795Z",
-    "lastSeen": "2026-12-19T09:32:20.939Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -3295,7 +3295,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-09T19:43:22.845Z",
-    "lastSeen": "2026-12-19T09:32:20.939Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -4338,7 +4338,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-10T03:51:59.126Z",
-    "lastSeen": "2026-12-19T09:32:20.939Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -4385,7 +4385,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-10T03:51:59.127Z",
-    "lastSeen": "2026-12-19T09:32:20.939Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -4432,7 +4432,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-10T03:51:59.129Z",
-    "lastSeen": "2026-12-19T09:32:20.939Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -4477,7 +4477,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-10T03:51:59.132Z",
-    "lastSeen": "2026-12-19T09:32:20.939Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -4524,7 +4524,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-10T03:51:59.133Z",
-    "lastSeen": "2026-12-19T09:32:20.939Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -6043,7 +6043,7 @@ window.KZ_TENDER_DATA = {
      "C-QAMQOR"
     ],
     "foundAt": "2026-12-11T19:58:17.040Z",
-    "lastSeen": "2026-12-19T09:32:20.939Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -6088,7 +6088,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-11T19:58:24.129Z",
-    "lastSeen": "2026-12-19T09:32:20.939Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -6133,7 +6133,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-11T19:58:30.290Z",
-    "lastSeen": "2026-12-19T09:32:20.939Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -6409,7 +6409,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-14T19:52:41.812Z",
-    "lastSeen": "2026-12-19T09:32:20.939Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -6593,7 +6593,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-15T23:39:15.551Z",
-    "lastSeen": "2026-12-19T09:32:20.940Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -6638,7 +6638,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-15T23:39:26.178Z",
-    "lastSeen": "2026-12-19T09:32:20.940Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -6683,7 +6683,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-15T23:39:26.179Z",
-    "lastSeen": "2026-12-19T09:32:20.940Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -6728,7 +6728,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-15T23:39:26.181Z",
-    "lastSeen": "2026-12-19T09:32:20.940Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -6773,7 +6773,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-15T23:39:26.182Z",
-    "lastSeen": "2026-12-19T09:32:20.940Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -6863,7 +6863,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-17T10:19:00.797Z",
-    "lastSeen": "2026-12-19T09:32:20.940Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -6908,7 +6908,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-17T10:19:00.798Z",
-    "lastSeen": "2026-12-19T09:32:20.940Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -6955,7 +6955,7 @@ window.KZ_TENDER_DATA = {
      "C-QAMQOR"
     ],
     "foundAt": "2026-12-18T09:57:10.558Z",
-    "lastSeen": "2026-12-19T09:32:20.939Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -7002,7 +7002,7 @@ window.KZ_TENDER_DATA = {
      "C-QAMQOR"
     ],
     "foundAt": "2026-12-18T09:57:10.561Z",
-    "lastSeen": "2026-12-19T09:32:20.940Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -7049,7 +7049,7 @@ window.KZ_TENDER_DATA = {
      "C-QAMQOR"
     ],
     "foundAt": "2026-12-18T09:57:10.562Z",
-    "lastSeen": "2026-12-19T09:32:20.940Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -7094,7 +7094,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-18T09:57:27.795Z",
-    "lastSeen": "2026-12-19T09:32:20.939Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -7141,7 +7141,7 @@ window.KZ_TENDER_DATA = {
      "C-QAMQOR"
     ],
     "foundAt": "2026-12-18T09:57:27.796Z",
-    "lastSeen": "2026-12-19T09:32:20.940Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -7188,7 +7188,7 @@ window.KZ_TENDER_DATA = {
      "C-QAMQOR"
     ],
     "foundAt": "2026-12-18T09:57:27.797Z",
-    "lastSeen": "2026-12-19T09:32:20.940Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -7787,7 +7787,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-19T09:31:39.983Z",
-    "lastSeen": "2026-12-19T09:31:39.983Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -7832,7 +7832,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-19T09:31:39.983Z",
-    "lastSeen": "2026-12-19T09:31:39.983Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "mp-direct",
@@ -7877,7 +7877,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-19T09:31:50.250Z",
-    "lastSeen": "2026-12-19T09:31:50.250Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "samruk-direct",
@@ -7922,7 +7922,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-19T09:31:50.252Z",
-    "lastSeen": "2026-12-19T09:31:50.252Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "samruk-direct",
@@ -7967,7 +7967,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-19T09:31:50.252Z",
-    "lastSeen": "2026-12-19T09:31:50.252Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "samruk-direct",
@@ -8012,7 +8012,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-19T09:31:50.253Z",
-    "lastSeen": "2026-12-19T09:31:50.253Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "samruk-direct",
@@ -8057,7 +8057,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-19T09:31:50.253Z",
-    "lastSeen": "2026-12-19T09:31:50.253Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "samruk-direct",
@@ -8102,7 +8102,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-19T09:31:50.254Z",
-    "lastSeen": "2026-12-19T09:31:50.254Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "samruk-direct",
@@ -8147,7 +8147,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-19T09:31:50.255Z",
-    "lastSeen": "2026-12-19T09:31:50.255Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "samruk-direct",
@@ -8192,7 +8192,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-19T09:31:50.255Z",
-    "lastSeen": "2026-12-19T09:31:50.255Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "samruk-direct",
@@ -8237,7 +8237,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-19T09:31:51.794Z",
-    "lastSeen": "2026-12-19T09:31:51.794Z",
+    "lastSeen": "2026-12-20T09:40:06.806Z",
     "sources": [
      {
       "source": "samruk-direct",
@@ -8338,16 +8338,421 @@ window.KZ_TENDER_DATA = {
      }
     ],
     "isNew": false
+   },
+   {
+    "id": "SKPI:5238889740",
+    "regNumber": "SK-A:1193002",
+    "externalId": "SKPI:5238889740",
+    "title": "Работы по строительному проектированию (с правом проектирования для капитального ремонта и (или) реконструкции зданий и сооружений)",
+    "customer": "Акционерное общество \"Алматинские электрические станции\"",
+    "customerInn": "",
+    "customerCode": "",
+    "matchedOrgId": "",
+    "matchedOrgName": "",
+    "platformCode": "SK",
+    "platformName": "Закупки «Самрук-Казына»",
+    "platformUrl": "https://zakup.sk.kz",
+    "source": "samruk-direct",
+    "sourceName": "Портал закупок «Самрук-Казына»",
+    "law": "sk",
+    "price": "58 555 089,12 ₸",
+    "priceNum": 58555089.12,
+    "published": "2026-02-01",
+    "deadline": "",
+    "updated": "2026-02-01",
+    "status": "План закупок · EXECUTED",
+    "stage": 1,
+    "phase": "active",
+    "url": "https://zakup.sk.kz/#/ext?tabs=plan",
+    "keywords": [
+     "Ремонт"
+    ],
+    "matchedKeywords": [
+     "Ремонт"
+    ],
+    "enterpriseIds": [],
+    "foundAt": "2026-12-20T09:40:01.970Z",
+    "lastSeen": "2026-12-20T09:40:01.970Z",
+    "sources": [
+     {
+      "source": "samruk-direct",
+      "sourceName": "Портал закупок «Самрук-Казына»",
+      "platformCode": "SK",
+      "platformName": "Закупки «Самрук-Казына»",
+      "url": "https://zakup.sk.kz/#/ext?tabs=plan"
+     }
+    ],
+    "isNew": false
+   },
+   {
+    "id": "SKPI:6179172208",
+    "regNumber": "SK-A:1182729",
+    "externalId": "SKPI:6179172208",
+    "title": "Работы по ремонту оборудования/узлов/ агрегатов железнодорожного транспорта",
+    "customer": "Акционерное общество \"Вагонсервис\"",
+    "customerInn": "",
+    "customerCode": "",
+    "matchedOrgId": "",
+    "matchedOrgName": "",
+    "platformCode": "SK",
+    "platformName": "Закупки «Самрук-Казына»",
+    "platformUrl": "https://zakup.sk.kz",
+    "source": "samruk-direct",
+    "sourceName": "Портал закупок «Самрук-Казына»",
+    "law": "sk",
+    "price": "27 266 954,66 ₸",
+    "priceNum": 27266954.66,
+    "published": "2026-01-01",
+    "deadline": "",
+    "updated": "2026-01-01",
+    "status": "План закупок · EXECUTED",
+    "stage": 1,
+    "phase": "active",
+    "url": "https://zakup.sk.kz/#/ext?tabs=plan",
+    "keywords": [
+     "Ремонт"
+    ],
+    "matchedKeywords": [
+     "Ремонт"
+    ],
+    "enterpriseIds": [],
+    "foundAt": "2026-12-20T09:40:02.392Z",
+    "lastSeen": "2026-12-20T09:40:02.392Z",
+    "sources": [
+     {
+      "source": "samruk-direct",
+      "sourceName": "Портал закупок «Самрук-Казына»",
+      "platformCode": "SK",
+      "platformName": "Закупки «Самрук-Казына»",
+      "url": "https://zakup.sk.kz/#/ext?tabs=plan"
+     }
+    ],
+    "isNew": false
+   },
+   {
+    "id": "SKPI:6179172211",
+    "regNumber": "SK-A:1182729",
+    "externalId": "SKPI:6179172211",
+    "title": "Работы по ремонту оборудования/узлов/ агрегатов железнодорожного транспорта",
+    "customer": "Акционерное общество \"Вагонсервис\"",
+    "customerInn": "",
+    "customerCode": "",
+    "matchedOrgId": "",
+    "matchedOrgName": "",
+    "platformCode": "SK",
+    "platformName": "Закупки «Самрук-Казына»",
+    "platformUrl": "https://zakup.sk.kz",
+    "source": "samruk-direct",
+    "sourceName": "Портал закупок «Самрук-Казына»",
+    "law": "sk",
+    "price": "10 823 036,4 ₸",
+    "priceNum": 10823036.4,
+    "published": "2026-01-01",
+    "deadline": "",
+    "updated": "2026-01-01",
+    "status": "План закупок · EXECUTED",
+    "stage": 1,
+    "phase": "active",
+    "url": "https://zakup.sk.kz/#/ext?tabs=plan",
+    "keywords": [
+     "Ремонт"
+    ],
+    "matchedKeywords": [
+     "Ремонт"
+    ],
+    "enterpriseIds": [],
+    "foundAt": "2026-12-20T09:40:02.392Z",
+    "lastSeen": "2026-12-20T09:40:02.392Z",
+    "sources": [
+     {
+      "source": "samruk-direct",
+      "sourceName": "Портал закупок «Самрук-Казына»",
+      "platformCode": "SK",
+      "platformName": "Закупки «Самрук-Казына»",
+      "url": "https://zakup.sk.kz/#/ext?tabs=plan"
+     }
+    ],
+    "isNew": false
+   },
+   {
+    "id": "GZ:18106229",
+    "regNumber": "GZ:18106229",
+    "externalId": "GZ:18106229",
+    "title": "18106229-1 Средний ремонт автодорог ул.Ондасынова (от дом 99 до магистрали) 0-0,150 км, ул.Карибжанова (от дом 95 до магистрали) 0-0,150 км, ул.Мынбаева (от дом 95 до магистрали) 0-0,400 км, ул.Толеубаева (от 51 дома до магистрали) 0-0,400 км, ул.Кондуктурская 0-0,570 км, ул.Перонная 0-0,250 км, ул.Цеховая 0-1,510 км, ул.Хозяйственная 0-0,350 км, ул.Литейная 0-0,250 км города Караганды 0-0,400 км",
+    "customer": "",
+    "customerInn": "",
+    "customerCode": "",
+    "matchedOrgId": "",
+    "matchedOrgName": "",
+    "platformCode": "GZ",
+    "platformName": "ЕСЗ / Госзакупки РК",
+    "platformUrl": "https://www.goszakup.gov.kz",
+    "source": "goszakup-direct",
+    "sourceName": "Портал госзакупок РК (публичный поиск)",
+    "law": "gzk",
+    "price": "",
+    "priceNum": 0,
+    "published": "2026-12-20",
+    "deadline": "",
+    "updated": "2026-12-20",
+    "status": "Поиск по дате окончания (ЕСЗ)",
+    "stage": 1,
+    "phase": "active",
+    "url": "https://old.goszakup.gov.kz/ru/announce/index/18106229",
+    "keywords": [
+     "Ремонт"
+    ],
+    "matchedKeywords": [
+     "Ремонт"
+    ],
+    "enterpriseIds": [],
+    "foundAt": "2026-12-20T09:40:06.796Z",
+    "lastSeen": "2026-12-20T09:40:06.796Z",
+    "sources": [
+     {
+      "source": "goszakup-direct",
+      "sourceName": "Портал госзакупок РК (публичный поиск)",
+      "platformCode": "GZ",
+      "platformName": "ЕСЗ / Госзакупки РК",
+      "url": "https://old.goszakup.gov.kz/ru/announce/index/18106229"
+     }
+    ],
+    "isNew": false
+   },
+   {
+    "id": "GZ:18106224",
+    "regNumber": "GZ:18106224",
+    "externalId": "GZ:18106224",
+    "title": "18106224-1 Средний ремонт автодорог 33-й маршрут от центра пульмонологии до ул. Саранское шоссе 0-8,500 км, ул.Телевизионная 0-2,000 км, ул.Ардак 0-1,320 км, 17-й маршрут 0-8,200 км города Караганды",
+    "customer": "",
+    "customerInn": "",
+    "customerCode": "",
+    "matchedOrgId": "",
+    "matchedOrgName": "",
+    "platformCode": "GZ",
+    "platformName": "ЕСЗ / Госзакупки РК",
+    "platformUrl": "https://www.goszakup.gov.kz",
+    "source": "goszakup-direct",
+    "sourceName": "Портал госзакупок РК (публичный поиск)",
+    "law": "gzk",
+    "price": "",
+    "priceNum": 0,
+    "published": "2026-12-20",
+    "deadline": "",
+    "updated": "2026-12-20",
+    "status": "Поиск по дате окончания (ЕСЗ)",
+    "stage": 1,
+    "phase": "active",
+    "url": "https://old.goszakup.gov.kz/ru/announce/index/18106224",
+    "keywords": [
+     "Ремонт"
+    ],
+    "matchedKeywords": [
+     "Ремонт"
+    ],
+    "enterpriseIds": [],
+    "foundAt": "2026-12-20T09:40:06.797Z",
+    "lastSeen": "2026-12-20T09:40:06.797Z",
+    "sources": [
+     {
+      "source": "goszakup-direct",
+      "sourceName": "Портал госзакупок РК (публичный поиск)",
+      "platformCode": "GZ",
+      "platformName": "ЕСЗ / Госзакупки РК",
+      "url": "https://old.goszakup.gov.kz/ru/announce/index/18106224"
+     }
+    ],
+    "isNew": false
+   },
+   {
+    "id": "GZ:18106223",
+    "regNumber": "GZ:18106223",
+    "externalId": "GZ:18106223",
+    "title": "18106223-1 Средний ремонт автодорог Стоянка автобусов 1092 м², ул.Санаторная (школа №50) 0-0,200 км, ул.Разведочная 0-1,180 км, ул.Курчатова 0-1,330 км, ул.Ильича 0-1,310 км, ул.Расковой 0-0,480 км, ул.Шахтинская 0-0,745 км, ул.Челюскина 0-0,425 км, ул.Чичерина 0-0,445 км, ул.Ленская 0-0,600 км города Караганды",
+    "customer": "",
+    "customerInn": "",
+    "customerCode": "",
+    "matchedOrgId": "",
+    "matchedOrgName": "",
+    "platformCode": "GZ",
+    "platformName": "ЕСЗ / Госзакупки РК",
+    "platformUrl": "https://www.goszakup.gov.kz",
+    "source": "goszakup-direct",
+    "sourceName": "Портал госзакупок РК (публичный поиск)",
+    "law": "gzk",
+    "price": "",
+    "priceNum": 0,
+    "published": "2026-12-20",
+    "deadline": "",
+    "updated": "2026-12-20",
+    "status": "Поиск по дате окончания (ЕСЗ)",
+    "stage": 1,
+    "phase": "active",
+    "url": "https://old.goszakup.gov.kz/ru/announce/index/18106223",
+    "keywords": [
+     "Ремонт"
+    ],
+    "matchedKeywords": [
+     "Ремонт"
+    ],
+    "enterpriseIds": [],
+    "foundAt": "2026-12-20T09:40:06.797Z",
+    "lastSeen": "2026-12-20T09:40:06.797Z",
+    "sources": [
+     {
+      "source": "goszakup-direct",
+      "sourceName": "Портал госзакупок РК (публичный поиск)",
+      "platformCode": "GZ",
+      "platformName": "ЕСЗ / Госзакупки РК",
+      "url": "https://old.goszakup.gov.kz/ru/announce/index/18106223"
+     }
+    ],
+    "isNew": false
+   },
+   {
+    "id": "GZ:18106222",
+    "regNumber": "GZ:18106222",
+    "externalId": "GZ:18106222",
+    "title": "18106222-1 Средний ремонт автодорог ул.Ишимская 0-1,980 км, ул.Полюсная 0-0,650 км, ул.Семафорная 0-1,565 км, ул.Боткина 0-0,570 км, ул.Саранская 0-1,654 км, ул.Учительская 0-0,405 км, ул.Адыгейская 0-0,810 км, ул.Владимирская 0-1,190 км, Соед.дорога от Парковая-Хабаровская-Ишимская 0-0,325 км, Соед.дорога Стадионная-Парковая 0-0,220 км города Караганды",
+    "customer": "",
+    "customerInn": "",
+    "customerCode": "",
+    "matchedOrgId": "",
+    "matchedOrgName": "",
+    "platformCode": "GZ",
+    "platformName": "ЕСЗ / Госзакупки РК",
+    "platformUrl": "https://www.goszakup.gov.kz",
+    "source": "goszakup-direct",
+    "sourceName": "Портал госзакупок РК (публичный поиск)",
+    "law": "gzk",
+    "price": "",
+    "priceNum": 0,
+    "published": "2026-12-20",
+    "deadline": "",
+    "updated": "2026-12-20",
+    "status": "Поиск по дате окончания (ЕСЗ)",
+    "stage": 1,
+    "phase": "active",
+    "url": "https://old.goszakup.gov.kz/ru/announce/index/18106222",
+    "keywords": [
+     "Ремонт"
+    ],
+    "matchedKeywords": [
+     "Ремонт"
+    ],
+    "enterpriseIds": [],
+    "foundAt": "2026-12-20T09:40:06.798Z",
+    "lastSeen": "2026-12-20T09:40:06.798Z",
+    "sources": [
+     {
+      "source": "goszakup-direct",
+      "sourceName": "Портал госзакупок РК (публичный поиск)",
+      "platformCode": "GZ",
+      "platformName": "ЕСЗ / Госзакупки РК",
+      "url": "https://old.goszakup.gov.kz/ru/announce/index/18106222"
+     }
+    ],
+    "isNew": false
+   },
+   {
+    "id": "GZ:18106221",
+    "regNumber": "GZ:18106221",
+    "externalId": "GZ:18106221",
+    "title": "18106221-1 Средний ремонт автодорог ул.Новолитейная 0-0,150 км, ул.Мостовая 0-1,330 км, ул.Заречное 0-0,630 км, ул.Полевая 0-1,130 км, ул.Карабасская (от Мечети до КарПлаз) 0-0,600 км, Береговой переулок 0-0,550 км, Кузнечный переулок 0-0,930 км, ул.Углесборная 0-1,130 км, ул.Вагонная (от ул.Учебная до пер.Кузнечный) 0-0,250 км, Ученический пер 0-0,650 км города Караганды",
+    "customer": "",
+    "customerInn": "",
+    "customerCode": "",
+    "matchedOrgId": "",
+    "matchedOrgName": "",
+    "platformCode": "GZ",
+    "platformName": "ЕСЗ / Госзакупки РК",
+    "platformUrl": "https://www.goszakup.gov.kz",
+    "source": "goszakup-direct",
+    "sourceName": "Портал госзакупок РК (публичный поиск)",
+    "law": "gzk",
+    "price": "",
+    "priceNum": 0,
+    "published": "2026-12-20",
+    "deadline": "",
+    "updated": "2026-12-20",
+    "status": "Поиск по дате окончания (ЕСЗ)",
+    "stage": 1,
+    "phase": "active",
+    "url": "https://old.goszakup.gov.kz/ru/announce/index/18106221",
+    "keywords": [
+     "Ремонт"
+    ],
+    "matchedKeywords": [
+     "Ремонт"
+    ],
+    "enterpriseIds": [],
+    "foundAt": "2026-12-20T09:40:06.799Z",
+    "lastSeen": "2026-12-20T09:40:06.799Z",
+    "sources": [
+     {
+      "source": "goszakup-direct",
+      "sourceName": "Портал госзакупок РК (публичный поиск)",
+      "platformCode": "GZ",
+      "platformName": "ЕСЗ / Госзакупки РК",
+      "url": "https://old.goszakup.gov.kz/ru/announce/index/18106221"
+     }
+    ],
+    "isNew": false
+   },
+   {
+    "id": "GZ:18106179",
+    "regNumber": "GZ:18106179",
+    "externalId": "GZ:18106179",
+    "title": "18106179-1 Услуги по техническому обслуживанию и планово-предупредительному ремонту технических средств систем противопожарной защиты",
+    "customer": "",
+    "customerInn": "",
+    "customerCode": "",
+    "matchedOrgId": "",
+    "matchedOrgName": "",
+    "platformCode": "GZ",
+    "platformName": "ЕСЗ / Госзакупки РК",
+    "platformUrl": "https://www.goszakup.gov.kz",
+    "source": "goszakup-direct",
+    "sourceName": "Портал госзакупок РК (публичный поиск)",
+    "law": "gzk",
+    "price": "",
+    "priceNum": 0,
+    "published": "2026-12-20",
+    "deadline": "",
+    "updated": "2026-12-20",
+    "status": "Поиск по дате окончания (ЕСЗ)",
+    "stage": 1,
+    "phase": "active",
+    "url": "https://old.goszakup.gov.kz/ru/announce/index/18106179",
+    "keywords": [
+     "Ремонт"
+    ],
+    "matchedKeywords": [
+     "Ремонт"
+    ],
+    "enterpriseIds": [],
+    "foundAt": "2026-12-20T09:40:06.804Z",
+    "lastSeen": "2026-12-20T09:40:06.804Z",
+    "sources": [
+     {
+      "source": "goszakup-direct",
+      "sourceName": "Портал госзакупок РК (публичный поиск)",
+      "platformCode": "GZ",
+      "platformName": "ЕСЗ / Госзакупки РК",
+      "url": "https://old.goszakup.gov.kz/ru/announce/index/18106179"
+     }
+    ],
+    "isNew": false
    }
   ]
  },
  "status": {
-  "lastRun": "2026-12-19T09:32:20.940Z",
+  "lastRun": "2026-12-20T09:40:06.806Z",
   "mode": "live",
-  "total": 129,
-  "unique": 129,
-  "count": 129,
-  "active": 96,
+  "total": 138,
+  "unique": 138,
+  "count": 138,
+  "active": 105,
   "archive": 33,
   "partial": false,
   "reason": "",
@@ -8368,17 +8773,17 @@ window.KZ_TENDER_DATA = {
     "status": "ok",
     "requests": 4,
     "found": 200,
-    "taken": 11,
+    "taken": 12,
     "error": "",
     "log": 4
    },
    {
     "id": "goszakup-direct",
     "name": "goszakup-direct",
-    "status": "error",
+    "status": "ok",
     "requests": 1,
-    "found": 0,
-    "taken": 0,
+    "found": 6,
+    "taken": 6,
     "error": "",
     "log": 1
    }
