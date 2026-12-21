@@ -1,10 +1,10 @@
 {
-  "lastRun": "2026-12-20T09:40:06.806Z",
+  "lastRun": "2026-12-21T11:01:16.585Z",
   "mode": "live",
-  "total": 138,
-  "unique": 138,
-  "count": 138,
-  "active": 105,
+  "total": 144,
+  "unique": 144,
+  "count": 144,
+  "active": 111,
   "archive": 33,
   "partial": false,
   "reason": "",
@@ -15,17 +15,17 @@
       "status": "ok",
       "requests": 24,
       "found": 463,
-      "taken": 46,
+      "taken": 43,
       "error": "",
       "log": 24
     },
     {
       "id": "samruk-direct",
       "name": "samruk-direct",
-      "status": "ok",
+      "status": "empty",
       "requests": 4,
       "found": 200,
-      "taken": 12,
+      "taken": 0,
       "error": "",
       "log": 4
     },
@@ -34,8 +34,8 @@
       "name": "goszakup-direct",
       "status": "ok",
       "requests": 1,
-      "found": 6,
-      "taken": 6,
+      "found": 2,
+      "taken": 2,
       "error": "",
       "log": 1
     }
