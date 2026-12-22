@@ -1,10 +1,10 @@
 {
-  "lastRun": "2026-12-22T08:35:19.293Z",
+  "lastRun": "2026-12-22T21:08:38.311Z",
   "mode": "live",
-  "total": 373,
-  "unique": 111,
+  "total": 412,
+  "unique": 198,
   "sourceMix": {
-    "gosplan": 169,
+    "gosplan": 208,
     "fabrikant-direct": 7,
     "tektorg-direct": 6,
     "gentender": 159,
@@ -13,14 +13,14 @@
     "roseltorg-direct": 19,
     "roseltorg": 3
   },
-  "directFirstPct": 11.3,
-  "directCoveragePct": 11.3,
-  "recordsPer100Requests": 182,
-  "matchedOrg": 373,
-  "active": 15,
-  "archive": 358,
+  "directFirstPct": 10.2,
+  "directCoveragePct": 10.2,
+  "recordsPer100Requests": 220,
+  "matchedOrg": 412,
+  "active": 45,
+  "archive": 367,
   "bySource": {
-    "EIS": 174,
+    "EIS": 213,
     "FAB": 8,
     "TEK": 39,
     "RAD": 16,
@@ -79,27 +79,27 @@
         {
           "source": "etpgpb-direct",
           "query": "вставка",
-          "error": "fetch failed"
+          "error": "HTTP 445"
         },
         {
           "source": "etpgpb-direct",
           "query": "лопатка",
-          "error": "fetch failed"
+          "error": "HTTP 445"
         },
         {
           "source": "etpgpb-direct",
           "query": "модернизация",
-          "error": "fetch failed"
+          "error": "HTTP 445"
         },
         {
           "source": "etpgpb-direct",
           "query": "напыление",
-          "error": "fetch failed"
+          "error": "HTTP 445"
         },
         {
           "source": "etpgpb-direct",
           "query": "порошковой",
-          "error": "fetch failed"
+          "error": "HTTP 445"
         }
       ]
     },
@@ -220,57 +220,11 @@
     {
       "name": "gosplan",
       "available": true,
-      "requests": 11,
-      "okRequests": 2,
-      "records": 1,
-      "errors": 9,
-      "errorItems": [
-        {
-          "source": "gosplan",
-          "query": "вставка (223, действующие)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "вставка (44, действующие)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "вставка (223, завершённые 30д)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "вставка (223, архив стр.2)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "лопатка (44, действующие)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "лопатка (223, завершённые 30д)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "лопатка (44, завершённые 30д)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "лопатка (223, архив стр.2)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "модернизация (223, действующие)",
-          "error": "HTTP 429"
-        }
-      ]
+      "requests": 40,
+      "okRequests": 40,
+      "records": 88,
+      "errors": 0,
+      "errorItems": []
     },
     {
       "name": "gentender",
@@ -343,22 +297,22 @@
       ]
     }
   ],
-  "errors": 44,
+  "errors": 35,
   "probeErrors": 12,
   "probeOk": 4,
   "droppedNoKeyword": 0,
   "titlesSuspicious": 0,
-  "localArchived": 12,
-  "newCount": 15,
+  "localArchived": 19,
+  "newCount": 49,
   "corroborated": 58,
-  "corroboratedPct": 16,
-  "relevantPerRequest": 1.82,
+  "corroboratedPct": 14,
+  "relevantPerRequest": 2.2,
   "deepArchive": false,
   "incrementalFrom": "",
   "budget": {
     "gosplan": {
       "limit": 60,
-      "used": 11,
+      "used": 40,
       "exhausted": false
     },
     "gentender": {
