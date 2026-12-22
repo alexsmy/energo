@@ -104,9 +104,11 @@ test('разные лоты одного заказчика не склеива�
 });
 
 test('фаза закупки пересчитывается по статусу и дедлайну', () => {
-  assert.equal(phaseOf({ status: 'Работа комиссии', stage: 1, deadline: '2026-11-19' }), 'archive');
-  assert.equal(phaseOf({ status: 'Подача заявок', deadline: '2026-12-20' }), 'active');
-  assert.equal(phaseOf({ status: 'Подача заявок', deadline: '2026-11-19' }), 'archive');
+  // Даты считаем от текущего дня: захардкоженное «будущее» однажды становится прошлым.
+  const day = (offset) => new Date(Date.now() + offset * 86400000).toISOString().slice(0, 10);
+  assert.equal(phaseOf({ status: 'Работа комиссии', stage: 1, deadline: day(-3) }), 'archive');
+  assert.equal(phaseOf({ status: 'Подача заявок', deadline: day(7) }), 'active');
+  assert.equal(phaseOf({ status: 'Подача заявок', deadline: day(-3) }), 'archive');
   assert.equal(phaseOf({ status: 'Подача заявок', deadline: '' }), 'active');
 });
 
