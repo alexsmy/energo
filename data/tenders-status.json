@@ -1,8 +1,8 @@
 {
-  "lastRun": "2026-12-22T21:08:38.311Z",
+  "lastRun": "2026-12-22T23:25:22.824Z",
   "mode": "live",
   "total": 412,
-  "unique": 198,
+  "unique": 189,
   "sourceMix": {
     "gosplan": 208,
     "fabrikant-direct": 7,
@@ -15,10 +15,10 @@
   },
   "directFirstPct": 10.2,
   "directCoveragePct": 10.2,
-  "recordsPer100Requests": 220,
+  "recordsPer100Requests": 210,
   "matchedOrg": 412,
-  "active": 45,
-  "archive": 367,
+  "active": 48,
+  "archive": 364,
   "bySource": {
     "EIS": 213,
     "FAB": 8,
@@ -79,27 +79,27 @@
         {
           "source": "etpgpb-direct",
           "query": "вставка",
-          "error": "HTTP 445"
+          "error": "fetch failed"
         },
         {
           "source": "etpgpb-direct",
           "query": "лопатка",
-          "error": "HTTP 445"
+          "error": "fetch failed"
         },
         {
           "source": "etpgpb-direct",
           "query": "модернизация",
-          "error": "HTTP 445"
+          "error": "fetch failed"
         },
         {
           "source": "etpgpb-direct",
           "query": "напыление",
-          "error": "HTTP 445"
+          "error": "fetch failed"
         },
         {
           "source": "etpgpb-direct",
           "query": "порошковой",
-          "error": "HTTP 445"
+          "error": "fetch failed"
         }
       ]
     },
@@ -221,10 +221,26 @@
       "name": "gosplan",
       "available": true,
       "requests": 40,
-      "okRequests": 40,
-      "records": 88,
-      "errors": 0,
-      "errorItems": []
+      "okRequests": 37,
+      "records": 79,
+      "errors": 3,
+      "errorItems": [
+        {
+          "source": "gosplan",
+          "query": "напыление (223, действующие)",
+          "error": "HTTP 429"
+        },
+        {
+          "source": "gosplan",
+          "query": "турбина (44, действующие)",
+          "error": "HTTP 429"
+        },
+        {
+          "source": "gosplan",
+          "query": "уплотнение (223, действующие)",
+          "error": "HTTP 429"
+        }
+      ]
     },
     {
       "name": "gentender",
@@ -297,16 +313,16 @@
       ]
     }
   ],
-  "errors": 35,
+  "errors": 38,
   "probeErrors": 12,
   "probeOk": 4,
   "droppedNoKeyword": 0,
   "titlesSuspicious": 0,
-  "localArchived": 19,
-  "newCount": 49,
+  "localArchived": 12,
+  "newCount": 45,
   "corroborated": 58,
   "corroboratedPct": 14,
-  "relevantPerRequest": 2.2,
+  "relevantPerRequest": 2.1,
   "deepArchive": false,
   "incrementalFrom": "",
   "budget": {
