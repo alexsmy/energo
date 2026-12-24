@@ -1,35 +1,35 @@
 {
-  "lastRun": "2026-12-22T23:25:22.824Z",
+  "lastRun": "2026-12-23T23:22:07.748Z",
   "mode": "live",
-  "total": 412,
-  "unique": 189,
+  "total": 360,
+  "unique": 188,
   "sourceMix": {
-    "gosplan": 208,
+    "gosplan": 210,
     "fabrikant-direct": 7,
-    "tektorg-direct": 6,
-    "gentender": 159,
-    "etpgpb-direct": 9,
+    "tektorg-direct": 4,
+    "gentender": 112,
+    "etpgpb-direct": 6,
     "rad-direct": 1,
-    "roseltorg-direct": 19,
-    "roseltorg": 3
+    "roseltorg-direct": 18,
+    "roseltorg": 2
   },
-  "directFirstPct": 10.2,
-  "directCoveragePct": 10.2,
-  "recordsPer100Requests": 210,
-  "matchedOrg": 412,
-  "active": 48,
-  "archive": 364,
+  "directFirstPct": 10,
+  "directCoveragePct": 10,
+  "recordsPer100Requests": 208.9,
+  "matchedOrg": 360,
+  "active": 40,
+  "archive": 320,
   "bySource": {
-    "EIS": 213,
+    "EIS": 214,
     "FAB": 8,
-    "TEK": 39,
-    "RAD": 16,
-    "ROS": 48,
+    "TEK": 28,
+    "RAD": 10,
+    "ROS": 36,
     "SBER_B2B": 16,
-    "SBER": 32,
-    "GPB": 25,
-    "B2B": 8,
-    "ZAKAZ": 6,
+    "SBER": 22,
+    "GPB": 16,
+    "B2B": 5,
+    "ZAKAZ": 4,
     "PORTAL_POST": 1
   },
   "sources": [
@@ -222,22 +222,22 @@
       "available": true,
       "requests": 40,
       "okRequests": 37,
-      "records": 79,
+      "records": 78,
       "errors": 3,
       "errorItems": [
         {
           "source": "gosplan",
-          "query": "напыление (223, действующие)",
+          "query": "вставка (223, архив стр.2)",
           "error": "HTTP 429"
         },
         {
           "source": "gosplan",
-          "query": "турбина (44, действующие)",
+          "query": "модернизация (223, завершённые 30д)",
           "error": "HTTP 429"
         },
         {
           "source": "gosplan",
-          "query": "уплотнение (223, действующие)",
+          "query": "уплотнение (44, действующие)",
           "error": "HTTP 429"
         }
       ]
@@ -318,11 +318,11 @@
   "probeOk": 4,
   "droppedNoKeyword": 0,
   "titlesSuspicious": 0,
-  "localArchived": 12,
-  "newCount": 45,
-  "corroborated": 58,
+  "localArchived": 23,
+  "newCount": 16,
+  "corroborated": 51,
   "corroboratedPct": 14,
-  "relevantPerRequest": 2.1,
+  "relevantPerRequest": 2.09,
   "deepArchive": false,
   "incrementalFrom": "",
   "budget": {
