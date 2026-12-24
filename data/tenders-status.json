@@ -1,10 +1,10 @@
 {
-  "lastRun": "2026-12-24T08:27:03.399Z",
+  "lastRun": "2026-12-24T23:09:49.411Z",
   "mode": "live",
-  "total": 361,
-  "unique": 189,
+  "total": 380,
+  "unique": 206,
   "sourceMix": {
-    "gosplan": 211,
+    "gosplan": 230,
     "fabrikant-direct": 7,
     "tektorg-direct": 4,
     "gentender": 112,
@@ -13,14 +13,14 @@
     "roseltorg-direct": 18,
     "roseltorg": 2
   },
-  "directFirstPct": 10,
-  "directCoveragePct": 10,
-  "recordsPer100Requests": 210,
-  "matchedOrg": 361,
+  "directFirstPct": 9.5,
+  "directCoveragePct": 9.5,
+  "recordsPer100Requests": 228.9,
+  "matchedOrg": 380,
   "active": 54,
-  "archive": 307,
+  "archive": 326,
   "bySource": {
-    "EIS": 215,
+    "EIS": 234,
     "FAB": 8,
     "TEK": 28,
     "RAD": 10,
@@ -143,7 +143,7 @@
       "available": true,
       "requests": 15,
       "okRequests": 15,
-      "records": 110,
+      "records": 109,
       "errors": 0,
       "errorItems": []
     },
@@ -221,33 +221,18 @@
       "name": "gosplan",
       "available": true,
       "requests": 40,
-      "okRequests": 35,
-      "records": 79,
-      "errors": 5,
+      "okRequests": 38,
+      "records": 97,
+      "errors": 2,
       "errorItems": [
         {
           "source": "gosplan",
-          "query": "лопатка (44, действующие)",
+          "query": "напыление (223, архив стр.2)",
           "error": "HTTP 429"
         },
         {
           "source": "gosplan",
-          "query": "лопатка (223, архив стр.2)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "модернизация (223, завершённые 30д)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "напыление (223, завершённые 30д)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "ремонт (223, действующие)",
+          "query": "уплотнение (223, завершённые 30д)",
           "error": "HTTP 429"
         }
       ]
@@ -323,16 +308,16 @@
       ]
     }
   ],
-  "errors": 40,
+  "errors": 37,
   "probeErrors": 12,
   "probeOk": 4,
   "droppedNoKeyword": 0,
   "titlesSuspicious": 0,
-  "localArchived": 9,
-  "newCount": 16,
+  "localArchived": 28,
+  "newCount": 28,
   "corroborated": 51,
-  "corroboratedPct": 14,
-  "relevantPerRequest": 2.1,
+  "corroboratedPct": 13,
+  "relevantPerRequest": 2.29,
   "deepArchive": false,
   "incrementalFrom": "",
   "budget": {
