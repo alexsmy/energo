@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T23:22:07.748Z",
-  "count": 360,
+  "updated": "2026-12-24T08:27:03.399Z",
+  "count": 361,
   "records": [
     {
       "id": "32616743959",
@@ -37,7 +37,7 @@
         "C-BEK"
       ],
       "foundAt": "2026-12-23T23:32:35.135Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -49,7 +49,7 @@
         }
       ],
       "isNew": true,
-      "firstSeen": "2026-12-23T23:22:07.748Z"
+      "firstSeen": "2026-12-24T08:27:03.399Z"
     },
     {
       "id": "32616748293",
@@ -74,7 +74,7 @@
       "updated": "2026-12-23",
       "status": "Подача заявок",
       "stage": 1,
-      "phase": "active",
+      "phase": "archive",
       "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616748293",
       "keywords": [
         "Ремонт"
@@ -98,7 +98,8 @@
         }
       ],
       "isNew": true,
-      "firstSeen": "2026-12-23T23:22:07.748Z"
+      "firstSeen": "2026-12-24T08:27:03.399Z",
+      "phaseSource": "local"
     },
     {
       "id": "32616745092",
@@ -123,7 +124,7 @@
       "updated": "2026-12-23",
       "status": "Подача заявок",
       "stage": 1,
-      "phase": "active",
+      "phase": "archive",
       "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616745092",
       "keywords": [
         "Ремонт"
@@ -147,7 +148,8 @@
         }
       ],
       "isNew": true,
-      "firstSeen": "2026-12-23T23:22:07.748Z"
+      "firstSeen": "2026-12-24T08:27:03.399Z",
+      "phaseSource": "local"
     },
     {
       "id": "32616745039",
@@ -172,7 +174,7 @@
       "updated": "2026-12-23",
       "status": "Подача заявок",
       "stage": 1,
-      "phase": "active",
+      "phase": "archive",
       "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616745039",
       "keywords": [
         "Ремонт"
@@ -196,7 +198,8 @@
         }
       ],
       "isNew": true,
-      "firstSeen": "2026-12-23T23:22:07.748Z"
+      "firstSeen": "2026-12-24T08:27:03.399Z",
+      "phaseSource": "local"
     },
     {
       "id": "32616748322",
@@ -233,7 +236,7 @@
         "C-TGK1"
       ],
       "foundAt": "2026-12-23T23:32:35.135Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -245,7 +248,7 @@
         }
       ],
       "isNew": true,
-      "firstSeen": "2026-12-23T23:22:07.748Z"
+      "firstSeen": "2026-12-24T08:27:03.399Z"
     },
     {
       "id": "32616738271",
@@ -282,7 +285,7 @@
         "C-BEK"
       ],
       "foundAt": "2026-12-22T21:16:50.090Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -330,7 +333,7 @@
         "C-BEK"
       ],
       "foundAt": "2026-12-22T21:16:50.090Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -378,7 +381,7 @@
         "H-TPLUS"
       ],
       "foundAt": "2026-12-22T21:16:50.090Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -426,7 +429,7 @@
         "H-RIR"
       ],
       "foundAt": "2026-12-22T21:16:50.090Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -474,7 +477,7 @@
         "C-BEK"
       ],
       "foundAt": "2026-12-22T21:16:50.090Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -510,7 +513,7 @@
       "updated": "2026-12-22",
       "status": "Подача заявок",
       "stage": 1,
-      "phase": "archive",
+      "phase": "active",
       "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616738141",
       "keywords": [
         "Ремонт"
@@ -533,8 +536,7 @@
           "foundAt": "2026-12-22T21:16:50.090Z"
         }
       ],
-      "isNew": false,
-      "phaseSource": "local"
+      "isNew": false
     },
     {
       "id": "32616740774",
@@ -559,7 +561,7 @@
       "updated": "2026-12-22",
       "status": "Подача заявок",
       "stage": 1,
-      "phase": "archive",
+      "phase": "active",
       "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616740774",
       "keywords": [
         "Ремонт"
@@ -582,8 +584,7 @@
           "foundAt": "2026-12-22T21:16:50.090Z"
         }
       ],
-      "isNew": false,
-      "phaseSource": "local"
+      "isNew": false
     },
     {
       "id": "32616741533",
@@ -608,7 +609,7 @@
       "updated": "2026-12-22",
       "status": "Подача заявок",
       "stage": 1,
-      "phase": "archive",
+      "phase": "active",
       "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616741533",
       "keywords": [
         "Ремонт"
@@ -631,8 +632,7 @@
           "foundAt": "2026-12-22T21:16:50.090Z"
         }
       ],
-      "isNew": false,
-      "phaseSource": "local"
+      "isNew": false
     },
     {
       "id": "32616739824",
@@ -673,7 +673,7 @@
         "H-TGK2"
       ],
       "foundAt": "2026-12-22T21:16:50.090Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -721,7 +721,7 @@
         "H-TPLUS"
       ],
       "foundAt": "2026-12-22T21:16:50.090Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -733,7 +733,7 @@
         }
       ],
       "isNew": true,
-      "firstSeen": "2026-12-23T23:22:07.748Z"
+      "firstSeen": "2026-12-24T08:27:03.399Z"
     },
     {
       "id": "32616733484",
@@ -770,7 +770,7 @@
         "C-BEK"
       ],
       "foundAt": "2026-12-22T21:16:50.090Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -818,7 +818,7 @@
         "C-BEK"
       ],
       "foundAt": "2026-12-22T21:16:50.090Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -867,7 +867,7 @@
         "H-IRAO"
       ],
       "foundAt": "2026-12-22T21:16:50.090Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -915,7 +915,7 @@
         "O-ROSSETINTTS"
       ],
       "foundAt": "2026-12-22T21:16:50.090Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -964,7 +964,7 @@
         "H-IRAO"
       ],
       "foundAt": "2026-12-22T21:16:50.090Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -1012,7 +1012,7 @@
         "H-TGK2"
       ],
       "foundAt": "2026-12-22T21:16:50.090Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -1024,7 +1024,7 @@
         }
       ],
       "isNew": true,
-      "firstSeen": "2026-12-23T23:22:07.748Z"
+      "firstSeen": "2026-12-24T08:27:03.399Z"
     },
     {
       "id": "32616729749",
@@ -1061,7 +1061,7 @@
         "H-TGK2"
       ],
       "foundAt": "2026-12-22T21:16:50.090Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -1109,7 +1109,7 @@
         "H-TEKSPB"
       ],
       "foundAt": "2026-12-22T21:16:50.090Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -1157,7 +1157,7 @@
         "H-TPLUS"
       ],
       "foundAt": "2026-12-22T21:16:50.090Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -1210,7 +1210,7 @@
         "C-TGK1"
       ],
       "foundAt": "2026-12-22T21:16:50.090Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -1258,7 +1258,7 @@
         "H-TPLUS"
       ],
       "foundAt": "2026-12-22T21:16:50.090Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -1306,7 +1306,7 @@
         "C-MAGADAN"
       ],
       "foundAt": "2026-12-22T21:16:50.090Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -1318,7 +1318,7 @@
         }
       ],
       "isNew": true,
-      "firstSeen": "2026-12-23T23:22:07.748Z"
+      "firstSeen": "2026-12-24T08:27:03.399Z"
     },
     {
       "id": "32616719518",
@@ -1355,7 +1355,7 @@
         "C-SAKHALIN"
       ],
       "foundAt": "2026-12-22T21:16:50.090Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -1403,7 +1403,7 @@
         "H-RIR"
       ],
       "foundAt": "2026-12-22T21:16:50.090Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -1439,7 +1439,7 @@
       "updated": "2026-12-16",
       "status": "Подача заявок",
       "stage": 1,
-      "phase": "archive",
+      "phase": "active",
       "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616714704",
       "keywords": [
         "Модернизация"
@@ -1451,7 +1451,7 @@
         "C-BEK"
       ],
       "foundAt": "2026-12-22T21:16:50.090Z",
-      "lastSeen": "2026-12-22T23:35:44.286Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -1462,8 +1462,7 @@
           "foundAt": "2026-12-22T21:16:50.090Z"
         }
       ],
-      "isNew": false,
-      "phaseSource": "local"
+      "isNew": false
     },
     {
       "id": "32616715691",
@@ -1488,7 +1487,7 @@
       "updated": "2026-12-16",
       "status": "Подача заявок",
       "stage": 1,
-      "phase": "archive",
+      "phase": "active",
       "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616715691",
       "keywords": [
         "Модернизация"
@@ -1512,8 +1511,7 @@
           "foundAt": "2026-12-22T21:16:50.090Z"
         }
       ],
-      "isNew": false,
-      "phaseSource": "local"
+      "isNew": false
     },
     {
       "id": "32616713755",
@@ -1538,7 +1536,7 @@
       "updated": "2026-12-16",
       "status": "Подача заявок",
       "stage": 1,
-      "phase": "archive",
+      "phase": "active",
       "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616713755",
       "keywords": [
         "Модернизация"
@@ -1550,7 +1548,7 @@
         "C-BEK"
       ],
       "foundAt": "2026-12-22T21:16:50.090Z",
-      "lastSeen": "2026-12-22T23:35:44.286Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -1561,8 +1559,7 @@
           "foundAt": "2026-12-22T21:16:50.090Z"
         }
       ],
-      "isNew": false,
-      "phaseSource": "local"
+      "isNew": false
     },
     {
       "id": "32616718203",
@@ -1600,7 +1597,7 @@
         "H-IRAO"
       ],
       "foundAt": "2026-12-22T21:16:50.090Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -1612,7 +1609,7 @@
         }
       ],
       "isNew": true,
-      "firstSeen": "2026-12-23T23:22:07.748Z"
+      "firstSeen": "2026-12-24T08:27:03.399Z"
     },
     {
       "id": "32616710239",
@@ -1637,7 +1634,7 @@
       "updated": "2026-12-15",
       "status": "Подача заявок",
       "stage": 1,
-      "phase": "archive",
+      "phase": "active",
       "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616710239",
       "keywords": [
         "Модернизация"
@@ -1660,8 +1657,7 @@
           "foundAt": "2026-12-22T21:16:50.090Z"
         }
       ],
-      "isNew": false,
-      "phaseSource": "local"
+      "isNew": false
     },
     {
       "id": "32616707557",
@@ -1686,7 +1682,7 @@
       "updated": "2026-12-14",
       "status": "Подача заявок",
       "stage": 1,
-      "phase": "archive",
+      "phase": "active",
       "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616707557",
       "keywords": [
         "Модернизация"
@@ -1709,8 +1705,7 @@
           "foundAt": "2026-12-22T21:16:50.090Z"
         }
       ],
-      "isNew": false,
-      "phaseSource": "local"
+      "isNew": false
     },
     {
       "id": "32616705984",
@@ -1752,7 +1747,7 @@
         "C-TGK1"
       ],
       "foundAt": "2026-12-22T21:16:50.090Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -1800,7 +1795,7 @@
         "H-TPLUS"
       ],
       "foundAt": "2026-12-22T21:16:50.090Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -1812,7 +1807,7 @@
         }
       ],
       "isNew": true,
-      "firstSeen": "2026-12-23T23:22:07.748Z"
+      "firstSeen": "2026-12-24T08:27:03.399Z"
     },
     {
       "id": "32616698498",
@@ -1853,7 +1848,7 @@
         "C-BEK"
       ],
       "foundAt": "2026-12-22T21:16:50.090Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -1904,7 +1899,7 @@
         "H-IRAO"
       ],
       "foundAt": "2026-12-22T21:16:50.090Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -1957,7 +1952,7 @@
         "H-IRAO"
       ],
       "foundAt": "2026-12-22T21:16:50.090Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -2010,7 +2005,7 @@
         "H-IRAO"
       ],
       "foundAt": "2026-12-22T21:16:50.090Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -2046,7 +2041,7 @@
       "updated": "2026-12-10",
       "status": "Подача заявок",
       "stage": 1,
-      "phase": "active",
+      "phase": "archive",
       "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616695847",
       "keywords": [
         "Ремонт"
@@ -2071,7 +2066,8 @@
         }
       ],
       "isNew": true,
-      "firstSeen": "2026-12-23T23:22:07.748Z"
+      "firstSeen": "2026-12-24T08:27:03.399Z",
+      "phaseSource": "local"
     },
     {
       "id": "32616692307",
@@ -2096,7 +2092,7 @@
       "updated": "2026-12-10",
       "status": "Подача заявок",
       "stage": 1,
-      "phase": "active",
+      "phase": "archive",
       "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616692307",
       "keywords": [
         "Ремонт"
@@ -2120,7 +2116,8 @@
         }
       ],
       "isNew": true,
-      "firstSeen": "2026-12-23T23:22:07.748Z"
+      "firstSeen": "2026-12-24T08:27:03.399Z",
+      "phaseSource": "local"
     },
     {
       "id": "32616686881",
@@ -2145,7 +2142,7 @@
       "updated": "2026-12-09",
       "status": "Подача заявок",
       "stage": 1,
-      "phase": "active",
+      "phase": "archive",
       "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616686881",
       "keywords": [
         "Модернизация",
@@ -2171,7 +2168,8 @@
         }
       ],
       "isNew": true,
-      "firstSeen": "2026-12-23T23:22:07.748Z"
+      "firstSeen": "2026-12-24T08:27:03.399Z",
+      "phaseSource": "local"
     },
     {
       "id": "32616687107",
@@ -2196,7 +2194,7 @@
       "updated": "2026-12-09",
       "status": "Подача заявок",
       "stage": 1,
-      "phase": "active",
+      "phase": "archive",
       "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616687107",
       "keywords": [
         "Модернизация"
@@ -2220,7 +2218,8 @@
         }
       ],
       "isNew": true,
-      "firstSeen": "2026-12-23T23:22:07.748Z"
+      "firstSeen": "2026-12-24T08:27:03.399Z",
+      "phaseSource": "local"
     },
     {
       "id": "32616686588",
@@ -2262,7 +2261,7 @@
         "C-TGK1"
       ],
       "foundAt": "2026-12-10T06:19:00.980Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -2298,7 +2297,7 @@
       "updated": "2026-12-09",
       "status": "Подача заявок",
       "stage": 1,
-      "phase": "archive",
+      "phase": "active",
       "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616689568",
       "keywords": [
         "Ремонт"
@@ -2322,8 +2321,7 @@
           "foundAt": "2026-12-10T07:58:20.245Z"
         }
       ],
-      "isNew": false,
-      "phaseSource": "local"
+      "isNew": false
     },
     {
       "id": "32616688544",
@@ -2348,7 +2346,7 @@
       "updated": "2026-12-09",
       "status": "Подача заявок",
       "stage": 1,
-      "phase": "archive",
+      "phase": "active",
       "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616688544",
       "keywords": [
         "Ремонт"
@@ -2371,8 +2369,7 @@
           "foundAt": "2026-12-10T07:58:20.245Z"
         }
       ],
-      "isNew": false,
-      "phaseSource": "local"
+      "isNew": false
     },
     {
       "id": "32616686539",
@@ -2397,7 +2394,7 @@
       "updated": "2026-12-09",
       "status": "Подача заявок",
       "stage": 1,
-      "phase": "archive",
+      "phase": "active",
       "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616686539",
       "keywords": [
         "Ремонт"
@@ -2420,8 +2417,7 @@
           "foundAt": "2026-12-10T07:58:20.245Z"
         }
       ],
-      "isNew": false,
-      "phaseSource": "local"
+      "isNew": false
     },
     {
       "id": "32616686974",
@@ -2446,7 +2442,7 @@
       "updated": "2026-12-09",
       "status": "Подача заявок",
       "stage": 1,
-      "phase": "archive",
+      "phase": "active",
       "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616686974",
       "keywords": [
         "Ремонт"
@@ -2469,8 +2465,7 @@
           "foundAt": "2026-12-10T07:58:20.245Z"
         }
       ],
-      "isNew": false,
-      "phaseSource": "local"
+      "isNew": false
     },
     {
       "id": "32616686303",
@@ -2495,7 +2490,7 @@
       "updated": "2026-12-09",
       "status": "Подача заявок",
       "stage": 1,
-      "phase": "archive",
+      "phase": "active",
       "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616686303",
       "keywords": [
         "Ремонт"
@@ -2518,8 +2513,7 @@
           "foundAt": "2026-12-10T07:58:20.245Z"
         }
       ],
-      "isNew": false,
-      "phaseSource": "local"
+      "isNew": false
     },
     {
       "id": "32616677694",
@@ -2544,7 +2538,7 @@
       "updated": "2026-12-08",
       "status": "Подача заявок",
       "stage": 1,
-      "phase": "active",
+      "phase": "archive",
       "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616677694",
       "keywords": [
         "Модернизация"
@@ -2568,7 +2562,8 @@
         }
       ],
       "isNew": true,
-      "firstSeen": "2026-12-23T23:22:07.748Z"
+      "firstSeen": "2026-12-24T08:27:03.399Z",
+      "phaseSource": "local"
     },
     {
       "id": "32616674650",
@@ -2593,7 +2588,7 @@
       "updated": "2026-12-07",
       "status": "Подача заявок",
       "stage": 1,
-      "phase": "active",
+      "phase": "archive",
       "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616674650",
       "keywords": [
         "Ремонт"
@@ -2617,7 +2612,8 @@
         }
       ],
       "isNew": true,
-      "firstSeen": "2026-12-23T23:22:07.748Z"
+      "firstSeen": "2026-12-24T08:27:03.399Z",
+      "phaseSource": "local"
     },
     {
       "id": "FAB:680155199",
@@ -2642,7 +2638,7 @@
       "updated": "2026-11-24",
       "status": "",
       "stage": "",
-      "phase": "archive",
+      "phase": "active",
       "url": "https://fabrikant.ru/trades/atom/PriceMonitoring/?action=viewu0026id=1039569",
       "keywords": [
         "Ремонт"
@@ -2665,8 +2661,7 @@
           "foundAt": "2026-11-25T07:17:42.688Z"
         }
       ],
-      "isNew": false,
-      "phaseSource": "local"
+      "isNew": false
     },
     {
       "id": "FAB:680125568",
@@ -2691,7 +2686,7 @@
       "updated": "2026-11-20",
       "status": "",
       "stage": "",
-      "phase": "archive",
+      "phase": "active",
       "url": "https://fabrikant.ru/trades/atom/PriceMonitoring/?action=viewu0026id=1038686",
       "keywords": [
         "Турбина"
@@ -2714,8 +2709,7 @@
           "foundAt": "2026-11-24T17:05:08.678Z"
         }
       ],
-      "isNew": false,
-      "phaseSource": "local"
+      "isNew": false
     },
     {
       "id": "FAB:680009498",
@@ -2740,7 +2734,7 @@
       "updated": "2026-11-09",
       "status": "",
       "stage": "",
-      "phase": "archive",
+      "phase": "active",
       "url": "https://fabrikant.ru/trades/atom/PriceMonitoring/?action=viewu0026id=1034622",
       "keywords": [
         "Ремонт"
@@ -2763,8 +2757,7 @@
           "foundAt": "2026-11-25T07:17:42.688Z"
         }
       ],
-      "isNew": false,
-      "phaseSource": "local"
+      "isNew": false
     },
     {
       "id": "FAB:679991236",
@@ -2789,7 +2782,7 @@
       "updated": "2026-11-06",
       "status": "",
       "stage": "",
-      "phase": "archive",
+      "phase": "active",
       "url": "https://fabrikant.ru/trades/atom/PriceMonitoring/?action=viewu0026id=1033913",
       "keywords": [
         "Вставки"
@@ -2812,8 +2805,7 @@
           "foundAt": "2026-11-24T17:05:08.678Z"
         }
       ],
-      "isNew": false,
-      "phaseSource": "local"
+      "isNew": false
     },
     {
       "id": "FAB:679969604",
@@ -2838,7 +2830,7 @@
       "updated": "2026-11-03",
       "status": "",
       "stage": "",
-      "phase": "archive",
+      "phase": "active",
       "url": "https://fabrikant.ru/trades/atom/PriceMonitoring/?action=viewu0026id=1033186",
       "keywords": [
         "Порошковые"
@@ -2861,8 +2853,7 @@
           "foundAt": "2026-11-24T17:05:08.678Z"
         }
       ],
-      "isNew": false,
-      "phaseSource": "local"
+      "isNew": false
     },
     {
       "id": "FAB:679958081",
@@ -2887,7 +2878,7 @@
       "updated": "2026-11-02",
       "status": "",
       "stage": "",
-      "phase": "archive",
+      "phase": "active",
       "url": "https://fabrikant.ru/trades/atom/PriceMonitoring/?action=viewu0026id=1032726",
       "keywords": [
         "Вставки"
@@ -2910,8 +2901,7 @@
           "foundAt": "2026-11-24T17:05:08.678Z"
         }
       ],
-      "isNew": false,
-      "phaseSource": "local"
+      "isNew": false
     },
     {
       "id": "FAB:679955709",
@@ -2936,7 +2926,7 @@
       "updated": "2026-11-02",
       "status": "",
       "stage": "",
-      "phase": "archive",
+      "phase": "active",
       "url": "https://fabrikant.ru/trades/atom/PriceMonitoring/?action=viewu0026id=1032566",
       "keywords": [
         "Порошковые"
@@ -2959,8 +2949,7 @@
           "foundAt": "2026-11-24T17:05:08.678Z"
         }
       ],
-      "isNew": false,
-      "phaseSource": "local"
+      "isNew": false
     },
     {
       "id": "TEK:19926134",
@@ -2985,7 +2974,7 @@
       "updated": "2026-08-07",
       "status": "Подача заявок",
       "stage": "Подача заявок",
-      "phase": "archive",
+      "phase": "active",
       "url": "https://www.tektorg.ru/bi_223fz/procedures/19926134",
       "keywords": [
         "Уплотнения"
@@ -3009,8 +2998,7 @@
           "foundAt": "2026-11-24T14:16:20.323Z"
         }
       ],
-      "isNew": false,
-      "phaseSource": "local"
+      "isNew": false
     },
     {
       "id": "RAD:rad-RAD260037550-11",
@@ -3035,7 +3023,7 @@
       "updated": "2026-07-31",
       "status": "Идет прием коммерческих предложений",
       "stage": "submission",
-      "phase": "archive",
+      "phase": "active",
       "url": "https://tender.lot-online.ru/etp/app/lot/gpmsps19718ug0000pvdn09mh4fpubho",
       "keywords": [
         "Турбина"
@@ -3058,8 +3046,7 @@
           "foundAt": "2026-11-20T15:12:44.741Z"
         }
       ],
-      "isNew": false,
-      "phaseSource": "local"
+      "isNew": false
     },
     {
       "id": "TEK:19925683",
@@ -3084,7 +3071,7 @@
       "updated": "2026-07-23",
       "status": "Подача заявок",
       "stage": "Подача заявок",
-      "phase": "archive",
+      "phase": "active",
       "url": "https://www.tektorg.ru/bi_223fz/procedures/19925683",
       "keywords": [
         "Ремонт",
@@ -3109,8 +3096,54 @@
           "foundAt": "2026-11-24T14:16:20.323Z"
         }
       ],
-      "isNew": false,
-      "phaseSource": "local"
+      "isNew": false
+    },
+    {
+      "id": "32616746721",
+      "regNumber": "32616746721",
+      "externalId": "32616746721",
+      "title": "Выполнение работ по техническому обслуживанию и ремонту автомобильного транспорта до 3,5 т",
+      "customer": "АО «РИР Энерго» (ранее ПАО «Квадра»)",
+      "customerInn": "6829012680",
+      "customerCode": "6829012680",
+      "matchedOrgId": "H-RIR",
+      "matchedOrgName": "РИР Энерго",
+      "platformCode": "EIS",
+      "platformName": "ЕИС",
+      "platformUrl": "https://zakupki.gov.ru/",
+      "source": "gosplan",
+      "sourceName": "ГосПлан API",
+      "law": "223",
+      "price": "1 400 000 ₽",
+      "priceNum": 1400000,
+      "published": "2026-12-23",
+      "deadline": "2026-12-23",
+      "updated": "2026-12-23",
+      "status": "Завершена",
+      "stage": 3,
+      "phase": "archive",
+      "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616746721",
+      "keywords": [
+        "Ремонт"
+      ],
+      "matchedKeywords": [
+        "Ремонт"
+      ],
+      "enterpriseIds": [
+        "H-RIR"
+      ],
+      "foundAt": "2026-12-24T08:37:25.224Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
+      "sources": [
+        {
+          "source": "gosplan",
+          "sourceName": "ГосПлан API",
+          "platformCode": "EIS",
+          "platformName": "ЕИС",
+          "url": "https://zakupki.gov.ru/223/purchase/public/purchase/info/common-info.html?regNumber=32616746721",
+          "foundAt": "2026-12-24T08:37:25.224Z"
+        }
+      ]
     },
     {
       "id": "32616738309",
@@ -3147,7 +3180,7 @@
         "H-RIR"
       ],
       "foundAt": "2026-12-23T23:32:35.135Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -3194,7 +3227,7 @@
         "C-TGK1"
       ],
       "foundAt": "2026-12-22T21:16:50.090Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -3245,7 +3278,7 @@
         "R-GIDROREMONT"
       ],
       "foundAt": "2026-12-22T21:16:50.090Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -3391,7 +3424,7 @@
         "C-DGK"
       ],
       "foundAt": "2026-12-10T23:28:53.654Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -3439,7 +3472,7 @@
         "H-IRAO"
       ],
       "foundAt": "2026-12-10T23:28:53.654Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -3963,7 +3996,7 @@
         "H-IRAO"
       ],
       "foundAt": "2026-12-10T06:19:00.980Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -4155,7 +4188,7 @@
         "H-TPLUS"
       ],
       "foundAt": "2026-12-08T03:51:48.535Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -4249,7 +4282,7 @@
         "O-GIDROPROEKT"
       ],
       "foundAt": "2026-12-07T20:12:09.285Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -4390,7 +4423,7 @@
         "H-TPLUS"
       ],
       "foundAt": "2026-12-08T03:51:48.535Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -4488,7 +4521,7 @@
         "H-FORWARD"
       ],
       "foundAt": "2026-12-08T03:51:48.535Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -4582,7 +4615,7 @@
         "H-FORWARD"
       ],
       "foundAt": "2026-12-08T03:51:48.535Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -4725,7 +4758,7 @@
         "H-TPLUS"
       ],
       "foundAt": "2026-12-08T03:51:48.535Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -5009,7 +5042,7 @@
         "C-GES"
       ],
       "foundAt": "2026-12-04T13:56:14.558Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -5293,7 +5326,7 @@
         "C-BEK"
       ],
       "foundAt": "2026-12-03T00:10:50.702Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -5340,7 +5373,7 @@
         "O-VNIIG"
       ],
       "foundAt": "2026-12-03T00:10:50.702Z",
-      "lastSeen": "2026-12-22T23:35:44.286Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -5529,7 +5562,7 @@
         "H-TPLUS"
       ],
       "foundAt": "2026-12-03T00:10:50.702Z",
-      "lastSeen": "2026-12-04T03:06:46.689Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -5576,7 +5609,7 @@
         "H-TPLUS"
       ],
       "foundAt": "2026-12-03T00:10:50.702Z",
-      "lastSeen": "2026-12-22T23:35:44.286Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -5625,7 +5658,7 @@
         "C-BGK"
       ],
       "foundAt": "2026-12-02T03:29:07.022Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -5908,7 +5941,7 @@
         "C-TGK1"
       ],
       "foundAt": "2026-12-02T03:29:07.022Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -5955,7 +5988,7 @@
         "H-TPLUS"
       ],
       "foundAt": "2026-12-02T03:29:07.022Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -6192,7 +6225,7 @@
         "C-BEK"
       ],
       "foundAt": "2026-12-02T03:29:07.022Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -6243,7 +6276,7 @@
         "H-TAT"
       ],
       "foundAt": "2026-12-02T03:29:07.022Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -6290,7 +6323,7 @@
         "O-ROSSETINTTS"
       ],
       "foundAt": "2026-12-02T03:29:07.022Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -6479,7 +6512,7 @@
         "C-BEK"
       ],
       "foundAt": "2026-11-30T19:47:50.238Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -6714,7 +6747,7 @@
         "C-BEK"
       ],
       "foundAt": "2026-11-30T19:47:50.238Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -6761,7 +6794,7 @@
         "H-FORWARD"
       ],
       "foundAt": "2026-11-30T19:47:50.238Z",
-      "lastSeen": "2026-12-10T23:28:53.654Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -6813,7 +6846,7 @@
         "H-IRAO"
       ],
       "foundAt": "2026-11-30T19:47:50.238Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -6861,7 +6894,7 @@
         "C-TGK1"
       ],
       "foundAt": "2026-11-30T23:44:23.957Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -7004,7 +7037,7 @@
         "H-TPLUS"
       ],
       "foundAt": "2026-11-30T11:25:16.559Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -7290,7 +7323,7 @@
         "C-BEK"
       ],
       "foundAt": "2026-11-30T19:47:50.238Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -7341,7 +7374,7 @@
         "C-BEK"
       ],
       "foundAt": "2026-11-30T19:47:50.238Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -7435,7 +7468,7 @@
         "H-RIR"
       ],
       "foundAt": "2026-11-30T11:25:16.559Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -7717,7 +7750,7 @@
         "H-TPLUS"
       ],
       "foundAt": "2026-11-30T19:47:50.238Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -7858,7 +7891,7 @@
         "H-TGK2"
       ],
       "foundAt": "2026-11-30T19:47:50.238Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -8234,7 +8267,7 @@
         "H-TPLUS"
       ],
       "foundAt": "2026-11-30T19:47:50.238Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -8552,7 +8585,7 @@
         "C-BEK"
       ],
       "foundAt": "2026-11-30T11:25:16.559Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -8599,7 +8632,7 @@
         "H-TPLUS"
       ],
       "foundAt": "2026-11-27T10:48:33.586Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -10087,7 +10120,7 @@
         "H-IRAO"
       ],
       "foundAt": "2026-11-26T10:50:15.121Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -10201,7 +10234,7 @@
         "C-TGK1"
       ],
       "foundAt": "2026-11-26T19:55:50.882Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -10406,7 +10439,7 @@
         "H-TPLUS"
       ],
       "foundAt": "2026-11-26T17:37:06.693Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gentender",
@@ -10681,7 +10714,7 @@
         "H-TPLUS"
       ],
       "foundAt": "2026-11-26T17:20:19.269Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -12736,7 +12769,7 @@
         "C-BEK"
       ],
       "foundAt": "2026-11-25T16:29:04.131Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gentender",
@@ -13838,7 +13871,7 @@
         "H-TPLUS"
       ],
       "foundAt": "2026-11-25T16:07:56.698Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -13940,7 +13973,7 @@
         "H-RIR"
       ],
       "foundAt": "2026-11-25T16:07:56.698Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",
@@ -13995,7 +14028,7 @@
         "H-TGK2"
       ],
       "foundAt": "2026-11-25T16:07:56.698Z",
-      "lastSeen": "2026-12-23T23:32:35.135Z",
+      "lastSeen": "2026-12-24T08:37:25.224Z",
       "sources": [
         {
           "source": "gosplan",

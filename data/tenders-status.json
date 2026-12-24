@@ -1,10 +1,10 @@
 {
-  "lastRun": "2026-12-23T23:22:07.748Z",
+  "lastRun": "2026-12-24T08:27:03.399Z",
   "mode": "live",
-  "total": 360,
-  "unique": 188,
+  "total": 361,
+  "unique": 189,
   "sourceMix": {
-    "gosplan": 210,
+    "gosplan": 211,
     "fabrikant-direct": 7,
     "tektorg-direct": 4,
     "gentender": 112,
@@ -15,12 +15,12 @@
   },
   "directFirstPct": 10,
   "directCoveragePct": 10,
-  "recordsPer100Requests": 208.9,
-  "matchedOrg": 360,
-  "active": 40,
-  "archive": 320,
+  "recordsPer100Requests": 210,
+  "matchedOrg": 361,
+  "active": 54,
+  "archive": 307,
   "bySource": {
-    "EIS": 214,
+    "EIS": 215,
     "FAB": 8,
     "TEK": 28,
     "RAD": 10,
@@ -221,13 +221,18 @@
       "name": "gosplan",
       "available": true,
       "requests": 40,
-      "okRequests": 37,
-      "records": 78,
-      "errors": 3,
+      "okRequests": 35,
+      "records": 79,
+      "errors": 5,
       "errorItems": [
         {
           "source": "gosplan",
-          "query": "вставка (223, архив стр.2)",
+          "query": "лопатка (44, действующие)",
+          "error": "HTTP 429"
+        },
+        {
+          "source": "gosplan",
+          "query": "лопатка (223, архив стр.2)",
           "error": "HTTP 429"
         },
         {
@@ -237,7 +242,12 @@
         },
         {
           "source": "gosplan",
-          "query": "уплотнение (44, действующие)",
+          "query": "напыление (223, завершённые 30д)",
+          "error": "HTTP 429"
+        },
+        {
+          "source": "gosplan",
+          "query": "ремонт (223, действующие)",
           "error": "HTTP 429"
         }
       ]
@@ -313,16 +323,16 @@
       ]
     }
   ],
-  "errors": 38,
+  "errors": 40,
   "probeErrors": 12,
   "probeOk": 4,
   "droppedNoKeyword": 0,
   "titlesSuspicious": 0,
-  "localArchived": 23,
+  "localArchived": 9,
   "newCount": 16,
   "corroborated": 51,
   "corroboratedPct": 14,
-  "relevantPerRequest": 2.09,
+  "relevantPerRequest": 2.1,
   "deepArchive": false,
   "incrementalFrom": "",
   "budget": {
