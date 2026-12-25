@@ -1,35 +1,33 @@
 {
-  "lastRun": "2026-12-24T23:09:49.411Z",
+  "lastRun": "2026-12-25T08:43:05.978Z",
   "mode": "live",
-  "total": 380,
-  "unique": 206,
+  "total": 323,
+  "unique": 212,
   "sourceMix": {
-    "gosplan": 230,
+    "gosplan": 229,
     "fabrikant-direct": 7,
-    "tektorg-direct": 4,
-    "gentender": 112,
-    "etpgpb-direct": 6,
-    "rad-direct": 1,
-    "roseltorg-direct": 18,
-    "roseltorg": 2
+    "tektorg-direct": 2,
+    "gentender": 66,
+    "etpgpb-direct": 2,
+    "roseltorg-direct": 17
   },
-  "directFirstPct": 9.5,
-  "directCoveragePct": 9.5,
-  "recordsPer100Requests": 228.9,
-  "matchedOrg": 380,
-  "active": 54,
-  "archive": 326,
+  "directFirstPct": 8.7,
+  "directCoveragePct": 8.7,
+  "recordsPer100Requests": 235.6,
+  "matchedOrg": 323,
+  "active": 70,
+  "archive": 253,
   "bySource": {
-    "EIS": 234,
-    "FAB": 8,
-    "TEK": 28,
-    "RAD": 10,
-    "ROS": 36,
-    "SBER_B2B": 16,
-    "SBER": 22,
-    "GPB": 16,
-    "B2B": 5,
-    "ZAKAZ": 4,
+    "EIS": 232,
+    "FAB": 7,
+    "TEK": 18,
+    "RAD": 6,
+    "ROS": 25,
+    "SBER_B2B": 12,
+    "SBER": 11,
+    "GPB": 6,
+    "B2B": 4,
+    "ZAKAZ": 1,
     "PORTAL_POST": 1
   },
   "sources": [
@@ -79,27 +77,27 @@
         {
           "source": "etpgpb-direct",
           "query": "вставка",
-          "error": "fetch failed"
+          "error": "HTTP 445"
         },
         {
           "source": "etpgpb-direct",
           "query": "лопатка",
-          "error": "fetch failed"
+          "error": "HTTP 445"
         },
         {
           "source": "etpgpb-direct",
           "query": "модернизация",
-          "error": "fetch failed"
+          "error": "HTTP 445"
         },
         {
           "source": "etpgpb-direct",
           "query": "напыление",
-          "error": "fetch failed"
+          "error": "HTTP 445"
         },
         {
           "source": "etpgpb-direct",
           "query": "порошковой",
-          "error": "fetch failed"
+          "error": "HTTP 445"
         }
       ]
     },
@@ -143,7 +141,7 @@
       "available": true,
       "requests": 15,
       "okRequests": 15,
-      "records": 109,
+      "records": 112,
       "errors": 0,
       "errorItems": []
     },
@@ -221,21 +219,10 @@
       "name": "gosplan",
       "available": true,
       "requests": 40,
-      "okRequests": 38,
-      "records": 97,
-      "errors": 2,
-      "errorItems": [
-        {
-          "source": "gosplan",
-          "query": "напыление (223, архив стр.2)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "уплотнение (223, завершённые 30д)",
-          "error": "HTTP 429"
-        }
-      ]
+      "okRequests": 40,
+      "records": 100,
+      "errors": 0,
+      "errorItems": []
     },
     {
       "name": "gentender",
@@ -308,16 +295,16 @@
       ]
     }
   ],
-  "errors": 37,
+  "errors": 35,
   "probeErrors": 12,
   "probeOk": 4,
-  "droppedNoKeyword": 0,
+  "droppedNoKeyword": 1,
   "titlesSuspicious": 0,
-  "localArchived": 28,
-  "newCount": 28,
-  "corroborated": 51,
+  "localArchived": 8,
+  "newCount": 29,
+  "corroborated": 43,
   "corroboratedPct": 13,
-  "relevantPerRequest": 2.29,
+  "relevantPerRequest": 2.36,
   "deepArchive": false,
   "incrementalFrom": "",
   "budget": {
