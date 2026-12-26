@@ -1,10 +1,10 @@
 {
-  "lastRun": "2026-12-25T10:58:35.304Z",
+  "lastRun": "2026-12-26T10:29:55.914Z",
   "mode": "live",
-  "total": 247,
-  "unique": 247,
-  "count": 247,
-  "active": 214,
+  "total": 265,
+  "unique": 265,
+  "count": 265,
+  "active": 232,
   "archive": 33,
   "partial": false,
   "reason": "",
@@ -15,7 +15,7 @@
       "status": "ok",
       "requests": 24,
       "found": 463,
-      "taken": 41,
+      "taken": 42,
       "error": "",
       "log": 24
     },
@@ -25,7 +25,7 @@
       "status": "ok",
       "requests": 4,
       "found": 200,
-      "taken": 16,
+      "taken": 17,
       "error": "",
       "log": 4
     },
