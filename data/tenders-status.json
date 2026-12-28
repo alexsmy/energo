@@ -1,34 +1,27 @@
 {
-  "lastRun": "2026-12-25T08:43:05.978Z",
+  "lastRun": "2026-12-28T09:28:52.048Z",
   "mode": "live",
-  "total": 323,
-  "unique": 212,
+  "total": 215,
+  "unique": 152,
   "sourceMix": {
-    "gosplan": 229,
+    "gosplan": 196,
     "fabrikant-direct": 7,
     "tektorg-direct": 2,
-    "gentender": 66,
-    "etpgpb-direct": 2,
-    "roseltorg-direct": 17
+    "gentender": 1,
+    "roseltorg-direct": 9
   },
-  "directFirstPct": 8.7,
-  "directCoveragePct": 8.7,
-  "recordsPer100Requests": 235.6,
-  "matchedOrg": 323,
-  "active": 70,
-  "archive": 253,
+  "directFirstPct": 8.4,
+  "directCoveragePct": 8.4,
+  "recordsPer100Requests": 168.9,
+  "matchedOrg": 215,
+  "active": 16,
+  "archive": 199,
   "bySource": {
-    "EIS": 232,
+    "EIS": 196,
     "FAB": 7,
-    "TEK": 18,
-    "RAD": 6,
-    "ROS": 25,
-    "SBER_B2B": 12,
-    "SBER": 11,
-    "GPB": 6,
-    "B2B": 4,
-    "ZAKAZ": 1,
-    "PORTAL_POST": 1
+    "TEK": 2,
+    "RAD": 1,
+    "ROS": 9
   },
   "sources": [
     {
@@ -62,7 +55,7 @@
         {
           "source": "tektorg-direct",
           "query": "порошковой",
-          "error": "HTTP 403"
+          "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
         }
       ]
     },
@@ -77,27 +70,27 @@
         {
           "source": "etpgpb-direct",
           "query": "вставка",
-          "error": "HTTP 445"
+          "error": "fetch failed"
         },
         {
           "source": "etpgpb-direct",
           "query": "лопатка",
-          "error": "HTTP 445"
+          "error": "fetch failed"
         },
         {
           "source": "etpgpb-direct",
           "query": "модернизация",
-          "error": "HTTP 445"
+          "error": "fetch failed"
         },
         {
           "source": "etpgpb-direct",
           "query": "напыление",
-          "error": "HTTP 445"
+          "error": "fetch failed"
         },
         {
           "source": "etpgpb-direct",
           "query": "порошковой",
-          "error": "HTTP 445"
+          "error": "fetch failed"
         }
       ]
     },
@@ -141,7 +134,7 @@
       "available": true,
       "requests": 15,
       "okRequests": 15,
-      "records": 112,
+      "records": 113,
       "errors": 0,
       "errorItems": []
     },
@@ -219,10 +212,46 @@
       "name": "gosplan",
       "available": true,
       "requests": 40,
-      "okRequests": 40,
-      "records": 100,
-      "errors": 0,
-      "errorItems": []
+      "okRequests": 33,
+      "records": 39,
+      "errors": 7,
+      "errorItems": [
+        {
+          "source": "gosplan",
+          "query": "вставка (223, завершённые 30д)",
+          "error": "HTTP 429"
+        },
+        {
+          "source": "gosplan",
+          "query": "модернизация (223, действующие)",
+          "error": "HTTP 429"
+        },
+        {
+          "source": "gosplan",
+          "query": "напыление (44, завершённые 30д)",
+          "error": "HTTP 429"
+        },
+        {
+          "source": "gosplan",
+          "query": "порошковой (44, действующие)",
+          "error": "HTTP 429"
+        },
+        {
+          "source": "gosplan",
+          "query": "турбина (223, действующие)",
+          "error": "HTTP 429"
+        },
+        {
+          "source": "gosplan",
+          "query": "уплотнение (223, действующие)",
+          "error": "HTTP 429"
+        },
+        {
+          "source": "gosplan",
+          "query": "уплотнение (223, завершённые 30д)",
+          "error": "HTTP 429"
+        }
+      ]
     },
     {
       "name": "gentender",
@@ -239,7 +268,17 @@
         },
         {
           "source": "gentender",
+          "query": "ИНН 7721632827 (архив)",
+          "error": "HTTP 403"
+        },
+        {
+          "source": "gentender",
           "query": "ИНН 6829012680 (действующие)",
+          "error": "HTTP 403"
+        },
+        {
+          "source": "gentender",
+          "query": "ИНН 6829012680 (архив)",
           "error": "HTTP 403"
         },
         {
@@ -249,17 +288,7 @@
         },
         {
           "source": "gentender",
-          "query": "ИНН 2460066195 (действующие)",
-          "error": "HTTP 403"
-        },
-        {
-          "source": "gentender",
-          "query": "ИНН 1434031363 (действующие)",
-          "error": "HTTP 403"
-        },
-        {
-          "source": "gentender",
-          "query": "ИНН 1435028701 (действующие)",
+          "query": "ИНН 9701087623 (архив)",
           "error": "HTTP 403"
         }
       ]
@@ -295,17 +324,17 @@
       ]
     }
   ],
-  "errors": 35,
+  "errors": 42,
   "probeErrors": 12,
   "probeOk": 4,
   "droppedNoKeyword": 1,
   "titlesSuspicious": 0,
-  "localArchived": 8,
-  "newCount": 29,
-  "corroborated": 43,
-  "corroboratedPct": 13,
-  "relevantPerRequest": 2.36,
-  "deepArchive": false,
+  "localArchived": 61,
+  "newCount": 15,
+  "corroborated": 0,
+  "corroboratedPct": 0,
+  "relevantPerRequest": 1.69,
+  "deepArchive": true,
   "incrementalFrom": "",
   "budget": {
     "gosplan": {
