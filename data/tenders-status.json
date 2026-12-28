@@ -1,23 +1,23 @@
 {
-  "lastRun": "2026-12-28T09:28:52.048Z",
+  "lastRun": "2026-12-28T17:04:54.922Z",
   "mode": "live",
-  "total": 215,
-  "unique": 152,
+  "total": 241,
+  "unique": 184,
   "sourceMix": {
-    "gosplan": 196,
+    "gosplan": 222,
     "fabrikant-direct": 7,
     "tektorg-direct": 2,
     "gentender": 1,
     "roseltorg-direct": 9
   },
-  "directFirstPct": 8.4,
-  "directCoveragePct": 8.4,
-  "recordsPer100Requests": 168.9,
-  "matchedOrg": 215,
-  "active": 16,
-  "archive": 199,
+  "directFirstPct": 7.5,
+  "directCoveragePct": 7.5,
+  "recordsPer100Requests": 204.4,
+  "matchedOrg": 241,
+  "active": 88,
+  "archive": 153,
   "bySource": {
-    "EIS": 196,
+    "EIS": 222,
     "FAB": 7,
     "TEK": 2,
     "RAD": 1,
@@ -55,7 +55,7 @@
         {
           "source": "tektorg-direct",
           "query": "порошковой",
-          "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+          "error": "HTTP 403"
         }
       ]
     },
@@ -212,43 +212,28 @@
       "name": "gosplan",
       "available": true,
       "requests": 40,
-      "okRequests": 33,
-      "records": 39,
-      "errors": 7,
+      "okRequests": 36,
+      "records": 71,
+      "errors": 4,
       "errorItems": [
         {
           "source": "gosplan",
-          "query": "вставка (223, завершённые 30д)",
+          "query": "вставка (223, действующие)",
           "error": "HTTP 429"
         },
         {
           "source": "gosplan",
-          "query": "модернизация (223, действующие)",
+          "query": "вставка (223, архив стр.2)",
           "error": "HTTP 429"
         },
         {
           "source": "gosplan",
-          "query": "напыление (44, завершённые 30д)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "порошковой (44, действующие)",
+          "query": "напыление (223, завершённые 30д)",
           "error": "HTTP 429"
         },
         {
           "source": "gosplan",
           "query": "турбина (223, действующие)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "уплотнение (223, действующие)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "уплотнение (223, завершённые 30д)",
           "error": "HTTP 429"
         }
       ]
@@ -324,16 +309,16 @@
       ]
     }
   ],
-  "errors": 42,
+  "errors": 39,
   "probeErrors": 12,
   "probeOk": 4,
   "droppedNoKeyword": 1,
   "titlesSuspicious": 0,
-  "localArchived": 61,
-  "newCount": 15,
+  "localArchived": 15,
+  "newCount": 87,
   "corroborated": 0,
   "corroboratedPct": 0,
-  "relevantPerRequest": 1.69,
+  "relevantPerRequest": 2.04,
   "deepArchive": true,
   "incrementalFrom": "",
   "budget": {
