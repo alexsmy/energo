@@ -1,23 +1,23 @@
 {
-  "lastRun": "2026-12-28T17:04:54.922Z",
+  "lastRun": "2026-12-28T23:55:27.742Z",
   "mode": "live",
-  "total": 241,
-  "unique": 184,
+  "total": 257,
+  "unique": 208,
   "sourceMix": {
-    "gosplan": 222,
+    "gosplan": 238,
     "fabrikant-direct": 7,
     "tektorg-direct": 2,
     "gentender": 1,
     "roseltorg-direct": 9
   },
-  "directFirstPct": 7.5,
-  "directCoveragePct": 7.5,
-  "recordsPer100Requests": 204.4,
-  "matchedOrg": 241,
-  "active": 88,
-  "archive": 153,
+  "directFirstPct": 7,
+  "directCoveragePct": 7,
+  "recordsPer100Requests": 231.1,
+  "matchedOrg": 257,
+  "active": 67,
+  "archive": 190,
   "bySource": {
-    "EIS": 222,
+    "EIS": 238,
     "FAB": 7,
     "TEK": 2,
     "RAD": 1,
@@ -134,7 +134,7 @@
       "available": true,
       "requests": 15,
       "okRequests": 15,
-      "records": 113,
+      "records": 111,
       "errors": 0,
       "errorItems": []
     },
@@ -212,28 +212,23 @@
       "name": "gosplan",
       "available": true,
       "requests": 40,
-      "okRequests": 36,
-      "records": 71,
-      "errors": 4,
+      "okRequests": 37,
+      "records": 97,
+      "errors": 3,
       "errorItems": [
         {
           "source": "gosplan",
-          "query": "вставка (223, действующие)",
+          "query": "лопатка (44, действующие)",
           "error": "HTTP 429"
         },
         {
           "source": "gosplan",
-          "query": "вставка (223, архив стр.2)",
+          "query": "уплотнение (223, действующие)",
           "error": "HTTP 429"
         },
         {
           "source": "gosplan",
-          "query": "напыление (223, завершённые 30д)",
-          "error": "HTTP 429"
-        },
-        {
-          "source": "gosplan",
-          "query": "турбина (223, действующие)",
+          "query": "уплотнение (44, действующие)",
           "error": "HTTP 429"
         }
       ]
@@ -253,17 +248,7 @@
         },
         {
           "source": "gentender",
-          "query": "ИНН 7721632827 (архив)",
-          "error": "HTTP 403"
-        },
-        {
-          "source": "gentender",
           "query": "ИНН 6829012680 (действующие)",
-          "error": "HTTP 403"
-        },
-        {
-          "source": "gentender",
-          "query": "ИНН 6829012680 (архив)",
           "error": "HTTP 403"
         },
         {
@@ -273,7 +258,17 @@
         },
         {
           "source": "gentender",
-          "query": "ИНН 9701087623 (архив)",
+          "query": "ИНН 2460066195 (действующие)",
+          "error": "HTTP 403"
+        },
+        {
+          "source": "gentender",
+          "query": "ИНН 1434031363 (действующие)",
+          "error": "HTTP 403"
+        },
+        {
+          "source": "gentender",
+          "query": "ИНН 1435028701 (действующие)",
           "error": "HTTP 403"
         }
       ]
@@ -309,17 +304,17 @@
       ]
     }
   ],
-  "errors": 39,
+  "errors": 38,
   "probeErrors": 12,
   "probeOk": 4,
   "droppedNoKeyword": 1,
   "titlesSuspicious": 0,
-  "localArchived": 15,
-  "newCount": 87,
+  "localArchived": 47,
+  "newCount": 30,
   "corroborated": 0,
   "corroboratedPct": 0,
-  "relevantPerRequest": 2.04,
-  "deepArchive": true,
+  "relevantPerRequest": 2.31,
+  "deepArchive": false,
   "incrementalFrom": "",
   "budget": {
     "gosplan": {
