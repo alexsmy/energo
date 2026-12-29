@@ -1,10 +1,10 @@
 {
-  "lastRun": "2026-12-28T12:09:25.468Z",
+  "lastRun": "2026-12-29T11:29:45.911Z",
   "mode": "live",
-  "total": 294,
-  "unique": 294,
-  "count": 294,
-  "active": 261,
+  "total": 309,
+  "unique": 309,
+  "count": 309,
+  "active": 276,
   "archive": 33,
   "partial": false,
   "reason": "",
@@ -15,7 +15,7 @@
       "status": "ok",
       "requests": 24,
       "found": 463,
-      "taken": 39,
+      "taken": 40,
       "error": "",
       "log": 24
     },
@@ -25,17 +25,17 @@
       "status": "ok",
       "requests": 4,
       "found": 200,
-      "taken": 24,
+      "taken": 12,
       "error": "",
       "log": 4
     },
     {
       "id": "goszakup-direct",
       "name": "goszakup-direct",
-      "status": "ok",
+      "status": "error",
       "requests": 1,
-      "found": 1,
-      "taken": 1,
+      "found": 0,
+      "taken": 0,
       "error": "",
       "log": 1
     }
