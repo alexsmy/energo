@@ -2447,8 +2447,8 @@ window.KZ_TENDER_DATA = {
   }
  ],
  "tenders": {
-  "updated": "2026-12-31T11:26:39.233Z",
-  "count": 318,
+  "updated": "2027-01-01T11:39:50.213Z",
+  "count": 322,
   "records": [
    {
     "id": "MP:272675",
@@ -16947,7 +16947,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-31T11:26:39.220Z",
-    "lastSeen": "2026-12-31T11:26:39.220Z",
+    "lastSeen": "2027-01-01T11:39:50.213Z",
     "sources": [
      {
       "source": "goszakup-direct",
@@ -16992,7 +16992,7 @@ window.KZ_TENDER_DATA = {
     ],
     "enterpriseIds": [],
     "foundAt": "2026-12-31T11:26:39.221Z",
-    "lastSeen": "2026-12-31T11:26:39.221Z",
+    "lastSeen": "2027-01-01T11:39:50.213Z",
     "sources": [
      {
       "source": "goszakup-direct",
@@ -17003,16 +17003,198 @@ window.KZ_TENDER_DATA = {
      }
     ],
     "isNew": false
+   },
+   {
+    "id": "SKPI:6193086580",
+    "regNumber": "SK-A:1285050",
+    "externalId": "SKPI:6193086580",
+    "title": "Работы по капитальному ремонту скважин",
+    "customer": "Акционерное общество \"Мангистаумунайгаз\"",
+    "customerInn": "",
+    "customerCode": "",
+    "matchedOrgId": "",
+    "matchedOrgName": "",
+    "platformCode": "SK",
+    "platformName": "Закупки «Самрук-Казына»",
+    "platformUrl": "https://zakup.sk.kz",
+    "source": "samruk-direct",
+    "sourceName": "Портал закупок «Самрук-Казына»",
+    "law": "sk",
+    "price": "28 267 142 675,29 ₸",
+    "priceNum": 28267142675.29,
+    "published": "2026-12-01",
+    "deadline": "",
+    "updated": "2026-12-01",
+    "status": "План закупок · EXECUTED",
+    "stage": 1,
+    "phase": "active",
+    "url": "https://zakup.sk.kz/#/ext?tabs=plan",
+    "keywords": [
+     "Ремонт"
+    ],
+    "matchedKeywords": [
+     "Ремонт"
+    ],
+    "enterpriseIds": [],
+    "foundAt": "2027-01-01T11:39:15.785Z",
+    "lastSeen": "2027-01-01T11:39:15.785Z",
+    "sources": [
+     {
+      "source": "samruk-direct",
+      "sourceName": "Портал закупок «Самрук-Казына»",
+      "platformCode": "SK",
+      "platformName": "Закупки «Самрук-Казына»",
+      "url": "https://zakup.sk.kz/#/ext?tabs=plan"
+     }
+    ],
+    "isNew": false
+   },
+   {
+    "id": "SKPI:6186742976",
+    "regNumber": "SK-A:1283229",
+    "externalId": "SKPI:6186742976",
+    "title": "Работы по ремонту/модернизации промышленного холодильного оборудования",
+    "customer": "Акционерное общество \"Озенмунайгаз\"",
+    "customerInn": "",
+    "customerCode": "",
+    "matchedOrgId": "",
+    "matchedOrgName": "",
+    "platformCode": "SK",
+    "platformName": "Закупки «Самрук-Казына»",
+    "platformUrl": "https://zakup.sk.kz",
+    "source": "samruk-direct",
+    "sourceName": "Портал закупок «Самрук-Казына»",
+    "law": "sk",
+    "price": "3 550 000 ₸",
+    "priceNum": 3550000,
+    "published": "2026-12-01",
+    "deadline": "",
+    "updated": "2026-12-01",
+    "status": "План закупок · EXECUTED",
+    "stage": 1,
+    "phase": "active",
+    "url": "https://zakup.sk.kz/#/ext?tabs=plan",
+    "keywords": [
+     "Модернизация",
+     "Ремонт"
+    ],
+    "matchedKeywords": [
+     "Модернизация",
+     "Ремонт"
+    ],
+    "enterpriseIds": [],
+    "foundAt": "2027-01-01T11:39:15.786Z",
+    "lastSeen": "2027-01-01T11:39:15.786Z",
+    "sources": [
+     {
+      "source": "samruk-direct",
+      "sourceName": "Портал закупок «Самрук-Казына»",
+      "platformCode": "SK",
+      "platformName": "Закупки «Самрук-Казына»",
+      "url": "https://zakup.sk.kz/#/ext?tabs=plan"
+     }
+    ],
+    "isNew": false
+   },
+   {
+    "id": "SKPI:6179554256",
+    "regNumber": "SK-A:1283251",
+    "externalId": "SKPI:6179554256",
+    "title": "Работы по ремонту/изготовлению окон и/или комплектующих к ним по размерам заказчика",
+    "customer": "Акционерное общество \"Озенмунайгаз\"",
+    "customerInn": "",
+    "customerCode": "",
+    "matchedOrgId": "",
+    "matchedOrgName": "",
+    "platformCode": "SK",
+    "platformName": "Закупки «Самрук-Казына»",
+    "platformUrl": "https://zakup.sk.kz",
+    "source": "samruk-direct",
+    "sourceName": "Портал закупок «Самрук-Казына»",
+    "law": "sk",
+    "price": "1 290 000 ₸",
+    "priceNum": 1290000,
+    "published": "2026-12-01",
+    "deadline": "",
+    "updated": "2026-12-01",
+    "status": "План закупок · EXECUTED",
+    "stage": 1,
+    "phase": "active",
+    "url": "https://zakup.sk.kz/#/ext?tabs=plan",
+    "keywords": [
+     "Ремонт"
+    ],
+    "matchedKeywords": [
+     "Ремонт"
+    ],
+    "enterpriseIds": [],
+    "foundAt": "2027-01-01T11:39:15.787Z",
+    "lastSeen": "2027-01-01T11:39:15.787Z",
+    "sources": [
+     {
+      "source": "samruk-direct",
+      "sourceName": "Портал закупок «Самрук-Казына»",
+      "platformCode": "SK",
+      "platformName": "Закупки «Самрук-Казына»",
+      "url": "https://zakup.sk.kz/#/ext?tabs=plan"
+     }
+    ],
+    "isNew": false
+   },
+   {
+    "id": "SKPI:6179506130",
+    "regNumber": "SK-A:1283155",
+    "externalId": "SKPI:6179506130",
+    "title": "Работы по реставрации/восстановлению изделий (кроме ремонта и реставрации объектов, мебели, оборудования)",
+    "customer": "Акционерное общество \"Озенмунайгаз\"",
+    "customerInn": "",
+    "customerCode": "",
+    "matchedOrgId": "",
+    "matchedOrgName": "",
+    "platformCode": "SK",
+    "platformName": "Закупки «Самрук-Казына»",
+    "platformUrl": "https://zakup.sk.kz",
+    "source": "samruk-direct",
+    "sourceName": "Портал закупок «Самрук-Казына»",
+    "law": "sk",
+    "price": "6 819 008 ₸",
+    "priceNum": 6819008,
+    "published": "2026-12-01",
+    "deadline": "",
+    "updated": "2026-12-01",
+    "status": "План закупок · EXECUTED",
+    "stage": 1,
+    "phase": "active",
+    "url": "https://zakup.sk.kz/#/ext?tabs=plan",
+    "keywords": [
+     "Ремонт"
+    ],
+    "matchedKeywords": [
+     "Ремонт"
+    ],
+    "enterpriseIds": [],
+    "foundAt": "2027-01-01T11:39:15.789Z",
+    "lastSeen": "2027-01-01T11:39:15.789Z",
+    "sources": [
+     {
+      "source": "samruk-direct",
+      "sourceName": "Портал закупок «Самрук-Казына»",
+      "platformCode": "SK",
+      "platformName": "Закупки «Самрук-Казына»",
+      "url": "https://zakup.sk.kz/#/ext?tabs=plan"
+     }
+    ],
+    "isNew": false
    }
   ]
  },
  "status": {
-  "lastRun": "2026-12-31T11:26:39.233Z",
+  "lastRun": "2027-01-01T11:39:50.213Z",
   "mode": "live",
-  "total": 318,
-  "unique": 318,
-  "count": 318,
-  "active": 285,
+  "total": 322,
+  "unique": 322,
+  "count": 322,
+  "active": 289,
   "archive": 33,
   "partial": false,
   "reason": "",
@@ -17020,20 +17202,20 @@ window.KZ_TENDER_DATA = {
    {
     "id": "mp-direct",
     "name": "mp-direct",
-    "status": "ok",
-    "requests": 24,
-    "found": 463,
-    "taken": 42,
+    "status": "error",
+    "requests": 8,
+    "found": 0,
+    "taken": 0,
     "error": "",
-    "log": 24
+    "log": 8
    },
    {
     "id": "samruk-direct",
     "name": "samruk-direct",
-    "status": "empty",
+    "status": "ok",
     "requests": 4,
     "found": 200,
-    "taken": 0,
+    "taken": 4,
     "error": "",
     "log": 4
    },

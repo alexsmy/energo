@@ -1,10 +1,10 @@
 {
-  "lastRun": "2026-12-31T11:26:39.233Z",
+  "lastRun": "2027-01-01T11:39:50.213Z",
   "mode": "live",
-  "total": 318,
-  "unique": 318,
-  "count": 318,
-  "active": 285,
+  "total": 322,
+  "unique": 322,
+  "count": 322,
+  "active": 289,
   "archive": 33,
   "partial": false,
   "reason": "",
@@ -12,20 +12,20 @@
     {
       "id": "mp-direct",
       "name": "mp-direct",
-      "status": "ok",
-      "requests": 24,
-      "found": 463,
-      "taken": 42,
+      "status": "error",
+      "requests": 8,
+      "found": 0,
+      "taken": 0,
       "error": "",
-      "log": 24
+      "log": 8
     },
     {
       "id": "samruk-direct",
       "name": "samruk-direct",
-      "status": "empty",
+      "status": "ok",
       "requests": 4,
       "found": 200,
-      "taken": 0,
+      "taken": 4,
       "error": "",
       "log": 4
     },
